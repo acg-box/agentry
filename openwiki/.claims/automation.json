@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:c2731f20753cc34a0a341799212e64aa298e1a24b4d244fab90d3ada58dd8e9b",
+  "pageVersion": "sha256:37ff690cde03acd81202863a1554cfcce962c5fdcec33774dd5981cde9bd176a",
   "claims": [
     {
       "id": "claim_3fa11b543ad9498893bc81b0299a2840",
@@ -16,7 +16,7 @@
         },
         {
           "resource": "repo://plugins/automation/skills/manage/SKILL.md",
-          "version": "repo-file-v1:sha256:b731dd5b325fb6584db475b88b18c983c4a343fa0edd47fcee7229af86ef59d5"
+          "version": "repo-file-v1:sha256:2bbd0df201d532888588947c45e74bd113b1d46914226fceb9cdf9f9937afdc8"
         }
       ]
     },
@@ -37,10 +37,20 @@
           "version": "repo-lines-v1:sha256:1e2297cb21e4a0d40ecd6ebacdd5d66c7bce6712242ad62c0738127eff7150b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhhMjhmZDU5YWY3ZjFlOTRmZGE3NDkzNGRlMjNhZDRlODEyNjM1NDA4ZmJmMDg0NmY1ZDViM2JkMDUxMTllNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzM1NWY1NmEwYmQ1YzYxMDczZGE3ZWE4ZmFiMjNmZjEzM2E5MjIzZDFjZDI5ODBiNzVkMTVlYjU3ZDBjNmE2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODJiMDZlMGVlMTQyNGEwZjhjNTAyMGZjOTk3ZjRkMmMxYjZlZTFhZjM4NjIyNjMzNWEyNTc2NDJhZjMyYjQ5NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGYxYjUwMTFiNTRlMmU3MDQ0ODRjYjZlYTIyNDcxNTZjNDc3NGY2MzdhZGNkNWJmMTExMWM4OTc4NDE4OWZkNSJ9"
         }
       ]
+    },
+    {
+      "id": "claim_ab48e2b592e84092b682fce6c19697cd",
+      "statement": "The management skill preserves settings outside the requested change and uses the active tool's full or partial update format.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/automation/skills/manage/SKILL.md#L29-L36",
+          "version": "repo-lines-v1:sha256:2fe13427879726122d2705a337cf89422f690a1f68063d935bd77945fa9a4977:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmI5N2JlODFhNjA5NTZiZGM4NjVhYzAyMzE5YzNlMDY5OWU2OWRkYjlkYzZlODY3OWE0YTY2OGVhYzllNTA1NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWU2YjNkODc4YjgyNGQ5YjBhMDZiMzk3ODY0NDA3MjA0MjMxMjg0YjUwNThmYjNjMTViY2E2YWM4OWVhMmMxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTc1MTk4YzZhODlkNTkwMjUzMDQ1OTY2YWI1YmE0ZjJjYTg2NjZkODJlZWFhYWEzZjBlN2E1ZTBlOGY0YzJhZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDIxMzFhNDUzNWU2YTgwOTcyMmY2Yjk3NWJiMWE1MzYyODQ1OWQ5NzU5M2UwMTU1ODgzZGFjMzM2MGQwZWYwYyJ9"
+        }
+      ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.7.2",
-    "at": "2026-10-10T15:38:28.648Z"
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-15T18:47:41.722Z"
   }
 }

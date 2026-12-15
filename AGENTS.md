@@ -20,7 +20,7 @@ the owning skill and relevant canonical sections when changing runtime guidance.
 
 ## Work
 
-- Keep the primary worktree on `main`. Use `.worktrees/<task>` for changes.
+- Keep the primary worktree on `main`. Make changes in a separate worktree.
 - Use the plugin and skill creation workflows for manifests, marketplace entries,
   skills, and `agents/openai.yaml`.
 - Keep one canonical standard. Link to it instead of copying its rules into

@@ -147,6 +147,33 @@ class AutomationLifecycleBenchmarkTests(unittest.TestCase):
             )
             self.assertEqual(5, candidate_first)
 
+    def test_run_arm_uses_the_configured_reasoning_effort(self) -> None:
+        config = json.loads(json.dumps(self.config))
+        setting = 'model_reasoning_effort="medium"'
+        config["runner"]["extraArgs"][-1] = setting
+        benchmark.validate_definition(config, self.oracle, self.coverage)
+        cell = benchmark.build_schedule(["case-01"], 1, 73)[0]
+        with tempfile.TemporaryDirectory() as temporary, mock.patch(
+            "subprocess.run", return_value=subprocess.CompletedProcess([], 0)
+        ) as run:
+            root = Path(temporary)
+            auth = root / "auth.json"
+            auth.write_text("{}", encoding="utf-8")
+            auth.chmod(0o600)
+            benchmark.run_arm(
+                cell,
+                command=["codex"],
+                auth_source=auth,
+                run_root=root,
+                config=config,
+                oracle=self.oracle,
+            )
+
+        args = run.call_args.args[0]
+        self.assertEqual(
+            [setting], [arg for arg in args if arg.startswith("model_reasoning_effort=")]
+        )
+
     def test_confirmation_repetitions_are_exactly_preregistered(self) -> None:
         for repetitions in (9, 11):
             altered = json.loads(json.dumps(self.config))

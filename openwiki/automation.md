@@ -4,8 +4,8 @@ title: Automation
 description: Automation guidance, read-only analysis, compatibility, and development ownership.
 tags: [automation, plugins, scheduled-tasks]
 verified:
-  - by: openwiki/0.7.2
-    at: 2026-10-10T15:38:28.648Z
+  - by: openwiki/0.9.0
+    at: 2026-12-15T18:47:41.722Z
 sources:
   - id: openwiki-source-40fe47491dcd7879819933ac
     resource: repo://dev/plugins/automation/README.md
@@ -17,15 +17,18 @@ sources:
     resource: repo://plugins/automation/skills/audit/SKILL.md
   - id: openwiki-source-3ae430141394067eba728e24
     resource: repo://plugins/automation/skills/manage/SKILL.md
-generated: { by: "codex", at: "2026-10-10T15:38:28.648Z" }
+generated: { by: "codex", at: "2026-12-15T18:47:41.722Z" }
 ---
 
 # Automation
 
 `plugins/automation` owns two skills: `audit` for read-only review and `manage`
 for explicitly authorized changes to Codex Scheduled tasks. Simple reminders
-and independent follow-ups use the live tool defaults. Coordination guidance
-applies when tasks have dependencies, shared writers, or replay risks.
+and independent follow-ups use the live tool defaults. The
+[management skill](../plugins/automation/skills/manage/SKILL.md#discover-the-supported-surface)
+uses the tool's update format to preserve settings outside the request.
+Coordination guidance applies when tasks have dependencies, shared writers,
+or replay risks.
 
 The plugin does not implement a scheduler, locks, leases, or fencing. Workload
 and platform owners supply those guarantees. Read the skills and their linked

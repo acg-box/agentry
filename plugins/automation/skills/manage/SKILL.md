@@ -32,8 +32,9 @@ Do not load both references by default.
    to the user.
 2. Resolve existing tasks by name, prompt, target, and stable ID. View the resolved
    task before a change. Prefer an update over a duplicate and preserve every
-   unchanged field in the full update payload.
-3. State which task types and schedulers the current tool can control. Treat web,
+   unchanged field. Send the full definition only when the tool requires it.
+   For partial updates, send only the requested changes and required fields.
+3. Report capability limits that affect the request. Treat web,
    event, monitor, one-shot, or external-scheduler tasks as out of scope when the
    current tool cannot read or change them.
 
@@ -93,8 +94,7 @@ Scope the procedure to what the change can affect. For a rename, notification
 setting, or cadence-only update with no dependency, shared-resource, overlap, or
 replay implication, view the task, retain its prior definition, apply the exact
 field change with unchanged fields preserved, and read it back. Missing run
-history alone does not block such an update. Report only the applied change,
-readback, and material unknowns.
+history alone does not block such an update.
 
 When the change affects coordination or compatibility, treat it as a graph
 operation:
@@ -125,8 +125,10 @@ describe deletion as recoverable unless the supported surface proves it.
 
 ## Report
 
-Report the requested and applied state, resolved stable IDs, preserved fields,
-coordination mechanism, coverage gaps, readback result, validation evidence,
-rollback state, and remaining unknowns. Never claim scheduler-level dependency,
-locking, retry, timeout, catch-up, or timezone enforcement unless the current
-supported surface exposes and verifies it.
+Report the applied change, readback result, and material unknowns.
+For staged activation, coordination, or retirement, also report the requested
+and applied states, stable IDs, preserved fields, coordination mechanism,
+coverage gaps, validation evidence, and rollback state.
+
+Never claim scheduler-level dependency, locking, retry, timeout, catch-up, or
+timezone enforcement unless the current supported surface exposes and verifies it.

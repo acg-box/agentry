@@ -16,6 +16,7 @@ import subprocess
 import tempfile
 import time
 from datetime import UTC, datetime
+from itertools import pairwise
 from pathlib import Path
 from typing import Any
 
@@ -206,6 +207,19 @@ def fixture_paths(
     return root / "evidence.md", root / "proposal.md"
 
 
+def reasoning_setting(extra_args: list[str]) -> str:
+    settings = [
+        value
+        for flag, value in pairwise(extra_args)
+        if flag == "--config" and value.startswith("model_reasoning_effort=")
+    ]
+    if len(settings) != 1 or not re.fullmatch(
+        r'model_reasoning_effort="[a-z]+"', settings[0]
+    ):
+        raise ValueError("benchmark requires one reasoning effort setting")
+    return settings[0]
+
+
 def validate_definition(
     config: dict[str, Any],
     oracle: dict[str, Any],
@@ -229,8 +243,11 @@ def validate_definition(
         raise ValueError("benchmark skill-read policy differs")
     extra_args = runner.get("extraArgs")
     required_args = {"--strict-config", "--ignore-user-config", "apps", "multi_agent"}
-    if not isinstance(extra_args, list) or not required_args.issubset(set(extra_args)):
+    if not isinstance(extra_args, list) or not all(isinstance(arg, str) for arg in extra_args):
+        raise ValueError("benchmark runner arguments must be strings")
+    if not required_args.issubset(extra_args):
         raise ValueError("benchmark runner isolation arguments are incomplete")
+    reasoning_setting(extra_args)
     if config.get("workspace") != {
         "sourcePath": "dev/plugins/automation/benchmark-workspace",
         "setupMode": "copy",
@@ -1746,7 +1763,7 @@ def run_arm(
             "--config",
             'approval_policy="never"',
             "--config",
-            'model_reasoning_effort="high"',
+            reasoning_setting(config["runner"]["extraArgs"]),
             "--model",
             config["runner"]["model"],
             "--output-schema",

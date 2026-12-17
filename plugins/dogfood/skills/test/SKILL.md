@@ -5,25 +5,17 @@ description: Use when asked to dogfood a product or try a workflow as a first-ti
 
 # Dogfood a product
 
-Identify the build and the user's goal. For a broad request, cover the main
-workflows, including first use, recovery from common mistakes, and how users
-can tell they succeeded. Use an independent test account or session when
-prior activity could give away the answer. Never reset real user data.
-Respect limits on access, changes, and external actions.
+Test the requested build through the app, website, or CLI and public help.
+For broad requests, cover core goals, recovery from mistakes, and how users
+recognize success.
 
-Start a new subagent without conversation history (`fork_turns="none"`).
-Give it only a role, a goal, the normal entry point, test data, and safety
-limits. Withhold expected steps, known issues, and implementation details.
+Use a fresh subagent without conversation history (`fork_turns="none"`).
+Give it only the user role, goal, normal entry point, test data, and safety
+limits. No hints, known issues, source, logs, or prior reports. Use a fresh
+session if prior activity reveals the answer. Never reset real user data.
 
-Ask the tester to rely only on the app, website, or CLI and public help.
-Keep source code, logs, and prior reports out of the test. Have the tester
-report what it tried, expected, and observed, including where it hesitated
-or got stuck. Do not coach it. If an independent test is unavailable,
-explain the limitation and label any fallback review separately.
-
-For a review-only request, report findings without edits. When fixes are in
-scope, verify the findings yourself and fix confirmed problems across the
-requested workflows. Prioritize blocked goals, errors, and lost work over
-personal preferences. Give a fresh tester the original goal on the corrected
-build without hints. Report changes, results, and any untested or unresolved
-issues.
+Report what the tester tried, expected, and observed, including confusion
+or blocked goals. Disclose any limits on independent testing. For reviews,
+leave the product unchanged. When authorized, fix confirmed problems and
+give another fresh tester the original goal on the corrected build. Report
+what changed, what passed, and any remaining gaps.

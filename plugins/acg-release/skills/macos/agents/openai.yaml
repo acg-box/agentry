@@ -1,4 +1,4 @@
 interface:
-  display_name: "Manage ACG Box macOS Releases"
-  short_description: "Release notarized Sparkle ZIPs and installer PKGs"
+  display_name: "macOS Releases"
+  short_description: "Sign, notarize, and verify ACG Box releases"
   default_prompt: "Use $acg-release:macos to verify the repository owner and audit its macOS release procedure for the declared ZIP or PKG format."

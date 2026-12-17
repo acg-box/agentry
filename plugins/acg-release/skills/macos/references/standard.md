@@ -2,145 +2,217 @@
 
 ## Scope And Authority
 
-An authorized release can include the tag push and publication for the exact
-repository, commit, and version. Repository edits alone do not authorize a
-release. Installation, environment approvals, account agreements, changes to
-trust material, tag movement, release deletion, and exceptional recovery need
-authority for those actions.
+Repository write authority covers migration and normalization. A release needs
+authority for the exact repository, version, commit, tag push, and publication
+procedure. Check coverage separately for installation, environment approvals,
+account agreements, certificate or Sparkle key changes, secrets, tag movement,
+release deletion, and exceptional recovery. Preserve authority across follow-ups.
 
-Bind each build to its annotated tag and product version. Complete repository
-checks before accessing signing credentials. Keep secrets confined to the
-authorized consumer and out of logs, caches, and artifacts. Verify downloaded
-public assets against the approved release before claiming success.
+Bind the build to the approved annotated tag, commit, and product version.
+Run repository checks before accessing signing credentials. Use the configured
+secret provider and confine secrets to their consumers. Keep private material
+out of source, logs, reports, caches, and artifacts. Verify public downloads
+against the approved release.
 
 ## Installer PKG Releases
 
-Use the repository's public release procedure, local or CI. A test-only build
-cannot authorize signing. Require the expected Team ID, Developer ID
-Application signatures on executable payloads, and Developer ID Installer
-signatures on distribution packages, including any uninstaller.
+Use the repository's local or CI release commands and expected assets. If it
+only builds test packages, report the missing public procedure before signing.
+Verify the Team ID and Developer ID Application signatures on executable
+payloads. Require a Developer ID Installer signature on each distribution PKG.
 
-Each signed PKG needs its Apple submission ID and upload SHA-256. After
-acceptance, staple the same package. Require ticket validation, signature
-verification, and Gatekeeper install assessment. Public hashes cover the
-stapled bytes. Retain receipts and signed inputs through verification.
+Submit each signed PKG to Apple. Retain its submission ID, upload SHA-256,
+and signed inputs through recovery and verification. After acceptance, staple
+that PKG. Require `xcrun stapler validate`, `pkgutil --check-signature`, and
+`spctl --assess --type install` to pass. Hash the stapled bytes. Publish all
+declared assets through the repository's publisher, including any uninstaller.
 
-For authorized installation, use the verified public download, preserve
-settings, and verify installed version and runtime behavior.
+For authorized installation, use the verified public download, preserve user
+settings, and verify the installed version and repository runtime criteria.
 
 ## Notarization Recovery
 
-For `FORBIDDEN.REQUIRED_AGREEMENTS_MISSING_OR_EXPIRED`, match the signing
-Team ID to Apple membership and the applicable agreement notice. Refer any
-outstanding team agreement to the Account Holder. Distinguish
-Developer ID distribution from paid App Store sales. Check
-[account access](https://developer.apple.com/help/account/access/resolving-access-issues/)
-and [agreement status](https://developer.apple.com/help/app-store-connect/manage-agreements/sign-and-update-agreements/).
+For HTTP 403 `FORBIDDEN.REQUIRED_AGREEMENTS_MISSING_OR_EXPIRED`, use the
+existing team credentials for a read-only check. Run `xcrun notarytool history`
+before submission or `xcrun notarytool info <submission-id>` for an existing
+submission. History access alone cannot establish submission acceptance.
 
-Use existing credentials for read-only history or submission checks. Allow
-bounded propagation time for active agreements. Report persistent 403 errors
-with the team, code, and stage. Preserve credentials and release state.
+Match the signing Team ID to the Apple Developer membership. Check the current
+Program License Agreement and Account Holder notices. Check agreement status
+on the App Store Connect Business page. The Paid Apps Agreement covers paid
+App Store sales and in-app purchases. Free Developer ID downloads on GitHub
+do not require it. Xcode login alone cannot confirm agreement status.
+Direct the Account Holder to any outstanding applicable notice.
+[Apple account access](https://developer.apple.com/help/account/access/resolving-access-issues/) ·
+[App Store Connect agreements](https://developer.apple.com/help/app-store-connect/manage-agreements/sign-and-update-agreements/)
 
-After interruption, reconcile each submission by ID, source, and upload
-digest before resubmission. Keep signed bytes if the result is ambiguous.
-Resume pending submissions by ID, inspect rejection logs, and verify accepted
-logs and digests. Preserve completed assets. History access alone cannot
-establish acceptance.
+If the agreement is active, retry the read-only check with a bounded wait
+for propagation. Report persistent 403 errors with team, code, and stage.
+Preserve credentials and release state.
+
+After interruption, reconcile each artifact with Apple before resubmission.
+Resume a saved ID only when source and upload digest match. If the submission
+cannot be identified, keep the signed bytes and report the ambiguity.
+Continue pending waits by ID. Inspect rejection logs. For accepted submissions,
+verify the log and upload digest, then finish ticket and public asset checks.
+Reuse verified assets when another package needs recovery.
 
 ## Sparkle ZIP Releases
 
-This contract covers one Sparkle-enabled macOS application. The repository
-defines bundle identity, versions, architecture, deployment minimum, feed,
-entitlements, keys, Team ID, tools, asset names, and URLs. Its checked-in
-release workflow must run independently of installed plugins.
+This contract covers one regular Sparkle-enabled macOS app. Treat Apple
+Development, Personal Team, ad hoc signing, missing timestamps or notarization,
+and Open Anyway as migration gaps.
+
+### Target Repository Adapter
+
+The target repository owns implementation, tests, and publication. Keep app
+and bundle identity, platform minimum, architecture, version owners, build
+number policy, assets, URLs, Sparkle pins and public key, entitlements, Team ID,
+Developer ID selector, tools, build and test commands, reviewer policy, and
+tag restrictions there. GitHub Actions must use checked-in workflows and
+programs that run independently of installed Codex plugins.
 
 ### Immutable Source
 
-Accept annotated stable `vX.Y.Z` tags with decimal components and no leading
-zeros or suffixes. Require a direct commit reachable from canonical `main`.
-Bind the repository, ref, event, checkout, tag, and all declared version
-owners across jobs. Pin official Sparkle source, version, and revision with
-automatic resolution disabled.
+Use one validator for annotated stable `vX.Y.Z` tags with decimal components
+and no leading zeros or suffixes. Require a direct commit reachable from
+canonical `main`. Bind the workflow repository, ref, event commit, checkout,
+tag commit, and canonical remote across privileged jobs. Match all declared
+app, workspace, lockfile, and bundle versions. Pin official Sparkle source,
+version, and revision. Disable automatic package resolution in release builds.
 
-Validate new candidates before tag push and publication. They must advance
-all remote stable tags and public stable releases. The workflow never creates
-or moves tags. Source fixes require a new version from `main`.
+Validate before tag push. New candidates must advance every remote stable tag
+and public stable release. The workflow never creates tags. Never move a
+remote tag or reuse it for different source. Fix source defects on `main`
+and release a new version.
 
 ### Workflow And Publisher Isolation
 
-One tag workflow binds Linux validation and native macOS tests and packaging
-to a Linux publisher. Require reviewed immutable action SHAs, checkout without
-persisted credentials, job timeouts, and a global `release` concurrency group
-with cancellation disabled. Use a supported GitHub-hosted ARM64 macOS runner.
+Use one tag-triggered workflow. The Linux publisher requires both Linux
+source validation and native macOS tests and packaging to pass. Use the
+repository's supported GitHub-hosted ARM64 macOS runner and tool versions.
+Routine PR and `main` CI can follow repository policy, including Linux-only CI.
 
-Only the publisher gets `contents: write`. Its protected `release` environment
-restricts tags and reviewers. It receives the ephemeral `GITHUB_TOKEN`,
-validated assets, and public metadata only. Keep dry runs local and offline.
-No parallel publication lane or manual bypass.
+Default to `contents: read`. Only the publisher gets `contents: write`.
+Require `persist-credentials: false` on checkout, reviewed immutable action
+SHAs, job timeouts, and one global `release` concurrency group with
+`cancel-in-progress: false`.
+
+Restrict the repository's protected `release` environment to authorized
+stable tags and the selected reviewer policy. Give the publisher only the
+ephemeral `GITHUB_TOKEN`, validated assets, and public metadata. Exclude
+persistent release secrets and Apple or Sparkle credentials. Keep publisher
+`--dry-run` validation local and offline. Do not add separate preparation,
+dry-run, or manual publication workflows.
 
 ### Secret And Key Topology
 
 Shared organization secrets are `ACG_MACOS_DEVELOPER_ID_APPLICATION_P12_BASE64`,
 `ACG_MACOS_DEVELOPER_ID_APPLICATION_P12_PASSWORD`, `ACG_MACOS_NOTARY_API_KEY_ID`,
 `ACG_MACOS_NOTARY_API_ISSUER_ID`, and `ACG_MACOS_NOTARY_API_PRIVATE_KEY_P8`.
-Require effective repository access without widening selected scope. Reject
-same-name repository or environment overrides. Use team API credentials
-with `notarytool`.
+Accept `all` or `selected` if the target repository has effective access.
+Keep a working selected scope. Reject same-name repository or environment
+overrides. Use one team App Store Connect API key set with `notarytool`.
+Do not use Apple ID or app-specific passwords.
 
-Each app has its own repository Sparkle private Ed25519 key. Verify it against
-the checked-in public key embedded in the app. Prefer stdin for key input.
-Protect recovery ownership. Rotation needs explicit approval and update tests
-from supported versions. Change only one trust root at a time. Follow staged
-DSA migration guidance. A migration requiring a signed DMG falls outside
-the ZIP contract.
+Each app owns a repository secret such as `<APPLICATION>_SPARKLE_PRIVATE_ED_KEY`.
+Never share keys between apps or use a generic organization or environment
+`SPARKLE_PRIVATE_ED_KEY`. Before generating the appcast, match the private key
+to the checked-in public key embedded in the app. Use Sparkle's stdin key
+interface when available.
 
 ### Build And Signing
 
-Complete tests and the unsigned build before exposing Apple or Sparkle secrets.
-Isolate staging. Use a temporary keychain with exactly one valid Developer ID
-Application identity for the expected team. Set it as sole search keychain
-and default before changing key partitions. Restore and verify the original
-search list and default on every exit before removing temporary material.
+Complete credential-free tests and the unsigned build before exposing Apple
+or Sparkle secrets to packaging. Isolate temporary staging. Import a P12 with
+one Developer ID Application identity and its private key. Derive the identity
+from the temporary keychain. Never store its label as a secret. Require one
+usable identity matching the repository selector and Team ID. An Xcode account
+or Apple Development certificate cannot establish Developer ID eligibility.
 
-Check the staged app against repository identity and update settings.
-Resolve Sparkle's `Versions/Current` to a direct child. Sign validated nested
-code inside out without `codesign --deep`. Require strict full verification,
-Hardened Runtime, secure timestamps, correct team and authority, and approved
-entitlements. Outer `get-task-allow` or `disable-library-validation` needs
-a narrow documented exception.
+Make the temporary keychain the sole user search-list keychain and default
+before changing its key partition list. On every exit, including failure and
+cancellation, restore and verify the original search list and default before
+deleting the temporary keychain. Remove private temporary material.
+
+Stage one app matching the declared identity, versions, feed, public key,
+architecture, deployment minimum, and update settings. Resolve Sparkle's
+`Versions/Current` to a safe direct child of `Versions`. Validate its expected
+executable graph. Sign known binaries and nested bundles inside out, then the
+outer app. Never use `codesign --deep` for signing.
+
+Match each signed component to the declared Developer ID identity and Team ID.
+Verify its authority, Hardened Runtime, secure timestamp, and approved
+entitlements.
+Outer `get-task-allow` or `disable-library-validation` needs a narrow repository
+exception supported by current Apple requirements. Verify the complete graph
+and require the equivalent of `codesign --verify --deep --strict --verbose=2`
+on the final bundle.
 
 ### Notarization And Final Assets
 
-The separate upload ZIP must contain the verified signed app. Require a
-bounded wait, matching `Accepted` submission and `notarytool info` results,
-and a log free of errors. Report material warnings. Staple the original app
-and verify ticket, signatures, and Gatekeeper acceptance before final packaging.
+1. Create a separate upload ZIP from the verified signed app. Submit it with
+   the team API key and a bounded wait. Record the submission ID with its
+   source commit and upload SHA-256. Require `Accepted` from submission and
+   `notarytool info`. Read the log. Reject errors and report material warnings.
+2. Staple the original app. Validate its ticket, repeat strict signature
+   checks, and require Gatekeeper acceptance.
+3. Create the public ZIP from the stapled app. Validate archive structure
+   before extraction and verify the extracted app. Generate the Sparkle
+   signature, appcast, and checksum from those exact final bytes.
 
-Only three uploaded assets belong in the public release.
+Never publish the upload ZIP or change the final ZIP after signing and hashing.
+Publish exactly three assets, excluding GitHub-generated source links.
 
-- Final ZIP with one expected app root. Verify archive structure before
-  extraction and check the extracted app. Never publish the upload ZIP.
-- `appcast.xml` with canonical URLs, version, platform minimum, ZIP byte
-  length, and Ed25519 signature verified against the app's public key.
-- Lowercase SHA-256 checksum file for the exact final ZIP.
-
-The ZIP bytes are immutable after signing and hashing.
+- Repository-named ZIP with one expected `.app` root.
+- `appcast.xml` with canonical release and download URLs, version, platform
+  minimum, final ZIP byte length, and Ed25519 signature verified against
+  the checked-in public key.
+- Repository-named lowercase SHA-256 checksum file for that ZIP.
 
 ### Draft Publication And Recovery
 
-Use one private draft per tag after local validation. Reject duplicate releases
-and conflicting public state. Require the exact three assets, matching sizes,
-URLs, GitHub digests, downloaded bytes, and valid source bindings before a
-single publication with `draft=false` and `make_latest=true`.
+Validate local assets before GitHub writes. Reject duplicate same-tag releases
+and conflicting public state. Create or reuse one private draft for the tag
+and replace its assets with the exact three files.
 
-Reconcile uncertain results before further writes. Public reruns are read-only.
-Verify the original metadata and downloads without applying the new-version
-check or comparing a fresh rebuild. Never bypass approvals or notarization.
-Live acceptance requires the exact successful workflow, immutable tag, latest
-public stable release, and verified public assets, including the extracted
-app's identity, ticket, signature graph, and Gatekeeper result.
+Verify the draft and uploads by metadata and downloaded bytes, including
+canonical URLs, sizes, GitHub SHA-256 digests, and artifact validity. Recheck
+the annotated tag, commit, `main` ancestry, and version advance. Publish once
+with `draft=false` and `make_latest=true`. Reconcile uncertain results against
+authoritative state before further writes. Report unresolved status without
+assuming the release is private or public.
+
+Public same-tag reruns are read-only. Verify original metadata and downloads.
+Skip the version advance check. Never replace public assets or compare them
+to a fresh rebuild, whose archive metadata can differ.
+
+Use the target runbook and [notarization recovery](#notarization-recovery).
+Never bypass approval or notarization. Routine recovery excludes manual
+publication of a failed draft and deletion of a public release.
+
+### Trust-Root Changes
+
+Protect recovery access for the Developer ID certificate and each app's
+Sparkle key. Routine releases never create or rotate them. Never change both
+in one update. For an authorized rotation, follow current Sparkle guidance
+and test upgrades from supported versions before retiring old trust material.
+A `SUVerifyUpdateBeforeExtraction` migration requiring a signed DMG falls
+outside this ZIP procedure. Use staged migration from DSA to Ed25519.
+
+### Acceptance
+
+Test changed repository behavior against the applicable contract. Live
+acceptance requires the exact pipeline revision, successful workflow,
+immutable tag, and latest public stable release. Verify downloaded hashes,
+appcast signature and metadata, extracted app identity and version, stapled
+ticket, complete signature graph, and Gatekeeper acceptance. Run authorized
+repository-required app or update checks. Report missing live evidence.
+Local tests alone cannot establish a successful release.
 
 ### Provider References
+
+Check current provider guidance for implementation details.
 
 [Developer ID](https://developer.apple.com/help/account/certificates/create-developer-id-certificates/) ·
 [Notarization](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution) ·

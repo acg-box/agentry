@@ -16,7 +16,7 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Dogfood",
+    "displayName": "Dogfooding",
     "shortDescription": "Try a product as a new user",
     "longDescription": "An independent subagent tries the product without hints. Review the experience or fix confirmed problems and retest with a fresh agent.",
     "developerName": "ACG Box",

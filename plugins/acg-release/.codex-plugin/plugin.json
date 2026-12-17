@@ -25,7 +25,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "ACG Release",
-    "shortDescription": "Release standards for acg-box repositories.",
+    "shortDescription": "Publish signed macOS apps and installers",
     "longDescription": "Audit and operate acg-box macOS releases on GitHub. Follow the Sparkle ZIP standard or the repository’s signed installer PKG procedure, recover Apple notarization submissions, and verify public downloads.",
     "developerName": "ACG Box",
     "category": "Development",

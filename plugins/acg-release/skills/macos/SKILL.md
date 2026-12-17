@@ -1,13 +1,14 @@
 ---
 name: macos
-description: Audit or publish acg-box Developer ID releases on GitHub. Covers Sparkle app ZIPs, signed installer PKGs, and recovery from interrupted Apple notarization.
+description: Audit, migrate, or publish acg-box macOS Developer ID releases on GitHub. Covers Sparkle app ZIPs, signed installer PKGs, and recovery from interrupted Apple notarization.
 ---
 
-# ACG Box macOS releases
+# macOS Releases
 
-Confirm the canonical `acg-box` owner and a supported release format before
-accessing signing material. The target repository owns the product identity,
-commands, tests, and publisher. Keep work read-only where authority is unclear.
+Confirm the canonical `acg-box` owner from the remote and GitHub metadata.
+Use the target repository's product and assets to identify the release format.
+If either check fails, report the gap and leave signing material untouched.
+Keep work read-only where authority is unclear.
 
 Apply [release authority](references/standard.md#scope-and-authority) and the
 relevant [Sparkle ZIP](references/standard.md#sparkle-zip-releases) or

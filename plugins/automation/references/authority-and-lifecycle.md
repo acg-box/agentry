@@ -1,99 +1,49 @@
-# Authority and Lifecycle
+# Automation evidence and lifecycle
 
-This reference owns shared capability, evidence, coverage, and lifecycle detail
-for Codex automation governance. Read it only when the active audit or management
-step needs those details. It does not grant mutation authority; the
-`manage` workflow owns mutation authorization and execution.
+The supported tool and [Scheduled tasks documentation](https://learn.chatgpt.com/docs/automations)
+define scheduler capabilities. Private storage is diagnostic only. Leave
+undocumented behavior unknown. A workload or external service can provide
+guarantees only within its proven scope.
 
-## Capability Authority
+## Evidence
 
-Use the current supported automation-management tool and the official
-[Scheduled tasks documentation](https://learn.chatgpt.com/docs/automations) as
-the capability authority. Discover the live tool contract before each management
-operation. Product surfaces can differ and can change.
+A complete audit needs a documented inventory covering all relevant surfaces.
+State sources, time, known task IDs, exclusions, and run-history limits. Keep
+observed facts distinct from owner declarations, inferences with reasons and
+confidence, and unknowns. Treat unmatched records as possible drift until
+confirmed by a supported readback. Use permission names in place of secrets.
 
-Codex documents schedules, standalone and same-chat tasks, local and worktree
-execution, status and recent-run review, unattended permissions, skills and
-plugins, prompt testing, and early-run review. Do not infer undocumented behavior
-for dependency order, shared-resource locking, concurrency limits, overlap,
-backpressure, retry, timeout, missed-run recovery, timezone evaluation, or atomic
-changes across a group of tasks. If the current tool does not expose a control,
-record it as `application-enforced`, `externally-enforced`, or `unknown`.
+For a proposed change, distinguish authority over a task from authority over
+its workload and access. Check that the tool can change the exact task and
+preserve all other settings. Flag any work that still needs authorization.
 
-This plugin is guidance. It does not add a scheduler, queue, lock service,
-database, daemon, or cross-scheduler control plane.
+## Activation and changes
 
-## Scope and Coverage
+Before activating a task with material effects or dependencies, check
+affected producers, consumers, shared writers, and current runs. Match a safe
+preview or existing evidence to the prompt, model, tools, permissions, target,
+and environment. A preview cannot prove execution. Confirm who receives
+failure notifications and how to recover or retire the task.
 
-No single observed source proves a complete automation portfolio unless that
-source has a documented complete-list contract for every surface in scope. Every
-audit must record:
+Create staged tasks paused when supported. Otherwise disclose the risk of
+immediate activation before creation. Missing evidence blocks only the
+activation that depends on it. An authorized paused definition can still
+proceed.
 
-- observation time;
-- enumeration sources and known stable IDs;
-- included schedulers, devices, projects, threads, and task types;
-- excluded or unavailable surfaces;
-- run-history window and evidence freshness;
-- fields that are declared, observed, inferred, or unknown.
+Consumers must support producer changes before the switch. When compatibility
+is uncertain, pause affected tasks within authority. Before an incompatible
+change, require run evidence that active work has finished. A pause alone
+cannot prove this. If run state is unknown, keep the tasks paused.
 
-Call the result a `scoped audit` when complete enumeration is unavailable. Do not
-claim global duplicate absence, complete dependency coverage, or global drift from
-a scoped audit. A user declaration can fill a contract gap, but it remains
-declared evidence until observed.
+Stage changes to interdependent tasks or shared writers one at a time unless
+the tool guarantees atomicity. Check initial outcomes and effects. Restore the
+prior definition within authority if verification or compatibility fails.
+Report the affected IDs, verified state, and any pending checks or rollback.
 
-Follow the live tool's own inventory instructions. A local definition file can be
-useful diagnostic evidence when the tool directs its use. An internal database or
-file layout is not a stable public control API. Never mutate it.
+## Retirement
 
-## Evidence Labels
-
-- `observed`: directly read from a supported surface or run record, with time.
-- `declared`: supplied by an owner or checked-in workload contract.
-- `inferred`: derived from a prompt, name, target, or behavior. State the reason
-  and confidence.
-- `unknown`: material evidence is missing, contradictory, stale, or outside the
-  reachable surface.
-
-Names and schedules do not prove dependency, duplication, or conflict. A clustered
-start is a possible collision window. Actual overlap needs start and finish
-evidence. Harm needs a shared effect, exhausted capacity, or failed contract.
-
-## Lifecycle Gates
-
-### Design
-
-Define the task contract and the graphs needed for its coordination risks before
-activation. The `manage` workflow selects prompt validation: safe preview,
-applicable existing evidence, or authorized workload execution. Match that evidence
-to the intended model, tools, permissions, target, and execution environment;
-retain untested behavior and required activation evidence as separate gaps.
-
-### Stage
-
-For a change that needs staged activation, create paused when the current surface
-supports it. Simple reminders and independent read-only follow-ups use the
-`manage` fast path and current tool defaults. Read back the definition. If
-paused creation is unavailable, disclose the immediate-activation risk.
-
-### Activate and Observe
-
-Activate one new dependency edge, shared-writer change, or incompatible protocol
-change at a time. Review the first runs. Observe outcomes and side effects, not
-only scheduler wakeups.
-
-### Change
-
-Snapshot prior definitions and prepare rollback. Prepare consumer compatibility
-before changing producer output or receipt protocols. Apply it only with separate
-repository or workload authority. A pause blocks new activations but does not prove
-quiescence. Establish that active work has drained from supported evidence before
-an incompatible change. Related mutations are not atomic unless the current
-surface proves that they are.
-
-### Retire
-
-Pause, establish quiescence, and preserve required run evidence and outputs.
-Remove or migrate consumers, clean exact worktrees, or revoke exact task-specific
-access only with separate explicit authority. Otherwise report those steps as
-pending. Delete the automation only with explicit authority and a clear retention
-decision. If active-run state is unknown, leave the task paused.
+Pause first. Confirm from run records that no work remains active. Check that
+no consumer needs the task. Resolve retention and preserve required outputs
+and history. Keep the task paused while any of these checks remain open.
+Delete only with explicit approval for that task. Verify deletion and report
+pending cleanup. Avoid promises of recovery without evidence.

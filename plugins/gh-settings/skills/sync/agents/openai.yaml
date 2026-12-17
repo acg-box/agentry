@@ -1,4 +1,4 @@
 interface:
-  display_name: "Sync GitHub Governance"
-  short_description: "Centralize governance and reconcile drift"
+  display_name: "GitHub Settings"
+  short_description: "Compare GitHub settings with policy and apply approved changes"
   default_prompt: "Use $gh-settings:sync to audit organization-wide GitHub governance, centralize supported controls, and reconcile only approved repository residuals."

@@ -2,46 +2,46 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/acg-release.md": {
-      "gitHead": "6aeae3afb39a68d442072350fde30989cd41ba9c",
-      "sourceFingerprint": "sha256:090cb4b842162ad40a25dfc53bd6a02ac781dafa7fcfd76cb92ef74eec6b494c",
-      "pageVersion": "sha256:589d2812a666b816eb4a666425b4978c65457079edf3873b9d667bddaa771ad9",
+      "gitHead": "60d57b0e4ed9ad51c082bb69a2b52c3433d48f65",
+      "sourceFingerprint": "sha256:544310a01f05ce5203659bf7a2c253877da66d7c61af563cea90153c079c3d1d",
+      "pageVersion": "sha256:f51ce504e6a2f24509fceb84efb9db25da6bf92def2cc54bc26fc8627934f88c",
       "completedBy": "codex",
-      "completedRunId": "2f30958a-bcdc-47e7-b246-fa1f4eaeafe7"
+      "completedRunId": "9c1c59f8-5821-4ddc-ac36-6803e4468f87"
     },
     "/openwiki/automation.md": {
-      "pageVersion": "sha256:d578b159351ea256e271c3e8572ffd54cfbc1af8fc51d2d7a803916a5911f211",
+      "gitHead": "60d57b0e4ed9ad51c082bb69a2b52c3433d48f65",
+      "sourceFingerprint": "sha256:544310a01f05ce5203659bf7a2c253877da66d7c61af563cea90153c079c3d1d",
+      "pageVersion": "sha256:42e2dd3ffe0ff22d8135ac8b048996f2dd01412bb6d05c98d5e8354fd9087b36",
       "completedBy": "codex",
-      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
-      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
-      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
+      "completedRunId": "9c1c59f8-5821-4ddc-ac36-6803e4468f87"
     },
     "/openwiki/dogfood.md": {
-      "pageVersion": "sha256:c0e3be6749340f3524035cab5816df3f8d548d11487f39bd37ebe3cc4178f0d0",
+      "gitHead": "60d57b0e4ed9ad51c082bb69a2b52c3433d48f65",
+      "sourceFingerprint": "sha256:544310a01f05ce5203659bf7a2c253877da66d7c61af563cea90153c079c3d1d",
+      "pageVersion": "sha256:58efc18973d6fdac241cad5bb206cac0849167963cd2d027708c493b1b8587fa",
       "completedBy": "codex",
-      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
-      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
-      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
+      "completedRunId": "9c1c59f8-5821-4ddc-ac36-6803e4468f87"
     },
     "/openwiki/gh-settings.md": {
-      "gitHead": "6cc1321108f2d6eb6aee5fea114671be612508e6",
-      "sourceFingerprint": "sha256:152d864d581feba9369d1121aac7c2cae1477f7cc26c4cb0d3a20f7ca90b8a00",
-      "pageVersion": "sha256:2c8accd0c37249f841240d4e19f9c1f2a0dbf5dee2e6263ce39079f2851d2d82",
+      "gitHead": "60d57b0e4ed9ad51c082bb69a2b52c3433d48f65",
+      "sourceFingerprint": "sha256:544310a01f05ce5203659bf7a2c253877da66d7c61af563cea90153c079c3d1d",
+      "pageVersion": "sha256:5d932730b28a1c865c5ad3a8e4c7992ed105bec7bef428a2089b0ccb6392956a",
       "completedBy": "codex",
-      "completedRunId": "75e0ceea-f336-4a7b-9623-d8ec92ba7ce7"
+      "completedRunId": "9c1c59f8-5821-4ddc-ac36-6803e4468f87"
     },
     "/openwiki/operations.md": {
-      "pageVersion": "sha256:51933bfa9eb1205ac5f3797bc21c63f9854429dca4818eabd3e7f3670cf9adc5",
+      "pageVersion": "sha256:7a8844f0e2f83f2e57efd3345c663e9795a2b3801fcf9bc19789dd1f22d79326",
       "completedBy": "codex",
-      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
-      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
-      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
+      "completedRunId": "8a87ac3f-954d-4cf8-b7fc-e5b0d97dc59d",
+      "gitHead": "482c333725c201f645232c3008584136cb5b201a",
+      "sourceFingerprint": "sha256:fdb63573b7c26127bf430f9aacf66d5b58f01c351ffe050fd5ea22f9c1d196d4"
     },
     "/openwiki/quickstart.md": {
-      "pageVersion": "sha256:02fde7cd5b8e91258211cb19040aad2b7d7ce1d1e2f68ab6476c982cb88d3000",
+      "gitHead": "60d57b0e4ed9ad51c082bb69a2b52c3433d48f65",
+      "sourceFingerprint": "sha256:544310a01f05ce5203659bf7a2c253877da66d7c61af563cea90153c079c3d1d",
+      "pageVersion": "sha256:4d2c08299710581bcd89962630f76eb16873634738872d965618fbd1fd30b88d",
       "completedBy": "codex",
-      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
-      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
-      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
+      "completedRunId": "9c1c59f8-5821-4ddc-ac36-6803e4468f87"
     }
   }
 }

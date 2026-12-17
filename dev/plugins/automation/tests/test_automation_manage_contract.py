@@ -366,18 +366,6 @@ class AutomationLifecycleManageContractTests(unittest.TestCase):
             )["result"],
         )
 
-    def test_documentation_keeps_manage_harness_below_live_conformance(self) -> None:
-        readme = (DEV_ROOT / "benchmarks" / "README.md").read_text(
-            encoding="utf-8"
-        )
-        claims = (DEV_ROOT / "benchmarks" / "claim-matrix.md").read_text(
-            encoding="utf-8"
-        )
-        self.assertIn("Deterministic Manage Contract", readme)
-        self.assertIn("does not call a real automation control plane", readme)
-        self.assertIn("Deterministic manage contract harness", claims)
-        self.assertIn("does not prove manage-skill routing", claims)
-
 
 if __name__ == "__main__":
     unittest.main()

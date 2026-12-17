@@ -1,32 +1,41 @@
-"""Verify the migrated runtime package boundary and release identity."""
+"""Check the directories installed from this marketplace."""
+
 import json
-from fnmatch import fnmatch
 from pathlib import Path
+import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[4]
 
-class PackageBoundaryTests(unittest.TestCase):
-    def test_runtime_selection_contains_only_installed_assets(self):
-        runtime = ROOT / "plugins/automation"
-        manifest = json.loads((runtime / ".codex-plugin/plugin.json").read_text())
-        files = set()
-        for path in runtime.rglob("*"):
-            self.assertFalse(path.is_symlink(), str(path))
-            if path.is_file():
-                files.add(path.relative_to(runtime).as_posix())
-        selected = {name for name in files if any(fnmatch(name, pattern)
-                    for pattern in manifest["package"]["include"])}
-        self.assertEqual(files, selected)
-        self.assertEqual({name.split("/")[0] for name in files},
-                         {".codex-plugin", "references", "scripts", "skills"})
-        self.assertTrue(all(not name.endswith(".pyc") for name in files))
 
-    def test_marketplace_versions_and_local_sources_match(self):
+class PackageBoundaryTests(unittest.TestCase):
+    def test_marketplace_installs_self_contained_plugins(self):
         catalog = json.loads((ROOT / ".agents/plugins/marketplace.json").read_text())
         version = (ROOT / "VERSION").read_text().strip()
+        self.assertCountEqual(
+            [p.name for p in (ROOT / "plugins").iterdir() if p.is_dir()],
+            [entry["name"] for entry in catalog["plugins"]],
+        )
         for entry in catalog["plugins"]:
-            runtime = ROOT / entry["source"]["path"]
-            manifest = json.loads((runtime / ".codex-plugin/plugin.json").read_text())
-            self.assertEqual(entry["name"], manifest["name"])
-            self.assertEqual(version, manifest["version"])
+            with self.subTest(plugin=entry["name"]):
+                runtime = ROOT / entry["source"]["path"]
+                self.assertEqual(runtime, ROOT / "plugins" / entry["name"])
+                self.assertFalse(runtime.is_symlink())
+                manifest = json.loads((runtime / ".codex-plugin/plugin.json").read_text())
+                self.assertEqual(manifest["name"], entry["name"])
+                self.assertEqual(manifest["version"], version)
+                self.assertNotIn("package", manifest)
+                self.assertFalse({"hooks", "mcpServers", "apps", "scripts"} & manifest.keys())
+                self.assertTrue(any((runtime / manifest["skills"]).glob("*/SKILL.md")))
+                for path in runtime.rglob("*"):
+                    self.assertFalse(path.is_symlink(), path)
+                    self.assertNotIn(path.name, {"dev", "tests", "__pycache__"}, path)
+                    self.assertNotEqual(path.suffix, ".pyc", path)
+                    if path.suffix != ".md":
+                        continue
+                    for link in re.findall(r"\]\(([^)]+)\)", path.read_text()):
+                        if link.startswith(("https://", "#")):
+                            continue
+                        target = (path.parent / link.split("#")[0]).resolve()
+                        self.assertTrue(target.is_relative_to(runtime), link)
+                        self.assertTrue(target.is_file(), target)

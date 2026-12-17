@@ -20,7 +20,9 @@ preserve all other settings. Flag any work that still needs authorization.
 ## Activation and changes
 
 Before activating a task with material effects or dependencies, check
-affected producers, consumers, shared writers, and current runs. Match a safe
+[timing and capacity](contract-and-coordination.md#timing-and-capacity),
+including the time zone, downtime, and catch-up behavior. Check affected
+producers, consumers, shared writers, and current runs. Match a safe
 preview or existing evidence to the prompt, model, tools, permissions, target,
 and environment. A preview cannot prove execution. Confirm who receives
 failure notifications and how to recover or retire the task.
@@ -35,10 +37,11 @@ is uncertain, pause affected tasks within authority. Before an incompatible
 change, require run evidence that active work has finished. A pause alone
 cannot prove this. If run state is unknown, keep the tasks paused.
 
-Stage changes to interdependent tasks or shared writers one at a time unless
-the tool guarantees atomicity. Check initial outcomes and effects. Restore the
-prior definition within authority if verification or compatibility fails.
-Report the affected IDs, verified state, and any pending checks or rollback.
+Stage related definitions separately unless the tool updates them atomically.
+Even then, activate one dependency, shared-writer, or incompatible protocol
+change at a time. Verify the first run and its effects before proceeding.
+If verification or compatibility fails, restore the prior definition when
+authorized. Report affected IDs, verified state, and pending recovery work.
 
 ## Retirement
 

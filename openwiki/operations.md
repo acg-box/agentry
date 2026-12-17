@@ -22,16 +22,18 @@ sources:
     resource: repo://plugins/acg-release/.codex-plugin/plugin.json
   - id: openwiki-source-8c2e488cb190ab33220905a0
     resource: repo://plugins/automation/.codex-plugin/plugin.json
+  - id: openwiki-source-c9b26c1c7a70b8abe64aff33
+    resource: repo://plugins/dogfood/.codex-plugin/plugin.json
   - id: openwiki-source-76d8051b07974472959e6838
     resource: repo://plugins/gh-settings/.codex-plugin/plugin.json
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-10-10T15:43:04.178Z" }
+generated: { by: "codex", at: "2026-12-17T05:14:41.098Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-28T16:29:56.627Z
+    at: 2026-12-17T05:14:41.098Z
 ---
 
 # Install And Validation
@@ -45,10 +47,11 @@ codex plugin marketplace add acg-box/agentry --ref main
 codex plugin add gh-settings@acg-box
 codex plugin add acg-release@acg-box
 codex plugin add automation@acg-box
+codex plugin add dogfood@acg-box
 ```
 
-The marketplace entries at `.agents/plugins/marketplace.json` resolve all three
-local plugin sources. Installation is outside ordinary source validation; use a
+The marketplace entries at `.agents/plugins/marketplace.json` resolve all four
+local plugin sources. Installation is separate from validation. Use a
 fresh task to verify that Codex loaded a newly installed version.
 
 ## Repository Checks
@@ -60,7 +63,7 @@ cargo make check
 ```
 
 `Makefile.toml` composes `check-json`, `fmt-check`, and `test-automation`. `check-json` parses
-`.agents/plugins/marketplace.json` and all three plugin manifests with Python's
+`.agents/plugins/marketplace.json` and all four plugin manifests with Python's
 standard library. `fmt-check` checks `.taplo.toml` and `Makefile.toml` with Taplo.
 `test-automation` runs the migrated Python unit tests and package-boundary checks.
 Tests use temporary local fixtures and do not access a real scheduler.
@@ -90,6 +93,7 @@ python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_
   plugins/acg-release/skills/macos
 ```
 
+Validate [`dogfood`](dogfood.md) and its `test` skill the same way.
 Also validate `plugins/automation` and both of its skills, `audit` and `manage`.
 Its `package` manifest extension is checked by the package-boundary tests.
 
@@ -110,7 +114,7 @@ Ubuntu job with a five-minute timeout, installs `cargo-make`, Taplo, and ripgrep
 runs `cargo make check`. Pull-request runs may be canceled when superseded; `main` runs
 are not canceled.
 
-`VERSION` is `0.1.2`. Change it and every plugin manifest together only for an explicit
+`VERSION` is `0.1.3`. Change it and every plugin manifest together only for an explicit
 release. This repository has no publication workflow. Full verification or plugin
 installation does not authorize publishing, deploying, or changing CI policy.
 

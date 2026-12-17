@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:c0e3be6749340f3524035cab5816df3f8d548d11487f39bd37ebe3cc4178f0d0",
+  "claims": [
+    {
+      "id": "claim_bfcfbb0fbd3c4195b27658ed13d2c081",
+      "statement": "Dogfood uses a fresh subagent with the user goal and public product surfaces, without expected steps or prior findings.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/dogfood/skills/test/SKILL.md#L14-L22",
+          "version": "repo-lines-v1:sha256:07e543599542184a0ceee40b32cc6af2e2dab946755b54159d039c8d4e2dea1c:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjU3ZTYwZGM5MDNmZjM1ZDg3YTJmZmI3MTljM2UwZDg2ZDI3YjA2ZjY0OWU5ZjM5OTYyN2M2ZGE0YzllNTkzMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjMzMzUzYzE3NzJmMGYzZDJlMDk4Yzk2Zjg4ZDhkZTFjYmI0YmMyZjY0YzA3ODNkOThkM2I3NWVhMjdlOTQ4ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWFiODNiMGYzY2RlZjYyNTk2OWNjZDZlMjdlY2FiMmMzZmRhNjg4ODk3MmIzODYyYmVmMzgwOTk1NGZjNzUyZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTg5MmI0NmZhNmIzNjczOWEzNDI2ZWEyODFmM2JmMmEyYjA3OWFmNTg2OTliOWYxYTBjZjRlNzYyOTJkN2NjMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d2c86065d8e74750aed68375537af29f",
+      "statement": "Review-only requests end without edits. Authorized fixes require a new tester to repeat the original goal on the corrected build.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/dogfood/skills/test/SKILL.md#L24-L29",
+          "version": "repo-lines-v1:sha256:708816fc8733e2df84abe078148219f01f067c3ef9f75d1e536e14cac697d48e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDRhNjNiOWU2NmRmNGZiZjc1OWE4NjU1NTJmMjc4OTliZWM3YzQ0YTJmMGMzOWUzNjMwMGE3MGMzOGJjZjRjNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmEwZTE3NGIxODQxNmZkNDNiOGZhMWE2NDQ2ODkxZGQxNjNlN2QyOTgyOTY2MmJjYmE2NDBhNGQxYjk1MWE5OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmFmZTMzMzdkNDQ5YTJhZGFkZmZiYzY0MDg3ZTA1OWIwZjhkM2YzOTY5NzYzZTUxYzlkOGQxYzRmOTU1YzkyNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-17T05:14:41.098Z"
+  }
+}

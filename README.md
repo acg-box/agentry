@@ -36,6 +36,12 @@ or invoke `$acg-release:macos` after installation.
 changes. It includes a read-only analyzer for normalized portfolio snapshots.
 Use `$automation:audit` or `$automation:manage` after installation.
 
+### Dogfood
+
+[`$dogfood:test`](plugins/dogfood/skills/test/SKILL.md) uses a fresh subagent
+to try a product as a first-time user. Request a review or ask for fixes
+and a retest.
+
 ## Install
 
 Add this Git marketplace, then install the optional plugins:
@@ -45,11 +51,12 @@ codex plugin marketplace add acg-box/agentry --ref main
 codex plugin add gh-settings@acg-box
 codex plugin add acg-release@acg-box
 codex plugin add automation@acg-box
+codex plugin add dogfood@acg-box
 ```
 
-The release and GitHub settings plugins contain instructions only. Automation
-also includes a local read-only analyzer. The plugins have no hook, app, MCP
-server, bundled credential, or network client. Installation does not
+These plugins include guidance. Automation also includes a local read-only
+analyzer. The plugins have no hook, app, MCP server, bundled credential,
+or network client. Installation does not
 authorize GitHub settings changes, repository changes, CI changes, releases, or
 deployments. See the repository [privacy policy](PRIVACY.md).
 
@@ -60,6 +67,7 @@ deployments. See the repository [privacy policy](PRIVACY.md).
 | `plugins/gh-settings/` | Installable GitHub settings runtime |
 | `plugins/acg-release/` | Installable ACG Box release-standard runtime; current `macos` skill only |
 | `plugins/automation/` | Automation guidance and read-only portfolio analyzer |
+| `plugins/dogfood/` | First-use testing guidance |
 | `dev/plugins/automation/` | Synthetic fixtures, tests, and benchmark tools |
 | `openwiki/` | Repository context and maintainer operations |
 | `.agents/plugins/marketplace.json` | Marketplace discovery |

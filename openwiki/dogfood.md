@@ -1,18 +1,18 @@
 ---
 type: Workflow
-title: First-use testing
-description: How Dogfood tests a user goal independently and verifies a fix without coaching the tester.
+title: Dogfooding
+description: How Dogfooding tests a user goal independently and verifies a fix without coaching the tester.
 tags: [dogfood, usability, subagents]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:14:41.098Z
+    at: 2026-12-17T05:48:11.542Z
 sources:
   - id: openwiki-source-3b475001cd509dba0b4b55b1
     resource: repo://plugins/dogfood/skills/test/SKILL.md
-generated: { by: "codex", at: "2026-12-17T05:14:41.098Z" }
+generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
 ---
 
-# First-use testing
+# Dogfooding
 
 Use [`$dogfood:test`](../plugins/dogfood/skills/test/SKILL.md) to find where
 a new user gets stuck. For example, give the tester a sample account and

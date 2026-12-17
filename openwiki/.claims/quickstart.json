@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:02fde7cd5b8e91258211cb19040aad2b7d7ce1d1e2f68ab6476c982cb88d3000",
+  "pageVersion": "sha256:4d2c08299710581bcd89962630f76eb16873634738872d965618fbd1fd30b88d",
   "claims": [
     {
       "id": "claim_fa6907a5e9da4f7fba94258ef9c13755",
@@ -11,8 +11,8 @@
           "version": "repo-file-v1:sha256:679b830425a4503d28164c6a5865be3856218ac0d0aad9f4280ced45f7b04ce5"
         },
         {
-          "resource": "repo://README.md#L15-L56",
-          "version": "repo-lines-v1:sha256:a6304faadb2ce3ae36ef09d0e2671427c85acadfba51248991553ebc241ce590:eyJzZWxlY3RlZExpbmVDb3VudCI6NDIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImFiMDZkZDc0ZmQxNjk1MzAwNGRhNDU4NWZjYWEzMzYzZTY5YmVlNjY0MGI2M2JiYzFhNDk5ZTc0YzcyNDgxNzEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjQ3YTE4MWJkMGYwYWViNWY0Njk5ZTAxZDlhZjk1MzUwMDA5YTA4ZmYzMDM1NzRjYjExMGMzZDY1ZWFjMmVlZmMifQ"
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
         }
       ]
     },
@@ -22,13 +22,31 @@
       "evidence": [
         {
           "resource": "repo://plugins/acg-release/skills/macos/SKILL.md",
-          "version": "repo-file-v1:sha256:32aa2509212e73e30024ed119c683f92717df6a6b4a1b4339e01ce3e15c910cd"
+          "version": "repo-file-v1:sha256:9feb313ead27bab9f3ec346d34f611dbcfa751be398af9b53e3d9b651d841ab4"
+        }
+      ]
+    },
+    {
+      "id": "claim_302b7b78fb52445c995a255bd7d10e4a",
+      "statement": "The runtime and development trees are separate. The Automation analyzer processes local snapshots.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md",
+          "version": "repo-file-v1:sha256:f05d9787c31488003f5f27d6bee5be978773f5dae1cd9d2409bd0429463e18ad"
+        },
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
+        },
+        {
+          "resource": "repo://plugins/automation/references/portfolio-analysis.md",
+          "version": "repo-file-v1:sha256:b3d916db5e3a9ee2ca83b6f92ff145d7500be994547fc8a93857afb34e7fcbf1"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:14:41.098Z"
+    "at": "2026-12-17T05:48:11.542Z"
   }
 }

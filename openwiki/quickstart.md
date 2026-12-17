@@ -14,55 +14,39 @@ openwiki:
 sources:
   - id: openwiki-source-8e7150eb410f39fb723ea62d
     resource: repo://.agents/plugins/marketplace.json
+  - id: openwiki-source-8037e2358a2c4f9b2c722a11
+    resource: repo://AGENTS.md
   - id: openwiki-source-d2e490658308bc4b4744931f
     resource: repo://plugins/acg-release/skills/macos/SKILL.md
+  - id: openwiki-source-50ee29f550eb1fac8155dbd7
+    resource: repo://plugins/automation/references/portfolio-analysis.md
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "codex", at: "2026-12-17T05:14:41.098Z" }
+generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:14:41.098Z
+    at: 2026-12-17T05:48:11.542Z
 ---
 
 # Repository Quickstart
 
-## What This Repository Is
-
-Agentry (`acg-box/agentry`) publishes small ACG Box engineering standards as Codex plugins.
-
-- [`dogfood`](dogfood.md) tests first use with an independent tester.
-- [`automation`](automation.md) owns Scheduled-task audit, management, and local snapshot analysis.
-- [`gh-settings`](gh-settings.md) owns GitHub governance profiles.
-- [`acg-release`](acg-release.md) owns the ACG Box macOS release standard.
-
-Installable runtime belongs under `plugins/`; Automation includes a local
-read-only Python analyzer. Its tests and synthetic benchmarks belong under
-`dev/plugins/automation/`. Maintainer navigation belongs under `openwiki/`.
-
-## Start Here
-
-1. Read root [`AGENTS.md`](../AGENTS.md) for authority and work boundaries.
-2. Follow the plugin link above for the workflow you are changing.
-3. Read [Install And Validation](operations.md) for narrow checks and release limits.
-4. Before changing runtime behavior, read the relevant canonical sections for
-   the selected plugin.
+Agentry publishes ACG Box practices on the `acg-box` marketplace. Read
+[AGENTS.md](../AGENTS.md) for project guidance. Use the skill and its
+references for decisions that affect an actual task.
 
 ## Task Routing
 
-| Change area or user intent | Relevant wiki page | Exact source entry points | Important symbols or types | Focused tests | Minimal validation command |
-| --- | --- | --- | --- | --- | --- |
-| Change first-use testing | [Dogfood](dogfood.md) | `plugins/dogfood/skills/test/SKILL.md` | `$dogfood:test` | Skill Creator validator | `python3 .../quick_validate.py plugins/dogfood/skills/test` |
-| Change Automation guidance or analysis | [Automation](automation.md) | `plugins/automation/`, `dev/plugins/automation/` | audit, manage, snapshot schema | Python unit and boundary tests | `cargo make test-automation` |
-| Change GitHub settings guidance | [GitHub Settings](gh-settings.md) | `plugins/gh-settings/skills/sync/SKILL.md`, `plugins/gh-settings/skills/sync/references/standard.md` | `sync`, central-first authority, exact drift preview, automatic dependency submission, free Dependabot baseline | Skill Creator `quick_validate.py` | `python3 .../quick_validate.py plugins/gh-settings/skills/sync` |
-| Change the ACG Box macOS release standard | [ACG Release: macOS](acg-release.md) | `plugins/acg-release/skills/macos/SKILL.md`, `plugins/acg-release/skills/macos/references/standard.md` | `acg-release`, `macos`, canonical owner `acg-box`, Developer ID, notarization recovery, Sparkle ZIP, installer PKG, public download verification | Skill Creator `quick_validate.py` | `python3 .../quick_validate.py plugins/acg-release/skills/macos` |
-| Change plugin metadata or installability | [Install And Validation](operations.md) | `plugins/*/.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json`, `VERSION` | `acg-box`, shared plugin version | Plugin Creator `validate_plugin.py` | Run the validator for each changed plugin |
-| Change repository checks or formatting | [Install And Validation](operations.md) | `Makefile.toml`, `.taplo.toml` | `check`, `check-json`, `fmt-check` | `cargo make check` | `cargo make check` |
-| Change CI triggers or release boundaries | [Install And Validation](operations.md) | `.github/workflows/check.yml`, `PRIVACY.md` | `Check`, `contents: read` | GitHub `Check` workflow | `cargo make check` |
-| Update repository navigation | this page and linked concepts | `README.md`, `AGENTS.md`, `openwiki/` | repository ownership statements | Markdown link review | `cargo make check` |
+| Workflow | Invocation | Scope |
+| --- | --- | --- |
+| [Dogfooding](dogfood.md) | `$dogfood:test` | Independent first use, confirmed fixes, and fresh retests |
+| [Schedule Audit](automation.md) | `$automation:audit` | Read-only task review and snapshot analysis |
+| [Scheduling](automation.md) | `$automation:manage` | Task design and authorized changes |
+| [GitHub Settings](gh-settings.md) | `$gh-settings:sync` | Organization and repository governance |
+| [macOS Releases](acg-release.md) | `$acg-release:macos` | Sparkle ZIPs, installer PKGs, and notarization recovery |
 
-The validator paths above are relative to `${CODEX_HOME:-$HOME/.codex}/skills/.system`
-and require an isolated environment with PyYAML; see [Operations](operations.md).
+## Development
 
-## Backlog
-
-No evidence-backed documentation area is currently deferred.
+Installable files live under `plugins/`. Automation includes a read-only
+Python analyzer. Its tests and synthetic benchmarks live under
+`dev/plugins/automation/`. See [installation and validation](operations.md)
+for local checks, package verification, and release limits.

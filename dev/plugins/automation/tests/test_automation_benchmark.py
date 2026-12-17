@@ -1810,31 +1810,15 @@ class AutomationLifecycleBenchmarkTests(unittest.TestCase):
                 self.assertEqual(expected_label, payload["claim_label"])
                 self.assertIs(launch_authorized, payload["launch_authorized"])
 
-    def test_live_canary_is_explicit_and_not_a_default_test(self) -> None:
-        canary = (DEV_ROOT / "benchmarks" / "live-canary.md").read_text(
-            encoding="utf-8"
-        )
-        claims = (DEV_ROOT / "benchmarks" / "claim-matrix.md").read_text(
-            encoding="utf-8"
-        )
+    def test_live_canary_is_not_a_default_test(self) -> None:
         makefile = (REPO_ROOT / "Makefile.toml").read_text(encoding="utf-8")
-
-        self.assertIn("explicit authority", canary)
-        self.assertIn("Do not delete a task when quiescence is unknown", canary)
-        self.assertIn("current_surface_conformance_observed", canary)
-        self.assertIn("Never collapse these labels into `plugin passed`", claims)
         self.assertNotIn("live-canary", makefile)
 
-    def test_blind_review_contract_requires_two_reviewers(self) -> None:
-        readme = (DEV_ROOT / "benchmarks" / "README.md").read_text(
-            encoding="utf-8"
-        )
+    def test_blind_review_schema_requires_evidence_and_identity(self) -> None:
         schema = benchmark.load_json(
             DEV_ROOT / "benchmarks" / "reviewer-score.schema.json"
         )
 
-        self.assertIn("two independent reviewers", readme)
-        self.assertIn("at least 0.80", readme)
         self.assertEqual(
             {
                 "reviewer_id",

@@ -12,6 +12,10 @@ class PackageBoundaryTests(unittest.TestCase):
     def test_marketplace_installs_self_contained_plugins(self):
         catalog = json.loads((ROOT / ".agents/plugins/marketplace.json").read_text())
         version = (ROOT / "VERSION").read_text().strip()
+        self.assertCountEqual(
+            [p.name for p in (ROOT / "plugins").iterdir() if p.is_dir()],
+            [entry["name"] for entry in catalog["plugins"]],
+        )
         for entry in catalog["plugins"]:
             with self.subTest(plugin=entry["name"]):
                 runtime = ROOT / entry["source"]["path"]

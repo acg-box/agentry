@@ -18,11 +18,7 @@ dependencies = ["check-json", "fmt-check", "test-automation"]
 workspace = false
 script_runner = "@shell"
 script = [
-	"python3 -m json.tool .agents/plugins/marketplace.json >/dev/null",
-	"python3 -m json.tool plugins/gh-settings/.codex-plugin/plugin.json >/dev/null",
-	"python3 -m json.tool plugins/acg-release/.codex-plugin/plugin.json >/dev/null",
-	"python3 -m json.tool plugins/automation/.codex-plugin/plugin.json >/dev/null",
-	"python3 -m json.tool plugins/dogfood/.codex-plugin/plugin.json >/dev/null",
+	'for manifest in .agents/plugins/marketplace.json plugins/*/.codex-plugin/plugin.json; do python3 -m json.tool "$manifest" >/dev/null || exit 1; done',
 ]
 
 # Format

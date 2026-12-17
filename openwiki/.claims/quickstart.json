@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:4d2c08299710581bcd89962630f76eb16873634738872d965618fbd1fd30b88d",
+  "pageVersion": "sha256:a032c457f8bc1ddb93d16f9a715c1be999d41574b107553576c6960582d2e6a4",
   "claims": [
     {
       "id": "claim_fa6907a5e9da4f7fba94258ef9c13755",
@@ -22,7 +22,7 @@
       "evidence": [
         {
           "resource": "repo://plugins/acg-release/skills/macos/SKILL.md",
-          "version": "repo-file-v1:sha256:9feb313ead27bab9f3ec346d34f611dbcfa751be398af9b53e3d9b651d841ab4"
+          "version": "repo-file-v1:sha256:d9e04c7698050d11b2fc98a4c01a679ad5fc3881c807af2be0b71239c23a16ff"
         }
       ]
     },
@@ -47,6 +47,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:48:11.542Z"
+    "at": "2026-12-17T06:44:12.775Z"
   }
 }

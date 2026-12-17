@@ -13,13 +13,13 @@ openwiki:
   validation_commands: [cargo make check]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:48:11.542Z
+    at: 2026-12-17T06:44:12.775Z
 sources:
   - id: openwiki-source-333c987ac700e02719816f1f
     resource: repo://plugins/acg-release/skills/macos/references/standard.md
   - id: openwiki-source-d2e490658308bc4b4744931f
     resource: repo://plugins/acg-release/skills/macos/SKILL.md
-generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
+generated: { by: "codex", at: "2026-12-17T06:44:12.775Z" }
 ---
 
 # macOS Releases
@@ -29,9 +29,11 @@ metadata, and canonical release standard. It is instruction-only. Target
 repositories own executable release workflows and product-specific adapters.
 
 Use the [skill](../plugins/acg-release/skills/macos/SKILL.md) for applicability
-and task scope. Use the [standard](../plugins/acg-release/skills/macos/references/standard.md)
+and confirm the owner and supported format before accessing signing material.
+Use the [standard](../plugins/acg-release/skills/macos/references/standard.md)
 to choose the Sparkle ZIP procedure or the target repository's installer PKG
-procedure. Both use the same recovery section when Apple's notary service
+procedure. The Sparkle publisher must run in the protected `release`
+environment. Both formats use the same recovery section when Apple's notary service
 reports a missing agreement or an interrupted submission. The PKG procedure
 supports a local publisher when the target repository defines one.
 

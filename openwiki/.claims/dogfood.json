@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:58efc18973d6fdac241cad5bb206cac0849167963cd2d027708c493b1b8587fa",
+  "pageVersion": "sha256:76129023c9090ea73e985e87dcef842daf66654fe8a8ba3152c0ee9b2641ddd0",
   "claims": [
     {
       "id": "claim_bfcfbb0fbd3c4195b27658ed13d2c081",
-      "statement": "Dogfooding starts a fresh subagent with a goal and public product surfaces, without hints or prior findings.",
+      "statement": "A fresh subagent uses a goal and public surfaces without hints or prior findings. Broad reviews cover first use with an unused test account when needed.",
       "evidence": [
         {
           "resource": "repo://plugins/dogfood/skills/test/SKILL.md",
-          "version": "repo-file-v1:sha256:b9d3d83a85d51773ecd3557ad122e128da489df4b140e41dbc4b07b2604572d0"
+          "version": "repo-file-v1:sha256:6a2b75a2a515d91028537965275787678ad5427348079441f5f212632f84178c"
         }
       ]
     },
@@ -18,13 +18,13 @@
       "evidence": [
         {
           "resource": "repo://plugins/dogfood/skills/test/SKILL.md",
-          "version": "repo-file-v1:sha256:b9d3d83a85d51773ecd3557ad122e128da489df4b140e41dbc4b07b2604572d0"
+          "version": "repo-file-v1:sha256:6a2b75a2a515d91028537965275787678ad5427348079441f5f212632f84178c"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:48:11.542Z"
+    "at": "2026-12-17T06:44:12.775Z"
   }
 }

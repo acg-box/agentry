@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:42e2dd3ffe0ff22d8135ac8b048996f2dd01412bb6d05c98d5e8354fd9087b36",
+  "pageVersion": "sha256:e4166157237a111e9ccb1ab743600c55d73e210c403f5e0b05d1f7803dfb245b",
   "claims": [
     {
       "id": "claim_3fa11b543ad9498893bc81b0299a2840",
@@ -47,10 +47,20 @@
           "version": "repo-file-v1:sha256:af5e02126cda72e482fdaec9792d30913ab4f0da8e6c9282a4e9641e5c7deb65"
         }
       ]
+    },
+    {
+      "id": "claim_27c060037ed142b3a6bc6b91d3c55b6a",
+      "statement": "Check timing before activating consequential tasks. Stage dependent changes and verify their effects even after an atomic definition update.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/automation/references/authority-and-lifecycle.md",
+          "version": "repo-file-v1:sha256:fddcdec90596ee636c2de567ab53d3c68c0d9c2298e6406712ece74625f2a18a"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:48:11.542Z"
+    "at": "2026-12-17T06:44:12.775Z"
   }
 }

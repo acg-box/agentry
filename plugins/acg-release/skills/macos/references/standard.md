@@ -98,12 +98,12 @@ Require `persist-credentials: false` on checkout, reviewed immutable action
 SHAs, job timeouts, and one global `release` concurrency group with
 `cancel-in-progress: false`.
 
-Restrict the repository's protected `release` environment to authorized
-stable tags and the selected reviewer policy. Give the publisher only the
-ephemeral `GITHUB_TOKEN`, validated assets, and public metadata. Exclude
-persistent release secrets and Apple or Sparkle credentials. Keep publisher
-`--dry-run` validation local and offline. Do not add separate preparation,
-dry-run, or manual publication workflows.
+Run the publisher in the repository's protected `release` environment.
+Restrict it to authorized stable tags and apply the selected reviewer policy.
+Give the publisher only the ephemeral `GITHUB_TOKEN`, validated assets,
+and public metadata. Exclude persistent release secrets and Apple or Sparkle
+credentials. Keep publisher `--dry-run` validation local and offline. Do not
+add separate preparation, dry-run, or manual publication workflows.
 
 ### Secret And Key Topology
 

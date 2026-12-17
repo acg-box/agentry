@@ -13,13 +13,13 @@ openwiki:
   validation_commands: [cargo make check]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:48:11.542Z
+    at: 2026-12-17T06:44:12.775Z
 sources:
   - id: openwiki-source-814cee67e5419784bb2251c3
     resource: repo://plugins/gh-settings/skills/sync/references/standard.md
   - id: openwiki-source-f2a9bda4df7b989ef8b9ce83
     resource: repo://plugins/gh-settings/skills/sync/SKILL.md
-generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
+generated: { by: "codex", at: "2026-12-17T06:44:12.775Z" }
 ---
 
 # GitHub Settings
@@ -30,7 +30,8 @@ repositories. It has no executable runtime.
 
 Use the [skill](../plugins/gh-settings/skills/sync/SKILL.md) for task scope and the
 [standard](../plugins/gh-settings/skills/sync/references/standard.md) for team
-policy. For free-feature and cost-control requests, read the standard's
+policy. Preserve authorized advanced CodeQL setups when attaching a parent
+configuration. For free-feature and cost-control requests, read the standard's
 [Prevent Additional Charges](../plugins/gh-settings/skills/sync/references/standard.md#prevent-additional-charges)
 section. The standard covers scope and authority, security profiles, dependency
 submission, Dependabot defaults, rulesets, merge policy, other settings, and

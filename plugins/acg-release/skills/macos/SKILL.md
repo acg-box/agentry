@@ -6,8 +6,9 @@ description: Audit, migrate, or publish acg-box macOS Developer ID releases on G
 # macOS Releases
 
 Confirm the canonical `acg-box` owner from the remote and GitHub metadata.
-Use the target repository's product and assets to identify the release format.
-If either check fails, report the gap and leave signing material untouched.
+Match the declared product and assets to a supported Sparkle ZIP or installer
+PKG release. If the owner is unconfirmed or the format is unsupported or
+unclear, stop before accessing signing material and report the gap.
 Keep work read-only where authority is unclear.
 
 Apply [release authority](references/standard.md#scope-and-authority) and the

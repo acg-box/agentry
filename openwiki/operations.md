@@ -16,14 +16,14 @@ sources:
     resource: repo://.agents/plugins/marketplace.json
   - id: openwiki-source-e05e3253cc972e8bd548b5cf
     resource: repo://.github/workflows/check.yml
-  - id: openwiki-source-8037e2358a2c4f9b2c722a11
-    resource: repo://AGENTS.md
   - id: openwiki-source-2247773261a97b4a4c69e19f
     resource: repo://dev/plugins/automation/scripts/run_behavior_benchmark.py
   - id: openwiki-source-352052fb3c274df88edd6621
     resource: repo://dev/plugins/automation/tests/test_automation_benchmark.py
   - id: openwiki-source-65a1af4841ff5776ff2ba4b6
     resource: repo://dev/plugins/automation/tests/test_package_boundary.py
+  - id: openwiki-source-c8b1a2a9f2113ec43d4066da
+    resource: repo://Makefile.toml
   - id: openwiki-source-af1b995411f58f4a90794b96
     resource: repo://plugins/acg-release/.codex-plugin/plugin.json
   - id: openwiki-source-8c2e488cb190ab33220905a0
@@ -36,10 +36,10 @@ sources:
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
+generated: { by: "codex", at: "2026-12-17T05:59:44.471Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:48:11.542Z
+    at: 2026-12-17T05:59:44.471Z
 ---
 
 # Install And Validation
@@ -69,7 +69,7 @@ cargo make check
 ```
 
 `Makefile.toml` composes `check-json`, `fmt-check`, and `test-automation`. `check-json` parses
-`.agents/plugins/marketplace.json` and all four plugin manifests with Python's
+`.agents/plugins/marketplace.json` and the manifests under `plugins/*/` with Python's
 standard library. `fmt-check` checks `.taplo.toml` and `Makefile.toml` with Taplo.
 `test-automation` runs the migrated Python unit tests and package-boundary checks.
 Tests use temporary local fixtures and do not access a real scheduler.
@@ -92,7 +92,8 @@ installed plugin in a fresh task. A label change such as Dogfooding leaves
 
 The runtime directory is the installable unit. Keep tests, benchmarks, and
 synthetic inputs under `dev/`. The [package tests](../dev/plugins/automation/tests/test_package_boundary.py)
-check the marketplace paths, versions, runtime files, and links. The
+compare the marketplace with the plugin directories. They also check paths,
+versions, runtime files, and links. The
 [benchmark tests](../dev/plugins/automation/tests/test_automation_benchmark.py)
 also check that the isolated environment receives both Automation skills.
 

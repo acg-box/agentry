@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:0002975e0984f0a41108e6cc7ef8f83cd3d10ed91740b9eae3767eff20a38cb1",
+  "pageVersion": "sha256:7a8844f0e2f83f2e57efd3345c663e9795a2b3801fcf9bc19789dd1f22d79326",
   "claims": [
     {
       "id": "claim_454347a1c1d947dc881f0d35b896d30e",
@@ -62,11 +62,11 @@
     },
     {
       "id": "claim_37b50c7698824aaa87733b5092fe6ac8",
-      "statement": "The plugin directory is the installable unit. The tests cover marketplace paths, versions, local links and the isolated Automation package.",
+      "statement": "The JSON check discovers plugin manifests. Boundary tests compare the marketplace with the plugin directories, and the Automation benchmark verifies both installed skills.",
       "evidence": [
         {
-          "resource": "repo://AGENTS.md",
-          "version": "repo-file-v1:sha256:f05d9787c31488003f5f27d6bee5be978773f5dae1cd9d2409bd0429463e18ad"
+          "resource": "repo://Makefile.toml",
+          "version": "repo-file-v1:sha256:a0d55b9b01adbf0fd5bc0222db9be02c983da5cc131dd8c39e4046970c0fe561"
         },
         {
           "resource": "repo://dev/plugins/automation/tests/test_automation_benchmark.py",
@@ -74,13 +74,13 @@
         },
         {
           "resource": "repo://dev/plugins/automation/tests/test_package_boundary.py",
-          "version": "repo-file-v1:sha256:8685bfba24d9444fc0046d183b8d622de7f00c14aabd490a4f8da7d06e2429e0"
+          "version": "repo-file-v1:sha256:95cf346ea28231a7e27ae4709e7fe81225c71337fc7e935f7e3e759f205844c6"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:48:11.542Z"
+    "at": "2026-12-17T05:59:44.471Z"
   }
 }

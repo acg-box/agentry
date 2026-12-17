@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:51933bfa9eb1205ac5f3797bc21c63f9854429dca4818eabd3e7f3670cf9adc5",
+  "pageVersion": "sha256:7a8844f0e2f83f2e57efd3345c663e9795a2b3801fcf9bc19789dd1f22d79326",
   "claims": [
     {
       "id": "claim_454347a1c1d947dc881f0d35b896d30e",
@@ -12,7 +12,7 @@
         },
         {
           "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:9f6eed08887c724c92da38b58d1a665cdfd7c9d0592075d6692f49fc3429052c"
+          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
         }
       ]
     },
@@ -25,20 +25,20 @@
           "version": "repo-file-v1:sha256:2d2454ef0edeb462a6ce8b25d387aaa74df08093d5cea0428a10ce55510c6326"
         },
         {
-          "resource": "repo://plugins/acg-release/.codex-plugin/plugin.json#L1-L4",
-          "version": "repo-lines-v1:sha256:77762f8e5f292b9528d0acbced8aeb9bcbf8e133ab7312f50a2b3ef7dabb1028:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTIwNzFhZWNiNTY4ZDU4NzE1ODA4MGJlOWQyNTg1NzE0MWE2ZTY1ZjllY2NkNzU4NTRlNTE0ZGUyODM1NDg1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjBkMjBhMjg3MWMyODVhZDJhMmUzYzdkNjMzNDc3NGQ1NmM0ZDc0NzdmM2Y5N2MxOTljZTIwMzExZWI1OTQ2NSJ9"
+          "resource": "repo://plugins/acg-release/.codex-plugin/plugin.json",
+          "version": "repo-file-v1:sha256:28917a44bdabc48917656fc4a95845cdfe6876eb16db276149c107782bef0b30"
         },
         {
-          "resource": "repo://plugins/automation/.codex-plugin/plugin.json#L1-L4",
-          "version": "repo-lines-v1:sha256:743e097049a23b497f1d91b71efa26ebc69decf7bfd8b301b7a182d6ccb1ecda:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTA3ZTk1MGFmZmExZDFjMjkzYjU3NThlNjI1MTMyM2I5OTcwYzAzMjk2MGFhNDQ5MzZkNzE0MDYxMWQ0Zjc3NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjBkMjBhMjg3MWMyODVhZDJhMmUzYzdkNjMzNDc3NGQ1NmM0ZDc0NzdmM2Y5N2MxOTljZTIwMzExZWI1OTQ2NSJ9"
+          "resource": "repo://plugins/automation/.codex-plugin/plugin.json",
+          "version": "repo-file-v1:sha256:892479efafb4e9ebe6800dd0079528fc9b62df9b579ebb134396823f367a63b9"
         },
         {
-          "resource": "repo://plugins/dogfood/.codex-plugin/plugin.json#L1-L4",
-          "version": "repo-lines-v1:sha256:dee6743e5b07cf9fade112ab8993d03f13909f3313977e17153e54c88a52061e:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzg3MjY3MTJkNWEyYzczMmFmMTIyMDFhMTMzYzkxOTljMjYzMzI0OTc1ZDk1NzdiYjNmZGI2MmJkNjdiMTY2NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjBkMjBhMjg3MWMyODVhZDJhMmUzYzdkNjMzNDc3NGQ1NmM0ZDc0NzdmM2Y5N2MxOTljZTIwMzExZWI1OTQ2NSJ9"
+          "resource": "repo://plugins/dogfood/.codex-plugin/plugin.json",
+          "version": "repo-file-v1:sha256:7ebdf109b706990bc7b46e62c547361d4a7cea50ee8a922ccfcc0d5d40876482"
         },
         {
-          "resource": "repo://plugins/gh-settings/.codex-plugin/plugin.json#L1-L4",
-          "version": "repo-lines-v1:sha256:0af7066b52455aa46698e7c65afabd72d5ce0276ae6be3117196ca01d27e9e7b:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2Q5OGEwZjNlOTNiOGFjMzU4ZGQxNGIyZTE5MDMzYjBiZWQ1YTI5YzgzYzMxMDY1NDMxZmVmZDBlZWI4YjMyMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjBkMjBhMjg3MWMyODVhZDJhMmUzYzdkNjMzNDc3NGQ1NmM0ZDc0NzdmM2Y5N2MxOTljZTIwMzExZWI1OTQ2NSJ9"
+          "resource": "repo://plugins/gh-settings/.codex-plugin/plugin.json",
+          "version": "repo-file-v1:sha256:2ced1807475d36681723282a0551e76e91b5aa9051a8322bab2a1d8d5418bac6"
         }
       ]
     },
@@ -47,22 +47,40 @@
       "statement": "Automation command-guard tests require ripgrep, and the repository CI installs it before cargo make check.",
       "evidence": [
         {
-          "resource": "repo://.github/workflows/check.yml#L25-L32",
-          "version": "repo-lines-v1:sha256:2ece44af789bb94fa4380e5a57d176fc7a35d5dbc0781647ba64e8aa81209877:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTIwZTFlYzMwNjNjYmExNDlmZmExODc4ZjE2ZTE3YzQ5MmE2MWFjNDZiYjVlY2JiMzNjNTI2MmIwNjIwNDcxNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDY3YjU1YmFkMmI4NzhiNDY3NzhiMzZkMzAzMDYxNjMyM2YyODZlYjExMWU0ODJlYTZkMjZiZDVhMTg4NzU2OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+          "resource": "repo://.github/workflows/check.yml",
+          "version": "repo-file-v1:sha256:95b63e4a5e4e20f09a1dbb05c8068da526d38303f5c8a5d15f645bca7254d6f7"
         },
         {
-          "resource": "repo://README.md#L81-L85",
-          "version": "repo-lines-v1:sha256:bc3fac851dff7dfa02116c9bdd5a49921a171ad55d03d00476d8e815f93a1a74:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjdiOTQ3OTAxY2FiY2Q0ZTllMGZiYWFkMzdjNGUzYTA4ZDBjNzQ1YWIzN2YxMzM2ZmU1MTA1NDYyOTEyYWYwYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmUyMzMyYWEwNmI0MjNmNjdlZDM3ZTA4NDJiNjM4ZWJkM2Y2NDM3ZDdlMjk3ZGFiNzkxYjU2MWIxMzAyOTM5MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWJmNGZmMTlhYzkxMjI2MzZmNGZiNzlkMWY2MGUyYzc4ZmM5MGRiOWVlOTI3YTFkOWI5MmJmMjdmZjFhOTUzZCJ9"
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
         },
         {
-          "resource": "repo://dev/plugins/automation/scripts/run_behavior_benchmark.py#L1307-L1321",
-          "version": "repo-lines-v1:sha256:056e3354eee7c4c750018f36af2773af674e4004eac09fd69743efc9cdc7276b:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE3NDVhNDE1ZWM5NDE5OTBlMTcxNDI1ZmJkOTI0MDFhZjAzMTFiNDA5MGZlZGZiZTQyMmRlZjAwMjI4ZTA3ZGYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijc2MGI1YmEzOWRhNDg0Y2UwNmNiMWM1Yzc0MWQ1Mjk5YzM2ZjVmNTFjOGY5MGY1NDhmMmJkZDEzMTY5MGUwYzMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjA3MzUxYWZkYTgwNWRlNmE1OGQ2ZTMzN2I2MmFmNTgzN2E5N2E5OGJmNGZiZjllNTI1OWI1NTM2YmM0ZGIzMzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhODdiNzYyMTQyZjVkZjdjNTBiNTkxZDM2NzlhOTlkNWIyZjQ2N2E3N2M2MmUzYzZiNTkzMmQ4YWNlNjRkZWEifQ"
+          "resource": "repo://dev/plugins/automation/scripts/run_behavior_benchmark.py",
+          "version": "repo-file-v1:sha256:cd8cab190e7b89f75424a494704b74c49ec3cb128f356ceb90f43e4690a2e2f2"
+        }
+      ]
+    },
+    {
+      "id": "claim_37b50c7698824aaa87733b5092fe6ac8",
+      "statement": "The JSON check discovers plugin manifests. Boundary tests compare the marketplace with the plugin directories, and the Automation benchmark verifies both installed skills.",
+      "evidence": [
+        {
+          "resource": "repo://Makefile.toml",
+          "version": "repo-file-v1:sha256:a0d55b9b01adbf0fd5bc0222db9be02c983da5cc131dd8c39e4046970c0fe561"
+        },
+        {
+          "resource": "repo://dev/plugins/automation/tests/test_automation_benchmark.py",
+          "version": "repo-file-v1:sha256:aa2de9b5ed4c8728eaa3efce85b83bce79ada676e79d3f7706b1a00565f3692e"
+        },
+        {
+          "resource": "repo://dev/plugins/automation/tests/test_package_boundary.py",
+          "version": "repo-file-v1:sha256:95cf346ea28231a7e27ae4709e7fe81225c71337fc7e935f7e3e759f205844c6"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:14:41.098Z"
+    "at": "2026-12-17T05:59:44.471Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "automation",
   "version": "0.1.3",
-  "description": "Guidance and read-only portfolio analysis for scoped Codex automation audits and lifecycle management.",
+  "description": "Audit Codex scheduled tasks and manage authorized changes.",
   "author": {
     "name": "ACG Box",
     "url": "https://github.com/acg-box"
@@ -16,20 +16,11 @@
     "concurrency",
     "lifecycle"
   ],
-  "package": {
-    "include": [
-      ".codex-plugin/**",
-      "references/**",
-      "scripts/**",
-      "skills/**"
-    ],
-    "exclude": []
-  },
   "skills": "./skills/",
   "interface": {
     "displayName": "Automation",
-    "shortDescription": "Audit and manage Codex automations safely.",
-    "longDescription": "Automation provides a read-only audit workflow, a deterministic analyzer for normalized portfolio snapshots, and a separately authorized management workflow for Codex scheduled tasks. It models dependencies, shared resources, overlap, replay, time semantics, evidence coverage, staged changes, and retirement without claiming scheduler guarantees that the current Codex surface does not expose.",
+    "shortDescription": "Manage Codex scheduled tasks",
+    "longDescription": "Check schedules for conflicts and missing dependencies. Analyze a local snapshot or make authorized changes to specific tasks.",
     "developerName": "ACG Box",
     "category": "Productivity",
     "websiteURL": "https://github.com/acg-box/agentry",
@@ -41,9 +32,8 @@
       "Write"
     ],
     "defaultPrompt": [
-      "Audit my existing Codex Scheduled task portfolio for dependencies, overlap, shared resources, and coverage gaps.",
-      "Design a safe recurring Codex automation portfolio for these scheduled workflows.",
-      "Update or retire these existing Codex Scheduled automations with explicit lifecycle gates."
+      "Audit my Codex scheduled tasks for conflicts and missing dependencies.",
+      "Change the timing of this recurring task and keep its other settings."
     ]
   }
 }

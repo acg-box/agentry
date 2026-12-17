@@ -2,204 +2,161 @@
 
 ## Scope And Authority
 
-Audit or reconcile the requested profile against the exact authorized GitHub
-host, accounts, repositories, and mutation scopes. Use the complete in-scope
-repository inventory, including private, archived, and template
-repositories. Establish identity, permissions, plan, and billing where they
-affect the requested controls.
+Use the authorized GitHub host, accounts, repositories, and mutation scopes.
+Inventory all targets, including private, archived, and template repositories.
+Check identity, permissions, plan, and billing where they affect the profile.
 
-Organization-wide work uses supported organization enforcement and defaults, then
-repository settings, within the authorized scope.
-Repository-scoped work keeps parent state read-only while accounting for inherited
-controls. Neither mode grants authority to modify a higher scope.
+Use protected credentials and supported machine interfaces. Use a permitted
+browser session only for a control without a sufficient machine route. A new
+login needs permission.
 
-A parent default is not enforcement. Preserve documented override precedence and
-avoid duplicate lower-scope settings when an enforced parent provides the desired
-outcome. Remove an equivalent lower-scope override only after effective inheritance
-from its replacement is verified.
-
-Use the environment's protected credential route and supported machine interfaces.
-Use an existing permitted browser session only for an exact control without a
-sufficient machine route. A new login needs user authority. Check current official
-GitHub documentation for API support, product availability, and billing.
+Apply organization enforcement and defaults first where authorized, then
+repository settings. Keep higher scopes read-only. Account for inherited
+controls and documented override precedence. Avoid duplicating enforced
+parent settings. Remove equivalent local overrides only after verifying
+effective inheritance from the replacement.
 
 ## Security Profiles
 
-For a maximum-free public baseline, include Code Security and CodeQL, Secret
-Protection and push protection, dependency graph, Dependabot alerts and security
-updates, private vulnerability reporting, and applicable free dependent features.
-Verify configuration fields, enforcement, defaults, and actual repository
-attachments. An unattached configuration does not establish effective settings.
-
-Preserve active advanced CodeQL setup or select the supported advanced-setup
-allowance when attaching a parent configuration. Do not remove working advanced
-setup merely to make the attachment succeed.
-
-For a free private baseline, enable only features supported without
-charge by the current plan, including dependency graph and Dependabot alerts and
-security updates. Disable Code Security, Secret Protection, CodeQL, secret scanning,
-push protection, and paid dependent features unless separately authorized. Keep
-malware alerts within their supported ecosystems and delegated dismissal disabled
-when it requires a paid product.
-
-Code Quality is separate from CodeQL and Code Security. For a no-extra-cost
-profile, keep it disabled on public and private repositories. Where organization
-controls are available, require `No repositories`
-with `Enforce access`; the default alone does not disable repository opt-ins.
-Read back effective repository analysis as off. Never enable the product to expose
-a hidden control or complete verification.
+- **Maximum-free public.** Include Code Security, CodeQL, Secret Protection,
+  push protection, dependency graph, Dependabot alerts and security updates,
+  private vulnerability reporting, and applicable free dependent features.
+  Preserve active advanced CodeQL setups. Use the supported advanced-setup
+  allowance when needed for parent attachment.
+- **Free private.** Enable only features free on the current plan, including
+  dependency graph and Dependabot alerts and security updates where supported.
+  Disable Code Security, Secret Protection, CodeQL, secret scanning, push
+  protection, and paid dependent features unless separately authorized.
+  Limit malware alerts to supported ecosystems. Keep delegated dismissal off
+  when it requires a paid product.
+- **Code Quality.** This product is separate from CodeQL and Code Security.
+  Keep it off on public and private repositories for no-extra-cost profiles.
+  Where supported, set `No repositories` with `Enforce access`. The default
+  alone allows opt-ins. Verify repository analysis is off. Never enable Code
+  Quality to expose a control or verify settings.
 
 ### Prevent Additional Charges
 
-Preserve the authorized subscription. Do not enable additional paid products or
-metered charges without user authority. Keep confirmed free features. Trials,
-discounts, included quotas, and public visibility do not prove that a feature and its
-dependent Actions, storage, or AI workloads cannot incur charges.
+Preserve the authorized subscription and confirmed free features. New paid
+products or metered charges need authorization, including dependent Actions,
+storage, and AI workloads. Trials, discounts, included quotas, and public
+visibility cannot establish free use. If billing is uncertain, report the risk
+and do not enable the feature.
 
-Within the authorized scope, disable unapproved paid products and use parent
-enforcement to prevent lower scopes from enabling them again. For retained metered
-services, verify a supported zero-paid-spend stop while preserving included free
-usage where supported. Report an uncovered cost risk instead of enabling a feature
-with uncertain billing to maximize security coverage.
+Within scope, disable unapproved paid products and prevent re-enablement
+through parent enforcement. For retained metered services, verify a supported
+zero-paid-spend stop while preserving included usage where possible.
 
-Budgets supplement product controls. Verify current product/SKU support, units,
-scope, exclusions, and stop-usage enforcement. Alert-only budgets do not cap use.
-Do not assume Code Quality supports a budget or that a GHAS budget disables
-existing paid enablement. Recheck
-provider capabilities instead of treating historical API limitations as permanent.
+Check current [budget support](https://docs.github.com/en/billing/concepts/budgets-and-alerts)
+for the product and SKU, units, scope, exclusions, and stop-usage enforcement.
+Alerts alone cannot cap usage. Check [Code Quality controls](https://docs.github.com/en/code-security/how-tos/maintain-quality-code/disable-code-quality)
+separately. Do not assume a Code Quality budget exists or a GHAS budget
+disables existing paid features.
 
-For account-wide cost audits, inspect billable usage. Cost control does not
-authorize removing people or repository access.
-
-Verify effective product state, restrictions on re-enablement, and current-period
-net charges separately. Account for reporting delay and usage before a budget
-existed or a product was disabled. Report remaining
-charges and gaps; do not promise a monthly total or zero future charges from
-current settings, absent usage records, or partial-period totals alone.
+Account-wide audits include billable usage. Removing people or repository
+access needs separate authority. Verify effective product state, restrictions
+on re-enablement, and current-period net charges separately. Account for
+reporting delays and usage before controls took effect. Report remaining
+charges and gaps. Settings and partial or missing usage records cannot
+establish a monthly total or guarantee zero future charges.
 
 ### Automatic Dependency Submission
 
-Treat automatic dependency submission as a separate Actions workload with its own
-dependency-graph, Actions, ecosystem, runner, and billing prerequisites. It is not
-controlled by the Dependabot runner setting.
+This separate Actions workload requires its own checks for dependency graph,
+Actions, ecosystem, runner, and billing. The Dependabot runner setting does
+not control it. Prefer free Dependabot graph jobs where they take precedence.
 
-For a maximum-free public baseline, enable it with the standard runner after
-confirming current free usage. For private repositories, leave it
-disabled unless the user accepts Actions usage and possible charges. Prefer free
-Dependabot graph jobs where they take precedence. Report enablement with no current
-effect when the repository has no supported manifest.
+For maximum-free public repositories, enable automatic submission with the
+standard runner after confirming free usage. For private repositories, keep
+it disabled unless the user accepts Actions usage and possible charges.
+Report enabled settings with no effect if no supported manifest exists.
 
 ### Dependabot Defaults
 
-Prefer organization defaults for grouped security updates. Preserve precedence:
-`dependabot.yml` group rules, then repository UI, then organization UI. Grouping
-requires dependency graph, alerts, and security updates, and can replace existing
-pull requests.
+Prefer organization defaults for grouped security updates. `dependabot.yml`
+groups override repository settings, which override organization defaults.
+Grouping needs the dependency graph, alerts, and security updates. It can
+replace open pull requests.
 
-Use standard GitHub runners; public repositories use GitHub-hosted runners. Select
-a labeled runner only when an exact eligible available runner exists. A settings
+Use standard GitHub runners and GitHub-hosted runners for public repositories.
+A labeled runner must match exactly, be eligible, and be available. A settings
 request does not require creating runner infrastructure.
 
 ## Rulesets And Protection
 
-Inspect effective parent and repository rulesets separately, plus branch
-protection that affects the requested outcome. Preserve retained rules and bypass
-semantics when moving ownership.
+Inspect effective parent and repository rulesets separately, including bypass
+semantics and relevant branch protection. Before activating parent PR rules,
+establish an allowed merge path for every target. Do not weaken inherited
+protection or widen bypass access beyond the approved change.
 
-For a zero-repository-ruleset profile, distinguish two decisions for each local ID:
+For a zero-local-ruleset profile, decide separately for each local ID.
 
-- **Migrate:** The profile retains its semantics. Create and verify equivalent
-  parent target, ref, rule, actor, and enforcement coverage before local deletion.
-- **Retire:** The user accepts removal and the disclosed protection delta. Verify
-  the accepted parent baseline and delete that exact local ID. Do not invent a
-  team, role, app, or adapter to preserve semantics the profile retires.
+- **Migrate.** Create and verify equivalent parent targets, refs, rules,
+  bypass actors, and enforcement before deleting retained local protection.
+- **Retire.** Obtain user acceptance of the specific protection loss. Verify
+  the retained parent baseline and delete only the approved ID. Do not add
+  teams, roles, apps, or adapters to preserve retired semantics.
 
-A user-specific bypass may have no exact parent actor. Verify eligibility and
-access before proposing a replacement; secret teams are not eligible. If retained
-semantics have no equivalent parent actor, preserve the local rule and report the
-gap unless the user changes the profile. Changes to identity containers need exact
-authority.
-
-Before activating parent pull-request rules, every target repository must retain
-an allowed merge path. Do not weaken inherited protection or widen bypass access
-outside the approved change.
+A user-specific bypass can lack an equivalent parent actor. Verify eligibility
+and access before proposing a replacement. Secret teams are ineligible.
+Preserve the local rule and report the gap if retained access has no equivalent.
+Changes to identity groups require exact authority.
 
 ### Merge-Commit-Only Profile
 
-Use these repository values:
-
-- `allow_merge_commit: true`;
-- `allow_squash_merge: false`; and
-- `allow_rebase_merge: false`.
-
-Where supported, enforce `allowed_merge_methods: ["merge"]` in the parent
-pull-request rule as well; it does not set the repository toggles. Resolve any
-effective `required_linear_history` conflict before activation, with authority for
-the exact conflicting object. Preserve merge-title and message defaults unless
-the profile changes them.
+Set `allow_merge_commit: true`, `allow_squash_merge: false`, and
+`allow_rebase_merge: false` in each repository. Where supported, also enforce
+`allowed_merge_methods: ["merge"]` in the parent PR rule. This leaves
+repository toggles independent. Resolve effective `required_linear_history`
+conflicts before activation with authority for the exact object. Preserve
+merge title and message defaults unless requested.
 
 ## Other Settings
 
-Apply central ownership to release immutability, web commit signoff, Projects,
-Actions, and product policies where the current GitHub interface supports the
-requested outcome. Commit comments can be a parent default with repository
-overrides. Do not expand a settings request to unrelated Actions policies.
+Use supported parent controls for release immutability, web commit signoff,
+Projects, Actions, and product policies. Commit comment defaults can have
+repository overrides. Keep Actions changes within scope.
 
-Repository residuals include features such as Issues, Wikis, Discussions,
-Sponsorships, pull-request availability and creation policy, merge options,
-branch-update suggestions, auto-merge, head-branch deletion, and linked-issue
-closure. Inspect the residuals requested by the profile.
-
-A visibility-dependent feature does not authorize changing visibility or adding a
-funding file. If a prerequisite exposes a previously unavailable control, make the
-dependent change conditional on its newly observed state.
+Check requested repository settings for Issues, Wikis, Discussions,
+Sponsorships, pull request availability and creation, merge options, branch
+update suggestions, auto-merge, head branch deletion, and linked issue
+closure. Visibility changes and funding files require their own authority.
 
 ## Preview And Reconciliation
 
-Before live writes, show the exact targets, current and desired values, material
-parent effects, planned interface, charges, and destructive object IDs. Identify
-unknown or conditional changes. For automatic dependency submission, disclose its
-own prerequisites and billing effect. Choose a presentation proportionate to the
-requested scope.
+Before live writes, show exact targets, current and desired values, material
+parent effects, planned interface, charges, and destructive object IDs. Flag
+unknown and conditional changes. Include the separate prerequisites and
+billing impact of automatic dependency submission where applicable.
 
-Existing user authority can cover the previewed changes. Request more authority
-only for additional targets, scopes, products, charges, destructive objects, or
-values outside that authority.
+Refresh material state before writing. If a prerequisite exposes a control,
+check its actual state before applying dependent changes. Correct the preview
+when material state changes. Retain existing authority for covered changes.
+Request more only for targets, scopes, products, charges, destructive
+objects, or values outside that authority.
 
-Refresh material state before applying drift. Create and verify replacement parent
-controls before deleting retained local protection, and establish allowed merge
-methods before activating dependent parent rules. Resolve uncertain mutation
-results from authoritative state before further writes to the affected target.
-Show a corrected preview when material state changes; resume within existing
-authority once the state is clear. Unresolved state leaves affected writes suspended.
-
-Verify changed controls and effective repository state after parent changes.
-Security attachments must reach a successful terminal state; a failed or pending
-attachment is not acceptance. Do not enable a paid product to force attachment.
+Suspend further writes to an affected target until authoritative readback
+resolves any uncertain result. Verify changed controls and effective repository
+state after parent changes. Check security configuration fields, enforcement,
+defaults, and actual repository attachments. Require successful terminal
+attachment. Never enable a paid product to force attachment.
 
 ## Completion
 
-Report material changes, effective remaining drift, and unavailable or paid
-exceptions with enough evidence to assess the requested profile. Include exact
-ruleset migration or deletion results; a zero-local-ruleset profile requires a
-verified count of zero for every target repository.
-
-Claim reconciliation only when applicable desired values have authoritative
-readback and no unresolved write remains. Otherwise state the remaining gap.
+Report material changes, effective remaining drift, paid or unavailable
+exceptions, and supporting evidence. Report ruleset migrations and deletions
+by ID. Verify zero local rulesets per target when the profile requires it.
+Claim reconciliation only after authoritative readback confirms all applicable
+values and no unresolved write remains. Otherwise state the gap.
 
 ## Provider References
 
-Use current official documentation for the controls involved:
+Check current GitHub guidance on billing, override precedence, attachment
+compatibility, and automatic dependency submission prerequisites.
 
-- [Organizations](https://docs.github.com/en/rest/orgs/orgs) and
-  [repositories](https://docs.github.com/en/rest/repos/repos);
-- [rulesets](https://docs.github.com/en/rest/repos/rules);
-- [security configurations](https://docs.github.com/en/rest/code-security/configurations);
-- [Actions permissions](https://docs.github.com/en/rest/actions/permissions); and
-- [GraphQL](https://docs.github.com/en/graphql/reference).
-
-For cost controls, consult [budgets and alerts](https://docs.github.com/en/billing/concepts/budgets-and-alerts),
-and [Code Quality disablement](https://docs.github.com/en/code-security/how-tos/maintain-quality-code/disable-code-quality).
-
-Consult the relevant product documentation for billing, default precedence,
-attachment compatibility, and automatic dependency submission prerequisites.
+[Organizations](https://docs.github.com/en/rest/orgs/orgs) ·
+[Repositories](https://docs.github.com/en/rest/repos/repos) ·
+[Rulesets](https://docs.github.com/en/rest/repos/rules) ·
+[Security configurations](https://docs.github.com/en/rest/code-security/configurations) ·
+[Actions permissions](https://docs.github.com/en/rest/actions/permissions) ·
+[GraphQL](https://docs.github.com/en/graphql/reference)

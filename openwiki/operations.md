@@ -18,6 +18,12 @@ sources:
     resource: repo://.github/workflows/check.yml
   - id: openwiki-source-2247773261a97b4a4c69e19f
     resource: repo://dev/plugins/automation/scripts/run_behavior_benchmark.py
+  - id: openwiki-source-352052fb3c274df88edd6621
+    resource: repo://dev/plugins/automation/tests/test_automation_benchmark.py
+  - id: openwiki-source-65a1af4841ff5776ff2ba4b6
+    resource: repo://dev/plugins/automation/tests/test_package_boundary.py
+  - id: openwiki-source-c8b1a2a9f2113ec43d4066da
+    resource: repo://Makefile.toml
   - id: openwiki-source-af1b995411f58f4a90794b96
     resource: repo://plugins/acg-release/.codex-plugin/plugin.json
   - id: openwiki-source-8c2e488cb190ab33220905a0
@@ -30,17 +36,17 @@ sources:
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-12-17T05:14:41.098Z" }
+generated: { by: "codex", at: "2026-12-17T05:59:44.471Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:14:41.098Z
+    at: 2026-12-17T05:59:44.471Z
 ---
 
 # Install And Validation
 
 ## Install
 
-Add the Git marketplace and install the optional plugins:
+Add the Git marketplace and install the optional plugins you need.
 
 ```sh
 codex plugin marketplace add acg-box/agentry --ref main
@@ -56,21 +62,21 @@ fresh task to verify that Codex loaded a newly installed version.
 
 ## Repository Checks
 
-Use Python 3, `cargo-make`, Taplo, and ripgrep for the canonical repository check:
+Use Python 3, `cargo-make`, Taplo, and ripgrep for the repository check.
 
 ```sh
 cargo make check
 ```
 
 `Makefile.toml` composes `check-json`, `fmt-check`, and `test-automation`. `check-json` parses
-`.agents/plugins/marketplace.json` and all four plugin manifests with Python's
+`.agents/plugins/marketplace.json` and the manifests under `plugins/*/` with Python's
 standard library. `fmt-check` checks `.taplo.toml` and `Makefile.toml` with Taplo.
 `test-automation` runs the migrated Python unit tests and package-boundary checks.
 Tests use temporary local fixtures and do not access a real scheduler.
 The benchmark command-guard tests require `rg` from ripgrep.
 The check performs no install, deployment, or release work.
 
-Apply TOML formatting only when needed:
+Apply TOML formatting only when needed.
 
 ```sh
 cargo make fmt
@@ -78,40 +84,25 @@ cargo make fmt
 
 ## Plugin Boundary Checks
 
-The upstream validators import PyYAML and should run from an isolated Python
-environment that provides it. Do not copy either validator into this repository or
-add a Python project solely to host the dependency:
+Use the available Plugin Creator and Skill Creator validators for each
+changed plugin and skill. Check that the marketplace source, manifest,
+skill metadata, invocation ID, and linked references agree. Read back the
+installed plugin in a fresh task. A label change such as Dogfooding leaves
+`$dogfood:test` available to existing callers.
 
-```sh
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/plugin-creator/scripts/validate_plugin.py" \
-  plugins/gh-settings
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" \
-  plugins/gh-settings/skills/sync
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/plugin-creator/scripts/validate_plugin.py" \
-  plugins/acg-release
-python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-creator/scripts/quick_validate.py" \
-  plugins/acg-release/skills/macos
-```
-
-Validate [`dogfood`](dogfood.md) and its `test` skill the same way.
-Also validate `plugins/automation` and both of its skills, `audit` and `manage`.
-Its `package` manifest extension is checked by the package-boundary tests.
-
-Run the applicable plugin and skill validators when changing metadata or structure.
-For `acg-release`, semantic review must also confirm that the marketplace name,
-local source path, plugin name, `macos` skill, `$acg-release:macos` invocation,
-canonical-owner applicability gate, default prompt, version, privacy URL, and
-four-file runtime set agree. For every plugin, review the marketplace entry, plugin
-manifest, skill metadata, canonical reference, and invocation metadata as one
-installable boundary. Automation keeps synthetic fixtures and benchmark tools under
-`dev/plugins/automation`, outside the installable runtime.
+The runtime directory is the installable unit. Keep tests, benchmarks, and
+synthetic inputs under `dev/`. The [package tests](../dev/plugins/automation/tests/test_package_boundary.py)
+compare the marketplace with the plugin directories. They also check paths,
+versions, runtime files, and links. The
+[benchmark tests](../dev/plugins/automation/tests/test_automation_benchmark.py)
+also check that the isolated environment receives both Automation skills.
 
 ## CI And Release
 
 The `Check` workflow in `.github/workflows/check.yml` runs on pull requests targeting
 `main`, pushes to `main`, and merge queues. It grants `contents: read`, uses one
 Ubuntu job with a five-minute timeout, installs `cargo-make`, Taplo, and ripgrep, and
-runs `cargo make check`. Pull-request runs may be canceled when superseded; `main` runs
+runs `cargo make check`. Pull-request runs may be canceled when superseded. The `main` runs
 are not canceled.
 
 `VERSION` is `0.1.3`. Change it and every plugin manifest together only for an explicit
@@ -119,7 +110,7 @@ release. This repository has no publication workflow. Full verification or plugi
 installation does not authorize publishing, deploying, or changing CI policy.
 
 The plugins' privacy boundary is documented in [`PRIVACY.md`](../PRIVACY.md).
-Automation includes a local read-only analyzer; the other plugins contain
+Automation includes a local read-only analyzer. The other plugins contain
 instructions only. All manifests point consumers to that policy.
 
 ## Change-Safety Matrix

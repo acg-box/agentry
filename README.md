@@ -11,40 +11,19 @@ Agentry publishes ACG Box engineering practices as small, reusable Codex plugins
 
 </div>
 
-## Available Plugins
+## Plugins
 
-### GitHub Settings
-
-`gh-settings` audits or reconciles GitHub governance against an authorized profile,
-with central organization controls and repository-scoped operation.
-
-Read the [canonical GitHub settings standard](plugins/gh-settings/skills/sync/references/standard.md)
-or invoke `$gh-settings:sync` after installation.
-
-### ACG Release
-
-`acg-release` guides notarized macOS releases for `acg-box` repositories.
-It covers Sparkle ZIPs, repository-managed installer PKGs, and recovery of
-interrupted Apple notarization submissions.
-
-Read the [macOS release standard](plugins/acg-release/skills/macos/references/standard.md)
-or invoke `$acg-release:macos` after installation.
-
-### Automation
-
-`automation` audits Codex Scheduled tasks and manages authorized lifecycle
-changes. It includes a read-only analyzer for normalized portfolio snapshots.
-Use `$automation:audit` or `$automation:manage` after installation.
-
-### Dogfood
-
-[`$dogfood:test`](plugins/dogfood/skills/test/SKILL.md) uses a fresh subagent
-to try a product as a first-time user. Request a review or ask for fixes
-and a retest.
+| Skill | When to use it |
+| --- | --- |
+| [`$gh-settings:sync`](plugins/gh-settings/skills/sync/SKILL.md) | Audit or reconcile GitHub governance. |
+| [`$acg-release:macos`](plugins/acg-release/skills/macos/SKILL.md) | Release an ACG Box macOS app or installer on GitHub. |
+| [`$automation:audit`](plugins/automation/skills/audit/SKILL.md) | Inspect Codex schedules and possible conflicts without changes. |
+| [`$automation:manage`](plugins/automation/skills/manage/SKILL.md) | Design schedules or change authorized tasks. |
+| [`$dogfood:test`](plugins/dogfood/skills/test/SKILL.md) | Try a product with a fresh tester and retest requested fixes. |
 
 ## Install
 
-Add this Git marketplace, then install the optional plugins:
+Add the marketplace and install only the plugins you need.
 
 ```sh
 codex plugin marketplace add acg-box/agentry --ref main
@@ -54,34 +33,13 @@ codex plugin add automation@acg-box
 codex plugin add dogfood@acg-box
 ```
 
-These plugins include guidance. Automation also includes a local read-only
-analyzer. The plugins have no hook, app, MCP server, bundled credential,
-or network client. Installation does not
-authorize GitHub settings changes, repository changes, CI changes, releases, or
-deployments. See the repository [privacy policy](PRIVACY.md).
-
-## Repository Layout
-
-| Path | Owner |
-| --- | --- |
-| `plugins/gh-settings/` | Installable GitHub settings runtime |
-| `plugins/acg-release/` | Installable ACG Box release-standard runtime; current `macos` skill only |
-| `plugins/automation/` | Automation guidance and read-only portfolio analyzer |
-| `plugins/dogfood/` | First-use testing guidance |
-| `dev/plugins/automation/` | Synthetic fixtures, tests, and benchmark tools |
-| `openwiki/` | Repository context and maintainer operations |
-| `.agents/plugins/marketplace.json` | Marketplace discovery |
-| `Makefile.toml` | Repository-local validation commands |
-
-There is no `apps/` or `packages/` tree. Development assets stay outside the
-installed plugin directories.
+Installation grants no permission to change a repository, account, or schedule.
+See the [privacy policy](PRIVACY.md).
 
 ## Develop
 
-Use Python 3 and install `cargo-make`, Taplo, and ripgrep, then run:
+Each directory under `plugins/` ships as a unit. Development assets live in
+`dev/`. See [repository guidance](AGENTS.md) and [OpenWiki operations](openwiki/operations.md)
+for maintenance and validation.
 
-```sh
-cargo make check
-```
-
-See [OpenWiki operations](openwiki/operations.md) for plugin and skill validation.
+Run `cargo make check` with Python 3, cargo-make, Taplo, and ripgrep.

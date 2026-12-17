@@ -18,11 +18,12 @@ effective inheritance from the replacement.
 
 ## Security Profiles
 
+When attaching a parent configuration, preserve any active, authorized
+advanced CodeQL setup. Use the supported advanced-setup allowance if needed.
+
 - **Maximum-free public.** Include Code Security, CodeQL, Secret Protection,
   push protection, dependency graph, Dependabot alerts and security updates,
   private vulnerability reporting, and applicable free dependent features.
-  Preserve active advanced CodeQL setups. Use the supported advanced-setup
-  allowance when needed for parent attachment.
 - **Free private.** Enable only features free on the current plan, including
   dependency graph and Dependabot alerts and security updates where supported.
   Disable Code Security, Secret Protection, CodeQL, secret scanning, push

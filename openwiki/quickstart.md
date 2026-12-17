@@ -25,7 +25,7 @@ sources:
 generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:48:11.542Z
+    at: 2026-12-17T06:44:12.775Z
 ---
 
 # Repository Quickstart

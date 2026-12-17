@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:f51ce504e6a2f24509fceb84efb9db25da6bf92def2cc54bc26fc8627934f88c",
+  "pageVersion": "sha256:1cd948017d3ac3356e240ca3174f79e41be6f493d311a9d9b045d670f3a66d06",
   "claims": [
     {
       "id": "claim_97c2b6feb49d43ddb45a032657d31cd2",
-      "statement": "The macOS skill routes verified acg-box repositories to the Sparkle ZIP standard or the repository's installer PKG procedure.",
+      "statement": "The macOS skill requires a verified acg-box owner and supported Sparkle ZIP or installer PKG format before access to signing material.",
       "evidence": [
         {
           "resource": "repo://plugins/acg-release/skills/macos/SKILL.md",
-          "version": "repo-file-v1:sha256:9feb313ead27bab9f3ec346d34f611dbcfa751be398af9b53e3d9b651d841ab4"
+          "version": "repo-file-v1:sha256:d9e04c7698050d11b2fc98a4c01a679ad5fc3881c807af2be0b71239c23a16ff"
         }
       ]
     },
     {
       "id": "claim_23ff9beee30c4fbb9b2a9dfc60583c1d",
-      "statement": "Both release formats use the same recovery procedure for agreement errors and interrupted notarization submissions.",
+      "statement": "The Sparkle publisher uses the protected release environment. Both formats share recovery for agreement errors and interrupted notarization.",
       "evidence": [
         {
           "resource": "repo://plugins/acg-release/skills/macos/references/standard.md",
-          "version": "repo-file-v1:sha256:b8a69f6b14e50394275a65d7b2285cd1b772111fbf3d8921ca00a0655baf8f07"
+          "version": "repo-file-v1:sha256:857d0aec6a4d5cd638e9f953eaba5acf017fd5ae9a18e527d5686bb6f3ef7e19"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:48:11.542Z"
+    "at": "2026-12-17T06:44:12.775Z"
   }
 }

@@ -5,19 +5,21 @@ description: Automation guidance, read-only analysis, compatibility, and develop
 tags: [automation, plugins, scheduled-tasks]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-17T05:48:11.542Z
+    at: 2026-12-17T06:44:12.775Z
 sources:
   - id: openwiki-source-40fe47491dcd7879819933ac
     resource: repo://dev/plugins/automation/README.md
   - id: openwiki-source-8c2e488cb190ab33220905a0
     resource: repo://plugins/automation/.codex-plugin/plugin.json
+  - id: openwiki-source-f4ebd7387b12cd5f1f55d744
+    resource: repo://plugins/automation/references/authority-and-lifecycle.md
   - id: openwiki-source-028831b25ab82c7bc81127b4
     resource: repo://plugins/automation/scripts/audit_portfolio.py
   - id: openwiki-source-cc04ba3e4a886412ac32f960
     resource: repo://plugins/automation/skills/audit/SKILL.md
   - id: openwiki-source-3ae430141394067eba728e24
     resource: repo://plugins/automation/skills/manage/SKILL.md
-generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
+generated: { by: "codex", at: "2026-12-17T06:44:12.775Z" }
 ---
 
 # Automation
@@ -27,8 +29,11 @@ Scheduling (`$automation:manage`) designs tasks and makes authorized changes. Si
 and independent follow-ups use the live tool defaults. The
 [management skill](../plugins/automation/skills/manage/SKILL.md)
 uses the tool's update format to preserve settings outside the request.
-Coordination guidance applies when tasks have dependencies, shared writers,
-or replay risks.
+For material effects or dependencies, check time zone, downtime and catch-up
+before [activation](../plugins/automation/references/authority-and-lifecycle.md#activation-and-changes).
+Even after an atomic update, activate dependent or shared-writer changes
+one at a time and verify the first effects. Check coordination for replay
+risks as well.
 
 The plugin does not implement a scheduler, locks, leases, or fencing. Workload
 and platform owners supply those guarantees. Read the skills and their linked

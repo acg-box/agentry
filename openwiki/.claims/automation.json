@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:37ff690cde03acd81202863a1554cfcce962c5fdcec33774dd5981cde9bd176a",
+  "pageVersion": "sha256:d578b159351ea256e271c3e8572ffd54cfbc1af8fc51d2d7a803916a5911f211",
   "claims": [
     {
       "id": "claim_3fa11b543ad9498893bc81b0299a2840",
@@ -30,7 +30,7 @@
         },
         {
           "resource": "repo://plugins/automation/.codex-plugin/plugin.json",
-          "version": "repo-file-v1:sha256:5398c2170cf13bbbf4d67c0ed781ad75cc02a94e83a1fe935e3653f6ba18364f"
+          "version": "repo-file-v1:sha256:2ea1f8589f892a47a0c54f127cded3742dca1377003bf58500c998b4ad673860"
         },
         {
           "resource": "repo://plugins/automation/scripts/audit_portfolio.py#L14-L15",
@@ -51,6 +51,6 @@
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-15T18:47:41.722Z"
+    "at": "2026-12-17T05:14:41.098Z"
   }
 }

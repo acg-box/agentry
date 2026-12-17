@@ -9,11 +9,18 @@
       "completedRunId": "2f30958a-bcdc-47e7-b246-fa1f4eaeafe7"
     },
     "/openwiki/automation.md": {
-      "pageVersion": "sha256:37ff690cde03acd81202863a1554cfcce962c5fdcec33774dd5981cde9bd176a",
+      "pageVersion": "sha256:d578b159351ea256e271c3e8572ffd54cfbc1af8fc51d2d7a803916a5911f211",
       "completedBy": "codex",
-      "completedRunId": "26fed32c-046d-44b0-ab04-78c6029b4f7b",
-      "gitHead": "e18cd892e46be6543e77b28d900a021e66a1ef5f",
-      "sourceFingerprint": "sha256:c093687e419494393f06dd996ec1a32315dc56632d909fcfd36e7ba3a558dac8"
+      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
+      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
+      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
+    },
+    "/openwiki/dogfood.md": {
+      "pageVersion": "sha256:c0e3be6749340f3524035cab5816df3f8d548d11487f39bd37ebe3cc4178f0d0",
+      "completedBy": "codex",
+      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
+      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
+      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
     },
     "/openwiki/gh-settings.md": {
       "gitHead": "6cc1321108f2d6eb6aee5fea114671be612508e6",
@@ -23,18 +30,18 @@
       "completedRunId": "75e0ceea-f336-4a7b-9623-d8ec92ba7ce7"
     },
     "/openwiki/operations.md": {
-      "gitHead": "6aeae3afb39a68d442072350fde30989cd41ba9c",
-      "sourceFingerprint": "sha256:090cb4b842162ad40a25dfc53bd6a02ac781dafa7fcfd76cb92ef74eec6b494c",
-      "pageVersion": "sha256:8890e6f2b8023708bd3240f73cd3d5b6ebbff27d9d0bec852342d5994d2516fa",
+      "pageVersion": "sha256:51933bfa9eb1205ac5f3797bc21c63f9854429dca4818eabd3e7f3670cf9adc5",
       "completedBy": "codex",
-      "completedRunId": "a509fbe6-b019-4c97-b4f0-17d124ccf306"
+      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
+      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
+      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
     },
     "/openwiki/quickstart.md": {
-      "gitHead": "6aeae3afb39a68d442072350fde30989cd41ba9c",
-      "sourceFingerprint": "sha256:090cb4b842162ad40a25dfc53bd6a02ac781dafa7fcfd76cb92ef74eec6b494c",
-      "pageVersion": "sha256:a8b2601037b6877c2e862f3a03b50b77fa5adff871ab44c6d967df6c75ec65b7",
+      "pageVersion": "sha256:02fde7cd5b8e91258211cb19040aad2b7d7ce1d1e2f68ab6476c982cb88d3000",
       "completedBy": "codex",
-      "completedRunId": "2f30958a-bcdc-47e7-b246-fa1f4eaeafe7"
+      "completedRunId": "9c6b1077-c49e-44ca-8385-f565fa5c13c2",
+      "gitHead": "76a2223ef8be7f6749f37d7f1d7869987fe50e2d",
+      "sourceFingerprint": "sha256:ed7f14688fbcd1bf16dfffffdb95e5c96c86cdc693a2eeb1d19fe1b0072ad510"
     }
   }
 }

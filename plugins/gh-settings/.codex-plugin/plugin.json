@@ -20,7 +20,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "GitHub Settings",
-    "shortDescription": "Centralize governance and reconcile approved drift.",
+    "shortDescription": "Review and sync GitHub policies",
     "longDescription": "Audit GitHub organization and repository controls without changing them. Put enforceable controls at the highest supported scope, preserve paid-product boundaries, show exact drift, then reconcile and read back only changes that the user explicitly approved.",
     "developerName": "ACG Box",
     "category": "Development",

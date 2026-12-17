@@ -1,0 +1,37 @@
+{
+  "name": "dogfood",
+  "version": "0.1.3",
+  "description": "Try a product as a first-time user with an independent subagent and retest authorized fixes.",
+  "author": {
+    "name": "ACG Box",
+    "url": "https://github.com/acg-box"
+  },
+  "homepage": "https://github.com/acg-box/agentry",
+  "repository": "https://github.com/acg-box/agentry",
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "dogfooding",
+    "usability",
+    "first-use"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dogfood",
+    "shortDescription": "Try a product as a new user",
+    "longDescription": "An independent subagent tries the product without hints. Review the experience or fix confirmed problems and retest with a fresh agent.",
+    "developerName": "ACG Box",
+    "category": "Development",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/acg-box/agentry",
+    "privacyPolicyURL": "https://github.com/acg-box/agentry/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/acg-box/agentry/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Dogfood the main workflow, fix confirmed issues, and retest.",
+      "Try onboarding as a new user and report friction without making changes."
+    ]
+  }
+}

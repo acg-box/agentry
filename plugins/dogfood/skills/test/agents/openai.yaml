@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dogfood a Product"
+  short_description: "Test first use with an independent agent"
+  default_prompt: "Use $dogfood:test to try the main workflow as a first-time user, fix confirmed issues, and retest."

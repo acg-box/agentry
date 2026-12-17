@@ -22,6 +22,7 @@ script = [
 	"python3 -m json.tool plugins/gh-settings/.codex-plugin/plugin.json >/dev/null",
 	"python3 -m json.tool plugins/acg-release/.codex-plugin/plugin.json >/dev/null",
 	"python3 -m json.tool plugins/automation/.codex-plugin/plugin.json >/dev/null",
+	"python3 -m json.tool plugins/dogfood/.codex-plugin/plugin.json >/dev/null",
 ]
 
 # Format

@@ -5,7 +5,7 @@ description: Automation guidance, read-only analysis, compatibility, and develop
 tags: [automation, plugins, scheduled-tasks]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-12-15T18:47:41.722Z
+    at: 2026-12-17T05:14:41.098Z
 sources:
   - id: openwiki-source-40fe47491dcd7879819933ac
     resource: repo://dev/plugins/automation/README.md

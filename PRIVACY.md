@@ -1,6 +1,6 @@
 # Privacy
 
-The `gh-settings` and `acg-release` plugins contain instructions only.
+The `gh-settings`, `acg-release`, and `dogfood` plugins contain instructions only.
 The `automation` plugin also includes a read-only local analyzer for user-supplied
 portfolio snapshots. It reads the selected input and writes its analysis to
 standard output; it does not query or change a scheduler.

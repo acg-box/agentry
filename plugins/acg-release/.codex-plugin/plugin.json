@@ -1,6 +1,6 @@
 {
   "name": "acg-release",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "ACG Box standards for notarized macOS Sparkle ZIP and installer PKG releases on GitHub.",
   "author": {
     "name": "ACG Box",

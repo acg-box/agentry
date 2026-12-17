@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:589d2812a666b816eb4a666425b4978c65457079edf3873b9d667bddaa771ad9",
+  "pageVersion": "sha256:f51ce504e6a2f24509fceb84efb9db25da6bf92def2cc54bc26fc8627934f88c",
   "claims": [
     {
       "id": "claim_97c2b6feb49d43ddb45a032657d31cd2",
@@ -8,7 +8,7 @@
       "evidence": [
         {
           "resource": "repo://plugins/acg-release/skills/macos/SKILL.md",
-          "version": "repo-file-v1:sha256:32aa2509212e73e30024ed119c683f92717df6a6b4a1b4339e01ce3e15c910cd"
+          "version": "repo-file-v1:sha256:9feb313ead27bab9f3ec346d34f611dbcfa751be398af9b53e3d9b651d841ab4"
         }
       ]
     },
@@ -17,14 +17,14 @@
       "statement": "Both release formats use the same recovery procedure for agreement errors and interrupted notarization submissions.",
       "evidence": [
         {
-          "resource": "repo://plugins/acg-release/skills/macos/references/standard.md#L42-L70",
-          "version": "repo-lines-v1:sha256:2339bf406937084a1b3a9072f5f66d7ac0f2148b88e143463ac1aaff0e49ff22:eyJzZWxlY3RlZExpbmVDb3VudCI6MjksImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijk2M2Q3Y2UzODRkMmFhNTkwZDk3OTQ2ZmUyYTA5YjRmMjBiMDg2ZWI1ZTNiZTc3YTQ5Nzg1YjQyODEwYzY5MDUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImIyYjg4NzZhYTMzN2ZkZDEwOWUzOWJmNDgyNzczNjdiMmQ1MDJiZjgxMTc3MjRjYjIxN2E1NThlMjVhMDU5NmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImM4NzU1NTdkMGM5NjZlYzUyNTY5MTdlNWMyMjRjM2ZmYWVmZTkzMjRhOWIxODIwNWJkYWYxZmUyMjM2ZWY3ZTYifQ"
+          "resource": "repo://plugins/acg-release/skills/macos/references/standard.md",
+          "version": "repo-file-v1:sha256:b8a69f6b14e50394275a65d7b2285cd1b772111fbf3d8921ca00a0655baf8f07"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-11-28T16:28:40.721Z"
+    "at": "2026-12-17T05:48:11.542Z"
   }
 }

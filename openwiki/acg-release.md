@@ -13,19 +13,19 @@ openwiki:
   validation_commands: [cargo make check]
 verified:
   - by: openwiki/0.9.0
-    at: 2026-11-28T16:28:40.721Z
+    at: 2026-12-17T05:48:11.542Z
 sources:
   - id: openwiki-source-333c987ac700e02719816f1f
     resource: repo://plugins/acg-release/skills/macos/references/standard.md
   - id: openwiki-source-d2e490658308bc4b4744931f
     resource: repo://plugins/acg-release/skills/macos/SKILL.md
-generated: { by: "codex", at: "2026-11-28T16:28:40.721Z" }
+generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
 ---
 
-# ACG Release: macOS
+# macOS Releases
 
 `plugins/acg-release/` contains the installed manifest, `macos` skill, invocation
-metadata, and canonical release standard. It is instruction-only; target
+metadata, and canonical release standard. It is instruction-only. Target
 repositories own executable release workflows and product-specific adapters.
 
 Use the [skill](../plugins/acg-release/skills/macos/SKILL.md) for applicability
@@ -36,9 +36,9 @@ reports a missing agreement or an interrupted submission. The PKG procedure
 supports a local publisher when the target repository defines one.
 
 Change runtime policy in those source files. The manifest and
-`agents/openai.yaml` describe the public invocation `$acg-release:macos`; the
+`agents/openai.yaml` describe the public invocation `$acg-release:macos`. The
 marketplace resolves the plugin at `./plugins/acg-release`. Keep those surfaces
 consistent when changing discovery or applicability.
 
 See [Operations](operations.md) for validation and installation. This wiki page
-provides repository navigation; release policy remains in the canonical standard.
+provides repository navigation. Release policy remains in the canonical standard.

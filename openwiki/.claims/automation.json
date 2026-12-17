@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:d578b159351ea256e271c3e8572ffd54cfbc1af8fc51d2d7a803916a5911f211",
+  "pageVersion": "sha256:42e2dd3ffe0ff22d8135ac8b048996f2dd01412bb6d05c98d5e8354fd9087b36",
   "claims": [
     {
       "id": "claim_3fa11b543ad9498893bc81b0299a2840",
@@ -12,11 +12,11 @@
         },
         {
           "resource": "repo://plugins/automation/skills/audit/SKILL.md",
-          "version": "repo-file-v1:sha256:4d35525596e7d944e5e087ae599509819a12c14d1bf63ac982f128e2821be3b8"
+          "version": "repo-file-v1:sha256:1fc396ceccc10dcf0b8732d72600a1fd7dcfec21d89439fe2f5134576bab9229"
         },
         {
           "resource": "repo://plugins/automation/skills/manage/SKILL.md",
-          "version": "repo-file-v1:sha256:2bbd0df201d532888588947c45e74bd113b1d46914226fceb9cdf9f9937afdc8"
+          "version": "repo-file-v1:sha256:af5e02126cda72e482fdaec9792d30913ab4f0da8e6c9282a4e9641e5c7deb65"
         }
       ]
     },
@@ -30,11 +30,11 @@
         },
         {
           "resource": "repo://plugins/automation/.codex-plugin/plugin.json",
-          "version": "repo-file-v1:sha256:2ea1f8589f892a47a0c54f127cded3742dca1377003bf58500c998b4ad673860"
+          "version": "repo-file-v1:sha256:892479efafb4e9ebe6800dd0079528fc9b62df9b579ebb134396823f367a63b9"
         },
         {
-          "resource": "repo://plugins/automation/scripts/audit_portfolio.py#L14-L15",
-          "version": "repo-lines-v1:sha256:1e2297cb21e4a0d40ecd6ebacdd5d66c7bce6712242ad62c0738127eff7150b5:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzhhMjhmZDU5YWY3ZjFlOTRmZGE3NDkzNGRlMjNhZDRlODEyNjM1NDA4ZmJmMDg0NmY1ZDViM2JkMDUxMTllNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzM1NWY1NmEwYmQ1YzYxMDczZGE3ZWE4ZmFiMjNmZjEzM2E5MjIzZDFjZDI5ODBiNzVkMTVlYjU3ZDBjNmE2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiODJiMDZlMGVlMTQyNGEwZjhjNTAyMGZjOTk3ZjRkMmMxYjZlZTFhZjM4NjIyNjMzNWEyNTc2NDJhZjMyYjQ5NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGYxYjUwMTFiNTRlMmU3MDQ0ODRjYjZlYTIyNDcxNTZjNDc3NGY2MzdhZGNkNWJmMTExMWM4OTc4NDE4OWZkNSJ9"
+          "resource": "repo://plugins/automation/scripts/audit_portfolio.py",
+          "version": "repo-file-v1:sha256:d664ae748012f27255a425a0688cf0a518606720b79b24d38d31ff2065a9d369"
         }
       ]
     },
@@ -43,14 +43,14 @@
       "statement": "The management skill preserves settings outside the requested change and uses the active tool's full or partial update format.",
       "evidence": [
         {
-          "resource": "repo://plugins/automation/skills/manage/SKILL.md#L29-L36",
-          "version": "repo-lines-v1:sha256:2fe13427879726122d2705a337cf89422f690a1f68063d935bd77945fa9a4977:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmI5N2JlODFhNjA5NTZiZGM4NjVhYzAyMzE5YzNlMDY5OWU2OWRkYjlkYzZlODY3OWE0YTY2OGVhYzllNTA1NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWU2YjNkODc4YjgyNGQ5YjBhMDZiMzk3ODY0NDA3MjA0MjMxMjg0YjUwNThmYjNjMTViY2E2YWM4OWVhMmMxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTc1MTk4YzZhODlkNTkwMjUzMDQ1OTY2YWI1YmE0ZjJjYTg2NjZkODJlZWFhYWEzZjBlN2E1ZTBlOGY0YzJhZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDIxMzFhNDUzNWU2YTgwOTcyMmY2Yjk3NWJiMWE1MzYyODQ1OWQ5NzU5M2UwMTU1ODgzZGFjMzM2MGQwZWYwYyJ9"
+          "resource": "repo://plugins/automation/skills/manage/SKILL.md",
+          "version": "repo-file-v1:sha256:af5e02126cda72e482fdaec9792d30913ab4f0da8e6c9282a4e9641e5c7deb65"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:14:41.098Z"
+    "at": "2026-12-17T05:48:11.542Z"
   }
 }

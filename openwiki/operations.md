@@ -7,7 +7,7 @@ openwiki:
   roles: [operations, testing, delivery]
   change_kinds: [validation, public-api, release]
   source_paths: [Makefile.toml, .taplo.toml, .github/workflows/check.yml, .agents/plugins/marketplace.json, plugins/acg-release/.codex-plugin/plugin.json, VERSION, PRIVACY.md]
-  symbols: [check, check-json, fmt-check, Check, acg-release, macos, acg-box]
+  symbols: [check, lint, fmt, test, Check, acg-release, macos, acg-box]
   test_paths: [Makefile.toml, .github/workflows/check.yml]
   invariants: [The Check workflow runs the same cargo make check command as local validation.]
   validation_commands: [cargo make check]
@@ -36,10 +36,10 @@ sources:
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-12-17T05:59:44.471Z" }
+generated: { by: "codex", at: "2026-12-18T09:43:14.597Z" }
 verified:
-  - by: openwiki/0.9.0
-    at: 2026-12-17T05:59:44.471Z
+  - by: openwiki/0.10.0
+    at: 2026-12-18T09:43:14.597Z
 ---
 
 # Install And Validation
@@ -68,19 +68,18 @@ Use Python 3, `cargo-make`, Taplo, and ripgrep for the repository check.
 cargo make check
 ```
 
-`Makefile.toml` composes `check-json`, `fmt-check`, and `test-automation`. `check-json` parses
-`.agents/plugins/marketplace.json` and the manifests under `plugins/*/` with Python's
-standard library. `fmt-check` checks `.taplo.toml` and `Makefile.toml` with Taplo.
-`test-automation` runs the migrated Python unit tests and package-boundary checks.
-Tests use temporary local fixtures and do not access a real scheduler.
-The benchmark command-guard tests require `rg` from ripgrep.
-The check performs no install, deployment, or release work.
+`cargo make check` runs `lint`, `fmt` and `test` in order. Review the diff
+after it runs. The command does not install plugins, deploy software or
+publish a release.
 
-Apply TOML formatting only when needed.
+| Task | Action |
+| --- | --- |
+| `cargo make lint` | Normalize the marketplace and each `plugins/*/.codex-plugin/plugin.json` file. Reject duplicate JSON keys. |
+| `cargo make fmt` | Format `.taplo.toml`, `Makefile.toml` and `rust-toolchain.toml` with Taplo. |
+| `cargo make test` | Run `test-automation`, including the Python package boundary tests. |
 
-```sh
-cargo make fmt
-```
+The tests use temporary fixtures. The benchmark command tests need `rg`
+from ripgrep. They do not use a real scheduler.
 
 ## Plugin Boundary Checks
 

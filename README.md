@@ -54,7 +54,8 @@ See the [privacy policy](PRIVACY.md).
 See [repository guidance](AGENTS.md) and [OpenWiki operations](openwiki/operations.md)
 for maintenance and validation.
 
-Run `cargo make check` with Python 3, cargo-make, Taplo, and ripgrep.
+Run `cargo make lint` to normalize the JSON manifests. Run `cargo make fmt` to format TOML.
+Run `cargo make test` for the Python tests or `cargo make check` for all three tasks.
 
 ## Support Me
 

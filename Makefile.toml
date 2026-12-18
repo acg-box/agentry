@@ -6,29 +6,46 @@ skip_core_tasks      = true
 
 [tasks.check]
 clear        = true
-dependencies = ["check-json", "fmt-check", "test-automation"]
+dependencies = ["lint", "fmt", "test"]
 
-[tasks.check-json]
-script = [
-	'for manifest in .agents/plugins/marketplace.json plugins/*/.codex-plugin/plugin.json; do python3 -m json.tool "$manifest" >/dev/null || exit 1; done',
-]
-script_runner = "@shell"
+# Lint
+
+[tasks.lint]
+script = """
+python3 - <<'PY'
+import json
+from pathlib import Path
+
+def unique_keys(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("Duplicate manifest key")
+    return result
+
+marketplace = Path(".agents/plugins/marketplace.json")
+for path in [marketplace, *Path("plugins").glob("*/.codex-plugin/plugin.json")]:
+    source = path.read_text(encoding="utf-8")
+    manifest = json.loads(source, object_pairs_hook=unique_keys)
+    normalized = json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n"
+    if source != normalized:
+        path.write_text(normalized, encoding="utf-8")
+PY
+"""
 
 # Format
 
 [tasks.fmt]
 dependencies = ["fmt-toml"]
 
-[tasks.fmt-check]
-dependencies = ["fmt-toml-check"]
-
 [tasks.fmt-toml]
 args    = ["fmt", ".taplo.toml", "Makefile.toml", "rust-toolchain.toml"]
 command = "taplo"
 
-[tasks.fmt-toml-check]
-args    = ["fmt", "--check", ".taplo.toml", "Makefile.toml", "rust-toolchain.toml"]
-command = "taplo"
+# Test
+
+[tasks.test]
+clear        = true
+dependencies = ["test-automation"]
 
 [tasks.test-automation]
 args    = ["-m", "unittest", "discover", "-s", "dev/plugins/automation/tests", "-p", "test_*.py"]

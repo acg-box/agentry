@@ -1,62 +1,36 @@
-# Repository tasks.
-
 [config]
-skip_core_tasks = true
+default_to_workspace = false
+skip_core_tasks      = true
 
 # Check
-# | task       | type      |
-# | ---------- | --------- |
-# | check      | composite |
-# | check-json | script    |
 
 [tasks.check]
-clear = true
-workspace = false
+clear        = true
 dependencies = ["check-json", "fmt-check", "test-automation"]
 
 [tasks.check-json]
-workspace = false
-script_runner = "@shell"
 script = [
 	'for manifest in .agents/plugins/marketplace.json plugins/*/.codex-plugin/plugin.json; do python3 -m json.tool "$manifest" >/dev/null || exit 1; done',
 ]
+script_runner = "@shell"
 
 # Format
-# | task           | type      |
-# | -------------- | --------- |
-# | fmt            | composite |
-# | fmt-check      | composite |
-# | fmt-toml       | command   |
-# | fmt-toml-check | command   |
 
 [tasks.fmt]
-workspace = false
 dependencies = ["fmt-toml"]
 
 [tasks.fmt-check]
-workspace = false
 dependencies = ["fmt-toml-check"]
 
 [tasks.fmt-toml]
-workspace = false
+args    = ["fmt", ".taplo.toml", "Makefile.toml", "rust-toolchain.toml"]
 command = "taplo"
-args = ["fmt", ".taplo.toml", "Makefile.toml"]
 
 [tasks.fmt-toml-check]
-workspace = false
+args    = ["fmt", "--check", ".taplo.toml", "Makefile.toml", "rust-toolchain.toml"]
 command = "taplo"
-args = ["fmt", "--check", ".taplo.toml", "Makefile.toml"]
 
 [tasks.test-automation]
-workspace = false
+args    = ["-m", "unittest", "discover", "-s", "dev/plugins/automation/tests", "-p", "test_*.py"]
 command = "python3"
-args = [
-	"-m",
-	"unittest",
-	"discover",
-	"-s",
-	"dev/plugins/automation/tests",
-	"-p",
-	"test_*.py",
-]
-env = { PYTHONDONTWRITEBYTECODE = "1" }
+env     = { PYTHONDONTWRITEBYTECODE = "1" }

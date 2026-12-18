@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:7a8844f0e2f83f2e57efd3345c663e9795a2b3801fcf9bc19789dd1f22d79326",
+  "pageVersion": "sha256:3d39c554cd65c40d56dce094a93ca3f6b882c247786d3cc260b533b28061e505",
   "claims": [
     {
       "id": "claim_454347a1c1d947dc881f0d35b896d30e",
@@ -12,7 +12,7 @@
         },
         {
           "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
+          "version": "repo-file-v1:sha256:2b8c126a6ee7f8b8d83bb69e14ac52452fa49255008fb903b2100aa40c145358"
         }
       ]
     },
@@ -52,7 +52,7 @@
         },
         {
           "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
+          "version": "repo-file-v1:sha256:2b8c126a6ee7f8b8d83bb69e14ac52452fa49255008fb903b2100aa40c145358"
         },
         {
           "resource": "repo://dev/plugins/automation/scripts/run_behavior_benchmark.py",
@@ -62,25 +62,39 @@
     },
     {
       "id": "claim_37b50c7698824aaa87733b5092fe6ac8",
-      "statement": "The JSON check discovers plugin manifests. Boundary tests compare the marketplace with the plugin directories, and the Automation benchmark verifies both installed skills.",
+      "statement": "The lint task normalizes the marketplace and plugin manifests and rejects duplicate keys. Boundary tests compare the catalog with plugin directories. The benchmark tests verify the two Automation skills.",
       "evidence": [
         {
-          "resource": "repo://Makefile.toml",
-          "version": "repo-file-v1:sha256:a0d55b9b01adbf0fd5bc0222db9be02c983da5cc131dd8c39e4046970c0fe561"
+          "resource": "repo://Makefile.toml#L13-L33",
+          "version": "repo-lines-v1:sha256:66334c1e8d878eede820e24123d1d85241093fc2869a257ab068af38641329f8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZmOWEwOWYwZjExNTJmOGI1MmM2N2VkZjdlOGE4ZmNkYjcwODk3MGZlYWQxYmFlMWMyYTViYWQ4MmZkYWQ1NzgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImEzMDNlY2RkNGE0ZDEwZjE5YzczZmQ0MmZkMTI0MzdmZDMzNTRhODI2ODE2MDVkYTUyNTVhOTdhMzkwNjhkYmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU0NDBhZTZjMjU5ODYyOTRhYjJhNjVlMzZmNmU2YWU2ZWQ3ZjllY2VlZTNiODZmMWE2MjZkNTIzZjYxNDE3OWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImEzNzllNmUxZDE4MDNjMmQwZGUwZjg5MjdiOWIxMTc1OWQ5ZGJiMTQ4YjQwMWUzOGRkNzg1M2I4NDliZjVmMWUifQ"
         },
         {
-          "resource": "repo://dev/plugins/automation/tests/test_automation_benchmark.py",
-          "version": "repo-file-v1:sha256:aa2de9b5ed4c8728eaa3efce85b83bce79ada676e79d3f7706b1a00565f3692e"
+          "resource": "repo://dev/plugins/automation/tests/test_automation_benchmark.py#L209-L225",
+          "version": "repo-lines-v1:sha256:eb05f02539ab6020032f3ff361fb39747d150afdc130c11f0efcbc41c4239484:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjU1MDMyZTk2NGQwOTMyMzUxZTVkMTg1MjY5MjgxYjE3MWEzYTA5YjA4YjI4NmU2NjFlYTQ3MDMyM2M4MmViNGQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyZmZkZTlhMGI2MTg2N2Y0YmFjMjQxMzc3YzM2YjVjYmI0NTZkMTdiMGNkMDFiYzMyNGQ4Njk3NWM1YmE3MDMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjgwOWMzNTllOTVjMzcxOTFkMzEzYjdiOTVmZGUzYmU4YmQyZmJmN2ExOGNmOTdhYmFlNWJmZThjMjcxODkxZWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjdhNDM0OGJjOTI5ZTE1Y2U3M2FjMjkzOThjNjBlYTMzOTk4ZTRmODNhNzlmMDI0YzhkOTdkYWVhYWU3MWI0NzQifQ"
         },
         {
-          "resource": "repo://dev/plugins/automation/tests/test_package_boundary.py",
-          "version": "repo-file-v1:sha256:95cf346ea28231a7e27ae4709e7fe81225c71337fc7e935f7e3e759f205844c6"
+          "resource": "repo://dev/plugins/automation/tests/test_package_boundary.py#L12-L29",
+          "version": "repo-lines-v1:sha256:d32fa06608b5201a8d231f8d34a891f25378d63340e3fdaa5d4c5f657eb713af:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU5NDdmNGZiNTEzNTMxMTcyOTBhNjAwZjI3ZWI5YWYzNzFmZmQ4NWFiNTVjMmUyMjU0YmY5NzEyZjMyMDQxNmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjkyOWMwZTc3ZDczNjk3OThhMzI4MWIzZTg5MzBhNDJiZDYxMzcwZDg2ZGVkMTBmMGIzZDg5ZGM0MTBlNmU5NWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBhMGQxOTg4OWM2M2UyMmMxNGYyNWIwZTAxOTU1MGU2NDcxMzdlMTRkMjMzMDZiODA3OWNjOTNmNDA0Mjk3YzIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjMxMzQ5MTkwNjllODAwMzdlZTBiY2UyMTJjMDM4ZWIzNTg0MzRlOGY4MzQ3NjFkZTdjM2U4YzI4ZDJlNTM1MzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_aafe0a8830244adcb2cfba1c58e95468",
+      "statement": "The check task runs lint, fmt and test. Taplo formats the task file, the Taplo configuration and the Rust toolchain file.",
+      "evidence": [
+        {
+          "resource": "repo://Makefile.toml#L37-L53",
+          "version": "repo-lines-v1:sha256:e52a35235ae9b70f271a48a71ddd1305920b285c474261f782def4b30939810a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwY2NjYzNiZmRhOTU0OGU1MzE3Yjc1YmZhZGEzN2I5MjYxMjE3MGNjZDQ5ZGNhMTFhZWMzM2NkMTJkMjViMmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjUxYzNkNDE4ZDE1YzlkYjhjYzdkMThjY2EzOGEyYTQyOTI4NzliOTFiNjdmNGVhNzJjNGM5MWM3MDEyMmNkZGEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImEzNzllNmUxZDE4MDNjMmQwZGUwZjg5MjdiOWIxMTc1OWQ5ZGJiMTQ4YjQwMWUzOGRkNzg1M2I4NDliZjVmMWUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://Makefile.toml#L7-L9",
+          "version": "repo-lines-v1:sha256:7bf70b1905557ce50e210288835a06da678f01a9e953f5e77dd47b25ace945c6:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjA3MGQ5NjNmZDJiZDJjM2YzMTFhNTRhNmYwNWRlMWViZWU2ZDA2ZjFjZjYxNjY3MDgzNzVjNGNkYjU2N2ZkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWQ3NWNmNzUwOTE1MGY2MTIxZmFiNWEyYmRmOWJjN2U3MTEyNTI2YWY0MDczYTBiY2U5MTQ3ZGM1ODU5ZDRhNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2JmMmI5NmJlMzZiYWRjM2YyMGY2ZjM4NjI5OTFhNWY2NDkyMWZiYjkyYjgxZDRhNjYxNjU5Y2IyNDZmYzFkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQ0MGFlNmMyNTk4NjI5NGFiMmE2NWUzNmY2ZTZhZTZlZDdmOWVjZWVlM2I4NmYxYTYyNmQ1MjNmNjE0MTc5YiJ9"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.9.0",
-    "at": "2026-12-17T05:59:44.471Z"
+    "by": "openwiki/0.10.0",
+    "at": "2026-12-18T09:43:14.597Z"
   }
 }

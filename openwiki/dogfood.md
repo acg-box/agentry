@@ -4,12 +4,12 @@ title: Dogfooding
 description: How Dogfooding tests a user goal independently and verifies a fix without coaching the tester.
 tags: [dogfood, usability, subagents]
 verified:
-  - by: openwiki/0.9.0
-    at: 2026-12-17T06:44:12.775Z
+  - by: openwiki/0.11.0
+    at: 2026-12-30T14:18:48.722Z
 sources:
   - id: openwiki-source-3b475001cd509dba0b4b55b1
     resource: repo://plugins/dogfood/skills/test/SKILL.md
-generated: { by: "codex", at: "2026-12-17T06:44:12.775Z" }
+generated: { by: "codex", at: "2026-12-30T14:18:48.722Z" }
 ---
 
 # Dogfooding
@@ -21,13 +21,14 @@ with discovery. Broad reviews include first use. If saved state can hide
 onboarding, use an unused test account and preserve real user data.
 
 The tester starts without conversation history and uses the product and
-public help. The parent agent keeps implementation details and previous
-findings separate. If independent testing is unavailable, the report
-identifies the limits of the review.
+public help with representative data and the intended role's normal
+permissions. The parent agent withholds implementation details and previous
+findings. Only unaided completion counts as an independent pass. Report
+extra help, special setup, and fallback reviews separately.
 
 A review ends with observations. If the user requests fixes, the parent
-agent verifies the problems and sends a fresh tester through the same goal
-on the corrected build. The report distinguishes retested behavior from
-remaining gaps.
+agent verifies the problems. A fresh tester repeats the original task on
+the corrected build under normal conditions. Report fixes, retest results,
+and remaining gaps.
 
 See [installation](operations.md) and the [repository map](quickstart.md).

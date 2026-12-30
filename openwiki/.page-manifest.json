@@ -16,11 +16,11 @@
       "completedRunId": "3adf8a29-94b8-4988-97ed-3b000d449e26"
     },
     "/openwiki/dogfood.md": {
-      "gitHead": "a47794fbedf36c676a8eb6e50198275fe8068426",
-      "sourceFingerprint": "sha256:5c8ff3d6e5a07d59be865703093b9c96ef16286a10428165d019b9b4b717e4cb",
-      "pageVersion": "sha256:76129023c9090ea73e985e87dcef842daf66654fe8a8ba3152c0ee9b2641ddd0",
+      "pageVersion": "sha256:25770035b441719307be84efa17f60685d92fe50b0b05731e4ebf0433ea891d9",
       "completedBy": "codex",
-      "completedRunId": "3adf8a29-94b8-4988-97ed-3b000d449e26"
+      "completedRunId": "740d05e5-5d6d-45c4-926a-2c80ad5ee535",
+      "gitHead": "35ddd2f1766afc00aff6bc333c3b147f0fe9845a",
+      "sourceFingerprint": "sha256:adbf4e51a86d07c20157686719d1f941bedd6798b2c58753ec6895a7ce0d0567"
     },
     "/openwiki/gh-settings.md": {
       "gitHead": "a47794fbedf36c676a8eb6e50198275fe8068426",
@@ -30,11 +30,11 @@
       "completedRunId": "3adf8a29-94b8-4988-97ed-3b000d449e26"
     },
     "/openwiki/operations.md": {
+      "gitHead": "208e8b3142224c59dd3680c97ec2e4ddccc9a9ec",
+      "sourceFingerprint": "sha256:dc570f00de90e5e0938c0b87adf12656db6af5d7fa66056a61bd5e0a27a49399",
       "pageVersion": "sha256:3d39c554cd65c40d56dce094a93ca3f6b882c247786d3cc260b533b28061e505",
       "completedBy": "codex",
-      "completedRunId": "2f33ac59-e59d-48c0-9359-2514811b17c6",
-      "gitHead": "208e8b3142224c59dd3680c97ec2e4ddccc9a9ec",
-      "sourceFingerprint": "sha256:dc570f00de90e5e0938c0b87adf12656db6af5d7fa66056a61bd5e0a27a49399"
+      "completedRunId": "2f33ac59-e59d-48c0-9359-2514811b17c6"
     },
     "/openwiki/quickstart.md": {
       "gitHead": "a47794fbedf36c676a8eb6e50198275fe8068426",

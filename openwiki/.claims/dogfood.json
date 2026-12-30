@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:76129023c9090ea73e985e87dcef842daf66654fe8a8ba3152c0ee9b2641ddd0",
+  "pageVersion": "sha256:25770035b441719307be84efa17f60685d92fe50b0b05731e4ebf0433ea891d9",
   "claims": [
     {
       "id": "claim_bfcfbb0fbd3c4195b27658ed13d2c081",
@@ -8,7 +8,7 @@
       "evidence": [
         {
           "resource": "repo://plugins/dogfood/skills/test/SKILL.md",
-          "version": "repo-file-v1:sha256:6a2b75a2a515d91028537965275787678ad5427348079441f5f212632f84178c"
+          "version": "repo-file-v1:sha256:c12d678d7809f37368e6dce24b5e7543422299f3471ce946d295d30d6ccdd164"
         }
       ]
     },
@@ -18,13 +18,27 @@
       "evidence": [
         {
           "resource": "repo://plugins/dogfood/skills/test/SKILL.md",
-          "version": "repo-file-v1:sha256:6a2b75a2a515d91028537965275787678ad5427348079441f5f212632f84178c"
+          "version": "repo-file-v1:sha256:c12d678d7809f37368e6dce24b5e7543422299f3471ce946d295d30d6ccdd164"
+        }
+      ]
+    },
+    {
+      "id": "claim_795da8ddaa8b4e01871427c892fb46bf",
+      "statement": "Dogfooding uses representative data and the intended role's normal permissions. Only unaided completion counts as an independent pass. Reports separate extra help, special setup, and fallback reviews.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/dogfood/skills/test/SKILL.md#L19-L26",
+          "version": "repo-lines-v1:sha256:8ad93ebb9239f88256ecc6a12258d029acb90d9d007e24448a46cf7cc0c59a3e:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGRhOTllZWRkZWJhYjdlNWYyYjE5ZmQxMzQxYjk4M2RiMGM3MjFlZGQwZWQ1OGIxMTVhNTc3OTNkMzY0ZGY2NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjM5YTI3ZWZjNDU5ZGI1YmQzYTM0ZTI5MDY0NDdiM2IwM2ZjZGY2NThiY2VjZTFmY2IzMzEwNTY0YTFhMjZlOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWYzZmNiMTZkZTY3NmNkYzhlMzk4NzIxNzJmMzU1MzNmODNhNTRmNzQwNDEwYWNkMjhhYmE2M2M1MTE2NWVlNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://plugins/dogfood/skills/test/SKILL.md#L8-L10",
+          "version": "repo-lines-v1:sha256:e2bac0695d5c9d75506e781e11e78bd1443dac7a81d6a86f7a7ecf1310408939:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDYzNGE5ZGYwZWZhMWFhMzUwZmI3OThhNTU0NWU1YTQxYmIzZGJhYzUyOWMzYjVmZDhhOGMzZjM3ZjVjYWFjOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTg0NjQ3OTdjMzkwNWM3ZTJkMjFkMjFlMGMwYzExYWM0ZGI3YWFjNmU2ZTQ3NmQ5MjY0YjBhMzY4NjZhNmFmMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjhkZTExMjFhM2IxYzc0YjY1N2JkMTI0ZTZjMDcyYWI3ODlmYTU3ODBkNjY2OWI2MTQ2NjFiOTJhODAzOWMyMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzc2ODgxOGMzMjZiNDJjMTAyNzIyMGEyYTkyZjY4N2M4Y2Y4ZmFlYmQ1NTlmOGVjMzk3YWU2MDk5ZTNkMzFjOSJ9"
         }
       ]
     }
   ],
   "verification": {
-    "by": "openwiki/0.9.0",
-    "at": "2026-12-17T06:44:12.775Z"
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-30T14:18:48.722Z"
   }
 }

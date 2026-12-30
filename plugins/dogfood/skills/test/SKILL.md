@@ -5,20 +5,22 @@ description: Use when asked to dogfood a product or try a workflow as a first-ti
 
 # Dogfooding
 
-Test the requested build through the app, website, or CLI and public help.
-For broad requests, cover first use, core goals, recovery from mistakes,
-and how users recognize success.
+Test the requested build through the app, website, or CLI with public help,
+representative data, and the intended role's usual permissions. For broad
+requests, cover first use, core goals, recovery, and signs of success.
 
 Use a fresh subagent without conversation history (`fork_turns="none"`).
 Give it only the user role, goal, normal entry point, test data, and safety
 limits. Withhold hints, known issues, source, logs, and prior reports.
-Respect limits on access and external actions. Use a fresh session if local
-history could reveal the answer. Use an unused test account if saved account
-state could hide steps such as onboarding. Never reset real user data.
+Respect access and external action limits. Use a fresh session if history
+gives clues. Use an unused test account if saved state could hide steps like
+onboarding. Never reset real user data.
+
+Leave the product unchanged during reviews. For authorized fixes, verify
+findings and fix blockers, errors, and lost work first. Have another fresh
+tester repeat the original task under normal conditions on the fixed build.
 
 Report what the tester tried, expected, and observed, including confusion
-or blocked goals. Label any fallback review separately if independent testing
-is unavailable. For reviews, leave the product unchanged. When fixes are in
-scope, verify findings and fix confirmed problems. Prioritize blocked goals,
-errors, and lost work. Give another fresh tester the original goal on the
-corrected build. Report what changed, what passed, and any remaining gaps.
+and blocked goals. Note fixes, retest results, and gaps.
+Count only unaided completion as an independent pass. Report extra help,
+special setup, and fallback reviews separately.

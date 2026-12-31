@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:b83cf94f253fe8c2c026bff2a475c2e3d655045d6dbd0363c51acb53c773d228",
+  "pageVersion": "sha256:7a33b6630d277ccca8650d3c0e5f63b2da3157bc6c4a5b793583abf881675d3b",
   "claims": [
     {
       "id": "claim_454347a1c1d947dc881f0d35b896d30e",
@@ -40,19 +40,19 @@
     },
     {
       "id": "claim_93c3149353fe45d8839b703d6c0368f9",
-      "statement": "Automation command-guard tests require ripgrep, and the repository CI installs it before cargo make check.",
+      "statement": "Automation benchmark command tests use ripgrep. Run the repository checks locally with cargo make check.",
       "evidence": [
         {
-          "resource": "repo://.github/workflows/check.yml",
-          "version": "repo-file-v1:sha256:6b0bf56cf6e951a0b7d1a1af1165c811042d30fb573df3c14fd0680569601eb4"
+          "resource": "repo://Makefile.toml#L6-L12",
+          "version": "repo-lines-v1:sha256:1a7ffd467aea51b367833fe6c2f278277e90478f898a775975bc981d0dad8ef0:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWZhYjA0YzNiMGFkODg0YjQyMTlmZGVhNTY4MjYwNDhkNzA2OGVkN2RmZDU1YWNmNWJlMzk1YTNmMTYwZjhmMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzZkMDU0ODVjZjU3MjYzMjcxMmY2YTVlMTRjNjAxMTRkNTUyZjRjNjE3ZGM5OTQzYTQ3ODE4ZGE0NTA2ODUzNCJ9"
         },
         {
-          "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:a65218837ae34dcf1681ffdbcecbbeb20daf93987fc78d09e0f1a354a7f8ebd9"
+          "resource": "repo://README.md#L55-L56",
+          "version": "repo-lines-v1:sha256:cf0292180d884bcbab63e7d4458a1de50f92c32c7069219674433dbd063ba4ca:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2ZhYWM0MGZjNDRjMDRlZDNhOGI5NmQ1ODdmODkzOTM3MTZhYzUwOTQ4MDZhNTdhYWM2NjVlZWRhMGU2ZWZhZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTQ5YWFkOTM3YWU3ZGVjYTUyYzQwOTgxM2JkYzFhMzFjNmJlZjc1NWMxYjU0NDg1NjE3YmI1YmNiNWIyMzY4NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTUyY2FiMTI5NTE0NmQ0MTk1OTM0MDg2NWE3NGY1ZGVkYmI0MzRkMmE0Zjg0MDU5ODI2YWVjMjZmZDM5ODIzYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzE0NjY0OWZkZDk5MTdjZmQzYzYxMmUwMDJiODc0NWQyNjkxMjE1M2EzN2NjYWI2NmZlYWFmMzc0ZGQyOGFlOCJ9"
         },
         {
-          "resource": "repo://dev/plugins/automation/scripts/run_behavior_benchmark.py",
-          "version": "repo-file-v1:sha256:cd8cab190e7b89f75424a494704b74c49ec3cb128f356ceb90f43e4690a2e2f2"
+          "resource": "repo://dev/plugins/automation/scripts/run_behavior_benchmark.py#L1209-L1228",
+          "version": "repo-lines-v1:sha256:6c46f3df87048c9eca31ee35e86674e651c359cd5f152b23100e41a834b86cc0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU3YTBjZmQ0YWIwNTkyODBiMjE3NmQyYmQ2ZTJjNTkxN2Y4NmM2ODY1MGJlNjExYWNhYjk5MjIyZTRkZGI5N2MiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRhZDZmNDIzYmE0MDRjNzAyYjYwZWZlYmJhM2ZhN2QyZmE0ZTNkNTYyYWE0YjYxNGI1Yzk5MWIzYWVmYTU1ZjUiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImJhODE1OWY1MTc5MzA2ZmI5MTZkMmE4NjA5NmRlNmM2OGYxZDFiMmEzOGY4YjQxYjJjYzJmNDZlMDE2MmJhN2MiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjViYTY2NmRlMGI1NWM3Y2ZmMDk2MjVjMmQ5NmJlZjhkOWJlZjAwZTdiMjAwYmViNzU2NWUzNDY1ZWQwY2M1NDQifQ"
         }
       ]
     },
@@ -87,20 +87,10 @@
           "version": "repo-lines-v1:sha256:7bf70b1905557ce50e210288835a06da678f01a9e953f5e77dd47b25ace945c6:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjA3MGQ5NjNmZDJiZDJjM2YzMTFhNTRhNmYwNWRlMWViZWU2ZDA2ZjFjZjYxNjY3MDgzNzVjNGNkYjU2N2ZkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWQ3NWNmNzUwOTE1MGY2MTIxZmFiNWEyYmRmOWJjN2U3MTEyNTI2YWY0MDczYTBiY2U5MTQ3ZGM1ODU5ZDRhNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2JmMmI5NmJlMzZiYWRjM2YyMGY2ZjM4NjI5OTFhNWY2NDkyMWZiYjkyYjgxZDRhNjYxNjU5Y2IyNDZmYzFkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTQ0MGFlNmMyNTk4NjI5NGFiMmE2NWUzNmY2ZTZhZTZlZDdmOWVjZWVlM2I4NmYxYTYyNmQ1MjNmNjE0MTc5YiJ9"
         }
       ]
-    },
-    {
-      "id": "claim_00bcae8734854a4c833e33d09ce0d6ff",
-      "statement": "The Check workflow runs only on pushes to main.",
-      "evidence": [
-        {
-          "resource": "repo://.github/workflows/check.yml#L6-L8",
-          "version": "repo-lines-v1:sha256:012a039b50f26c3b820e43d4f72e41089095394b2dcd0e9027fb1a05b74248b6:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTAxOGZiYzc4YjI2OTQyNTRjMzA2ZGM3ZDdlMTI1OTNmYjYxNzUwYzljNDRhOTAxNzRjMDAwYTlhYmYxMjk2NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmYxZDcwZDcyYmFkMjMxZDQzYzU3NWFjZWY2OTQ2NTgwZTQzOWM4Nzk3OTRlZDJlYTFmNGE0MDM0MDI0NTE3MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzY2NjdkZWE5ZTBiMWEyNTgxNjdiMzMwMGE1MjM3MDljNTk2MDMzNGJhMTEyYmIzZjE4OTgwMDBlODNjOTFkNyJ9"
-        }
-      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-31T15:27:22.539Z"
+    "at": "2026-12-31T16:42:00.843Z"
   }
 }

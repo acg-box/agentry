@@ -8,7 +8,7 @@ openwiki:
   change_kinds: [public-api, validation, documentation]
   source_paths: [README.md, AGENTS.md, .agents/plugins/marketplace.json]
   symbols: [acg-release, macos, automation, audit, manage, dogfood, test, acg-box]
-  test_paths: [.github/workflows/check.yml, Makefile.toml]
+  test_paths: [Makefile.toml]
   invariants: [The plugin manifest, marketplace entry, and repository VERSION must describe the same installable release.]
   validation_commands: [cargo make check]
 sources:
@@ -25,7 +25,7 @@ sources:
 generated: { by: "codex", at: "2026-12-31T14:05:59.511Z" }
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-31T14:05:59.511Z
+    at: 2026-12-31T16:42:00.843Z
 ---
 
 # Repository Quickstart

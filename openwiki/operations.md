@@ -6,16 +6,14 @@ tags: [operations, validation, plugins, acg-release, macos-release, release]
 openwiki:
   roles: [operations, testing, delivery]
   change_kinds: [validation, public-api, release]
-  source_paths: [Makefile.toml, .taplo.toml, .github/workflows/check.yml, .agents/plugins/marketplace.json, plugins/acg-release/.codex-plugin/plugin.json, VERSION, PRIVACY.md]
+  source_paths: [Makefile.toml, .taplo.toml, .agents/plugins/marketplace.json, plugins/acg-release/.codex-plugin/plugin.json, VERSION, PRIVACY.md]
   symbols: [check, lint, fmt, test, Check, acg-release, macos, acg-box]
-  test_paths: [Makefile.toml, .github/workflows/check.yml]
+  test_paths: [Makefile.toml]
   invariants: [The Check workflow runs the same cargo make check command as local validation.]
   validation_commands: [cargo make check]
 sources:
   - id: openwiki-source-8e7150eb410f39fb723ea62d
     resource: repo://.agents/plugins/marketplace.json
-  - id: openwiki-source-e05e3253cc972e8bd548b5cf
-    resource: repo://.github/workflows/check.yml
   - id: openwiki-source-2247773261a97b4a4c69e19f
     resource: repo://dev/plugins/automation/scripts/run_behavior_benchmark.py
   - id: openwiki-source-352052fb3c274df88edd6621
@@ -34,10 +32,10 @@ sources:
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-12-31T15:27:22.539Z" }
+generated: { by: "codex", at: "2026-12-31T16:42:00.843Z" }
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-31T15:27:22.539Z
+    at: 2026-12-31T16:42:00.843Z
 ---
 
 # Install And Validation
@@ -95,10 +93,7 @@ also check that the isolated environment receives both Automation skills.
 
 ## CI And Release
 
-The `Check` workflow in `.github/workflows/check.yml` runs only on pushes
-to `main`. It grants `contents: read` and uses one Ubuntu job with a five-minute
-timeout. It installs `cargo-make`, Taplo and ripgrep, then runs `cargo make check`.
-Run the same command locally for feedback before a merge.
+Run `cargo make check` locally. There is no GitHub Actions check on a push or PR.
 
 `VERSION` and the three plugin manifests specify `0.1.3`. Change them
 together only for an explicit release. This repository has no publication workflow. Full verification or plugin

@@ -34,10 +34,10 @@ sources:
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-12-31T14:05:59.511Z" }
+generated: { by: "codex", at: "2026-12-31T15:27:22.539Z" }
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-31T14:05:59.511Z
+    at: 2026-12-31T15:27:22.539Z
 ---
 
 # Install And Validation
@@ -95,11 +95,10 @@ also check that the isolated environment receives both Automation skills.
 
 ## CI And Release
 
-The `Check` workflow in `.github/workflows/check.yml` runs on pull requests targeting
-`main`, pushes to `main`, and merge queues. It grants `contents: read`, uses one
-Ubuntu job with a five-minute timeout, installs `cargo-make`, Taplo, and ripgrep, and
-runs `cargo make check`. Pull-request runs may be canceled when superseded. The `main` runs
-are not canceled.
+The `Check` workflow in `.github/workflows/check.yml` runs only on pushes
+to `main`. It grants `contents: read` and uses one Ubuntu job with a five-minute
+timeout. It installs `cargo-make`, Taplo and ripgrep, then runs `cargo make check`.
+Run the same command locally for feedback before a merge.
 
 `VERSION` and the three plugin manifests specify `0.1.3`. Change them
 together only for an explicit release. This repository has no publication workflow. Full verification or plugin

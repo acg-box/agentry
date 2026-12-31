@@ -2,12 +2,12 @@
 type: Quickstart Guide
 title: Repository Quickstart
 description: Navigation for the ACG Box repository that publishes small Codex engineering-standard plugins and their validation rules.
-tags: [openwiki, repository, plugins, github-settings, acg-release, macos-release, dogfood, automation]
+tags: [openwiki, repository, plugins, acg-release, macos-release, dogfood, automation]
 openwiki:
   roles: [repository, workflow]
   change_kinds: [public-api, validation, documentation]
   source_paths: [README.md, AGENTS.md, .agents/plugins/marketplace.json]
-  symbols: [gh-settings, sync, acg-release, macos, acg-box]
+  symbols: [acg-release, macos, automation, audit, manage, dogfood, test, acg-box]
   test_paths: [.github/workflows/check.yml, Makefile.toml]
   invariants: [The plugin manifest, marketplace entry, and repository VERSION must describe the same installable release.]
   validation_commands: [cargo make check]
@@ -22,10 +22,10 @@ sources:
     resource: repo://plugins/automation/references/portfolio-analysis.md
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "codex", at: "2026-12-17T05:48:11.542Z" }
+generated: { by: "codex", at: "2026-12-31T14:05:59.511Z" }
 verified:
-  - by: openwiki/0.9.0
-    at: 2026-12-17T06:44:12.775Z
+  - by: openwiki/0.11.0
+    at: 2026-12-31T14:05:59.511Z
 ---
 
 # Repository Quickstart
@@ -41,7 +41,6 @@ references for decisions that affect an actual task.
 | [Dogfooding](dogfood.md) | `$dogfood:test` | Independent first use, confirmed fixes, and fresh retests |
 | [Schedule Audit](automation.md) | `$automation:audit` | Read-only task review and snapshot analysis |
 | [Scheduling](automation.md) | `$automation:manage` | Task design and authorized changes |
-| [GitHub Settings](gh-settings.md) | `$gh-settings:sync` | Organization and repository governance |
 | [macOS Releases](acg-release.md) | `$acg-release:macos` | Sparkle ZIPs, installer PKGs, and notarization recovery |
 
 ## Development

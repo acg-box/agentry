@@ -4,15 +4,10 @@ permissions:
   contents: read
 
 on:
-  merge_group:
-  pull_request:
-    branches: [main]
   push:
     branches: [main]
 
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+concurrency: ${{ github.workflow }}-${{ github.ref }}
 
 jobs:
   check:

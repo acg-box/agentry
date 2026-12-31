@@ -2,7 +2,7 @@
 type: Operations Guide
 title: Install And Validation
 description: Installation, repository checks, plugin validation, CI behavior, and release boundaries for repository plugins.
-tags: [operations, validation, plugins, github-settings, acg-release, macos-release, release]
+tags: [operations, validation, plugins, acg-release, macos-release, release]
 openwiki:
   roles: [operations, testing, delivery]
   change_kinds: [validation, public-api, release]
@@ -30,16 +30,14 @@ sources:
     resource: repo://plugins/automation/.codex-plugin/plugin.json
   - id: openwiki-source-c9b26c1c7a70b8abe64aff33
     resource: repo://plugins/dogfood/.codex-plugin/plugin.json
-  - id: openwiki-source-76d8051b07974472959e6838
-    resource: repo://plugins/gh-settings/.codex-plugin/plugin.json
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-12-18T09:43:14.597Z" }
+generated: { by: "codex", at: "2026-12-31T14:05:59.511Z" }
 verified:
-  - by: openwiki/0.10.0
-    at: 2026-12-18T09:43:14.597Z
+  - by: openwiki/0.11.0
+    at: 2026-12-31T14:05:59.511Z
 ---
 
 # Install And Validation
@@ -50,15 +48,14 @@ Add the Git marketplace and install the optional plugins you need.
 
 ```sh
 codex plugin marketplace add acg-box/agentry --ref main
-codex plugin add gh-settings@acg-box
 codex plugin add acg-release@acg-box
 codex plugin add automation@acg-box
 codex plugin add dogfood@acg-box
 ```
 
-The marketplace entries at `.agents/plugins/marketplace.json` resolve all four
-local plugin sources. Installation is separate from validation. Use a
-fresh task to verify that Codex loaded a newly installed version.
+The [marketplace](../.agents/plugins/marketplace.json) maps each plugin to
+its local directory. Installation is separate from validation. Use a fresh
+task to verify that Codex loaded a newly installed version.
 
 ## Repository Checks
 
@@ -104,8 +101,8 @@ Ubuntu job with a five-minute timeout, installs `cargo-make`, Taplo, and ripgrep
 runs `cargo make check`. Pull-request runs may be canceled when superseded. The `main` runs
 are not canceled.
 
-`VERSION` is `0.1.3`. Change it and every plugin manifest together only for an explicit
-release. This repository has no publication workflow. Full verification or plugin
+`VERSION` and the three plugin manifests specify `0.1.3`. Change them
+together only for an explicit release. This repository has no publication workflow. Full verification or plugin
 installation does not authorize publishing, deploying, or changing CI policy.
 
 The plugins' privacy boundary is documented in [`PRIVACY.md`](../PRIVACY.md).

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:3d39c554cd65c40d56dce094a93ca3f6b882c247786d3cc260b533b28061e505",
+  "pageVersion": "sha256:72f096f0fa5826961c9d6f8bc6798826c94501233ea339392e271371033fcc26",
   "claims": [
     {
       "id": "claim_454347a1c1d947dc881f0d35b896d30e",
@@ -8,37 +8,33 @@
       "evidence": [
         {
           "resource": "repo://.agents/plugins/marketplace.json",
-          "version": "repo-file-v1:sha256:679b830425a4503d28164c6a5865be3856218ac0d0aad9f4280ced45f7b04ce5"
+          "version": "repo-file-v1:sha256:a5e2dc43b7755bfaac8283d1fb6a5fc45713e10e2881374ec22f9329324ac75a"
         },
         {
           "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:2b8c126a6ee7f8b8d83bb69e14ac52452fa49255008fb903b2100aa40c145358"
+          "version": "repo-file-v1:sha256:a65218837ae34dcf1681ffdbcecbbeb20daf93987fc78d09e0f1a354a7f8ebd9"
         }
       ]
     },
     {
       "id": "claim_eb90f247a36145659e168f8426b668ce",
-      "statement": "The repository VERSION and all four plugin manifests use release version 0.1.3.",
+      "statement": "The repository VERSION and all three plugin manifests use release version 0.1.3.",
       "evidence": [
         {
-          "resource": "repo://VERSION",
-          "version": "repo-file-v1:sha256:2d2454ef0edeb462a6ce8b25d387aaa74df08093d5cea0428a10ce55510c6326"
+          "resource": "repo://VERSION#L1-L1",
+          "version": "repo-lines-v1:sha256:2d2454ef0edeb462a6ce8b25d387aaa74df08093d5cea0428a10ce55510c6326:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQyNDU0ZWYwZWRlYjQ2MmE2Y2U4YjI1ZDM4N2FhYTc0ZGYwODA5M2Q1Y2VhMDQyOGExMGNlNTU1MTBjNjMyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmQyNDU0ZWYwZWRlYjQ2MmE2Y2U4YjI1ZDM4N2FhYTc0ZGYwODA5M2Q1Y2VhMDQyOGExMGNlNTU1MTBjNjMyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         },
         {
-          "resource": "repo://plugins/acg-release/.codex-plugin/plugin.json",
-          "version": "repo-file-v1:sha256:28917a44bdabc48917656fc4a95845cdfe6876eb16db276149c107782bef0b30"
+          "resource": "repo://plugins/acg-release/.codex-plugin/plugin.json#L2-L3",
+          "version": "repo-lines-v1:sha256:15510210bba6b7e869855cfe158e9797976a9e6b357a8603262b84d5c1348d2e:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWEwM2U5ZWE1MTNkMmMyZTI3ZDdmNjQ2ODk2M2RmYTA2Yjk0NzBkN2IwNzFhZGQyZjYwZDcyZDI3MDljMzc5ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzIyZjk5MWI5M2RjZjRjNGI5YWNkNjgyODVjZTlmZjZmYjFjODliMmZhZjNiOWNhMzI4MWI0OWIwMGZmMWYyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGI1YTEyNjc2ZjUxM2E3NGUyZjAzYzhmODRlZWRlZmJjNDZjM2EyYjhjMjc5ZTFjMjFlYWE1OTVmZGNiZDU1YiJ9"
         },
         {
-          "resource": "repo://plugins/automation/.codex-plugin/plugin.json",
-          "version": "repo-file-v1:sha256:892479efafb4e9ebe6800dd0079528fc9b62df9b579ebb134396823f367a63b9"
+          "resource": "repo://plugins/automation/.codex-plugin/plugin.json#L2-L3",
+          "version": "repo-lines-v1:sha256:4a727ac9e2ab5f0808a39cd13f3d0e288ea2012abbe51ecb536ec8d3b3893689:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDEwOTg1MmVkMzdjZDk3NDg0MmU0YmMxYWU5NWZlY2E0NjU4Zjk0MzVjOTkxMmNiYzk0YzA3ZWZhNGYyMzVmYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzIyZjk5MWI5M2RjZjRjNGI5YWNkNjgyODVjZTlmZjZmYjFjODliMmZhZjNiOWNhMzI4MWI0OWIwMGZmMWYyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzMwMmJhNTdhZGUyMzNiY2IzOWU3NDA2ODAxYzYyYzRkYWIxZGMzMzEzODE5ZWYyYjc4MzNlZjA4ZWZjMGJlOCJ9"
         },
         {
-          "resource": "repo://plugins/dogfood/.codex-plugin/plugin.json",
-          "version": "repo-file-v1:sha256:7ebdf109b706990bc7b46e62c547361d4a7cea50ee8a922ccfcc0d5d40876482"
-        },
-        {
-          "resource": "repo://plugins/gh-settings/.codex-plugin/plugin.json",
-          "version": "repo-file-v1:sha256:2ced1807475d36681723282a0551e76e91b5aa9051a8322bab2a1d8d5418bac6"
+          "resource": "repo://plugins/dogfood/.codex-plugin/plugin.json#L2-L3",
+          "version": "repo-lines-v1:sha256:bba08a7ff6cbfac52c4db3e39eff3c49789f000416fff26f35125a6cc82681a6:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU0Y2E3MDc2OTE1ODBkNGY2N2JlYWU3ZGM2ZGFjYTA5MzA3OTU0OWZjMzUxNDUzNDY5MjI1ZGIxZDJkNmYzYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzIyZjk5MWI5M2RjZjRjNGI5YWNkNjgyODVjZTlmZjZmYjFjODliMmZhZjNiOWNhMzI4MWI0OWIwMGZmMWYyOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjc1ZDc0YmMzNmU3MTdiNmE0MDFjOWI0ZDZiMWQxNzhiNDFiN2MxNzkyMzZmZWQ0NTQ2NTJhM2FmNjE0OGUwZCJ9"
         }
       ]
     },
@@ -48,11 +44,11 @@
       "evidence": [
         {
           "resource": "repo://.github/workflows/check.yml",
-          "version": "repo-file-v1:sha256:95b63e4a5e4e20f09a1dbb05c8068da526d38303f5c8a5d15f645bca7254d6f7"
+          "version": "repo-file-v1:sha256:6388590b08b970a005234a31cf22e2afd5495e4437ed4148d504eefdeb3a472f"
         },
         {
           "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:2b8c126a6ee7f8b8d83bb69e14ac52452fa49255008fb903b2100aa40c145358"
+          "version": "repo-file-v1:sha256:a65218837ae34dcf1681ffdbcecbbeb20daf93987fc78d09e0f1a354a7f8ebd9"
         },
         {
           "resource": "repo://dev/plugins/automation/scripts/run_behavior_benchmark.py",
@@ -94,7 +90,7 @@
     }
   ],
   "verification": {
-    "by": "openwiki/0.10.0",
-    "at": "2026-12-18T09:43:14.597Z"
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-31T14:05:59.511Z"
   }
 }

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:a032c457f8bc1ddb93d16f9a715c1be999d41574b107553576c6960582d2e6a4",
+  "pageVersion": "sha256:f9ab081c47a63f85f835a001b82f028bf58fde34501c717346e6818f1994949d",
   "claims": [
     {
       "id": "claim_fa6907a5e9da4f7fba94258ef9c13755",
-      "statement": "Agentry publishes the gh-settings, acg-release, automation, and dogfood plugins on the acg-box marketplace.",
+      "statement": "Agentry publishes the acg-release, automation, and dogfood plugins on the acg-box marketplace.",
       "evidence": [
         {
-          "resource": "repo://.agents/plugins/marketplace.json",
-          "version": "repo-file-v1:sha256:679b830425a4503d28164c6a5865be3856218ac0d0aad9f4280ced45f7b04ce5"
+          "resource": "repo://.agents/plugins/marketplace.json#L2-L42",
+          "version": "repo-lines-v1:sha256:bdbd0e59d6c033a50cb41f6b8c866874a128ee93bdc081b12d1d66b73c9faada:eyJzZWxlY3RlZExpbmVDb3VudCI6NDEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjYzNmU5OGU2ZGY2ZTUyODJmNjhhMjQxN2NjNjNjYzU0ODQ2YTY1NWFmOTA1NTUxOThmNTdhNjQyOTIzZGFlMmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ4OTNmNDBlMzc4MWViODk2YzgyZDA0NmEwODA2N2ExMWUzNWNkZjJmMWRmYWYyNmZlYTkwYjhkYjY2NzY0MTMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjoxLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjoyLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImU3ZjY5OTZlM2IxNWRmYjQzODYzMDAxYzcyZDNhNTM5ZGU3MGUzOGUyYTllZDIwZGU1OTExMDRhODI4NjRmNjYifQ"
         },
         {
-          "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
+          "resource": "repo://README.md#L38-L45",
+          "version": "repo-lines-v1:sha256:7d1f73f20ded92ff18f418295ef7b4a609d4ce160873e63969cb2b41637be86f:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzEwZTIzNzY4OGYwNjgyMmFmNDJmMjA5ZDNhYjM0ZTdkNWZhNDZmOTI3N2YyNTlmZGRjNmNiNjc3MTc3MTJiZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWU5NzMxNDRhNTI3ODA2NzlmMTI0ZjRjNTMzNGRiYmUxOTdiNmM5MmFiMzU5MWQyZTM4MGQ1MWVjZjA0ZjBmMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjk3MjYzY2JmNzllNzljYTM4ZjY0YTAzZjQ4ZjM2ZjIyYWExNzNjYWY4MTNiZjBjYmVlM2YwYTA3MDQ2ZjRiNCJ9"
         }
       ]
     },
@@ -36,7 +36,7 @@
         },
         {
           "resource": "repo://README.md",
-          "version": "repo-file-v1:sha256:0ee4eb62825f6f640a2be934d8f5f4ad34a88b5a262b126a260002fc2fdcd9d1"
+          "version": "repo-file-v1:sha256:a65218837ae34dcf1681ffdbcecbbeb20daf93987fc78d09e0f1a354a7f8ebd9"
         },
         {
           "resource": "repo://plugins/automation/references/portfolio-analysis.md",
@@ -46,7 +46,7 @@
     }
   ],
   "verification": {
-    "by": "openwiki/0.9.0",
-    "at": "2026-12-17T06:44:12.775Z"
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-31T14:05:59.511Z"
   }
 }

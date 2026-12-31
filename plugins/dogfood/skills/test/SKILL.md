@@ -5,7 +5,8 @@ description: Use when asked to dogfood a product or try a workflow as a first-ti
 
 # Dogfooding
 
-Test the requested build through the app, website, or CLI with public help,
+On the requested build, test the user's workflow end to end and verify
+the observable result. Use the app, website, or CLI with public help,
 representative data, and the intended role's usual permissions. For broad
 requests, cover first use, core goals, recovery, and signs of success.
 

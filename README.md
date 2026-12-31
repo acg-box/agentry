@@ -2,38 +2,19 @@
 
 # Agentry
 
-Skills, standards, and workflows for agents.
-
 Agentry publishes ACG Box engineering practices as small, reusable Codex plugins.
 
-[![License](https://img.shields.io/badge/License-GPLv3%20only-blue.svg)](https://spdx.org/licenses/GPL-3.0-only.html)
+[![License](https://img.shields.io/badge/License-GPLv3%20or%20later-blue.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-experimental-f59e0b.svg)](VERSION)
+
+[Quick start](#quick-start) · [Plugins](#plugins) · [Development](#development)
 
 </div>
 
-## Feature Highlights
+## Quick Start
 
-### Plugins
-
-| Skill | When to use it |
-| --- | --- |
-| [`$acg-release:macos`](plugins/acg-release/skills/macos/SKILL.md) | Release an ACG Box macOS app or installer on GitHub. |
-| [`$automation:audit`](plugins/automation/skills/audit/SKILL.md) | Inspect Codex schedules and possible conflicts without changes. |
-| [`$automation:manage`](plugins/automation/skills/manage/SKILL.md) | Design schedules or change authorized tasks. |
-| [`$dogfood:test`](plugins/dogfood/skills/test/SKILL.md) | Try a product with a fresh tester and retest requested fixes. |
-
-## Status
-
-The plugins are experimental. See [VERSION](VERSION) for the current release.
-
-## Workspace Posture
-
-Each directory under [plugins/](plugins/) ships as a unit. The [dev/](dev/)
-directory contains the development assets.
-
-## Usage
-
-### Install
+<a id="install"></a>
+<a id="usage"></a>
 
 Add the marketplace and install only the plugins you need.
 
@@ -47,6 +28,21 @@ codex plugin add dogfood@acg-box
 Installation grants no permission to change a repository, account, or schedule.
 See the [privacy policy](PRIVACY.md).
 
+<a id="status"></a>
+
+The plugins are experimental. See [VERSION](VERSION) for the current release.
+
+## Plugins
+
+<a id="feature-highlights"></a>
+
+| Skill | When to use it |
+| --- | --- |
+| [`$acg-release:macos`](plugins/acg-release/skills/macos/SKILL.md) | Release an ACG Box macOS app or installer on GitHub. |
+| [`$automation:audit`](plugins/automation/skills/audit/SKILL.md) | Inspect Codex schedules and possible conflicts without changes. |
+| [`$automation:manage`](plugins/automation/skills/manage/SKILL.md) | Design schedules or change authorized tasks. |
+| [`$dogfood:test`](plugins/dogfood/skills/test/SKILL.md) | Try a product with a fresh tester and retest requested fixes. |
+
 ## Development
 
 See [repository guidance](AGENTS.md) and [OpenWiki operations](openwiki/operations.md)
@@ -54,6 +50,20 @@ for maintenance and validation.
 
 Run `cargo make lint` to normalize the JSON manifests. Run `cargo make fmt` to format TOML.
 Run `cargo make test` for the Python tests or `cargo make check` for all three tasks.
+
+<a id="workspace-posture"></a>
+
+### Project Layout
+
+Each directory under [plugins/](plugins/) ships as a unit. The [dev/](dev/)
+directory contains the development assets.
+
+<a id="appreciation"></a>
+<a id="additional-acknowledgements"></a>
+
+## Acknowledgements
+
+[Codex](https://developers.openai.com/codex/) provides the plugin and skill interfaces used by Agentry.
 
 ## Support Me
 
@@ -74,22 +84,12 @@ Your support is greatly appreciated and motivates me to keep improving this proj
 
 Thank you for your support!
 
-## Appreciation
-
-We would like to extend our heartfelt gratitude to the following projects and contributors:
-
-- The Rust community for their continuous support and development of the Rust ecosystem.
-
-## Additional Acknowledgements
-
-- TODO
-
 ---
 
 <div align="right">
 
 ### License
 
-<sup>Licensed under [GPL-3.0-only](LICENSE).</sup>
+<sup>Licensed under [GPL-3.0-or-later](LICENSE).</sup>
 
 </div>

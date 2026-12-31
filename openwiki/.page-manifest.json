@@ -16,11 +16,11 @@
       "completedRunId": "3adf8a29-94b8-4988-97ed-3b000d449e26"
     },
     "/openwiki/dogfood.md": {
-      "pageVersion": "sha256:25770035b441719307be84efa17f60685d92fe50b0b05731e4ebf0433ea891d9",
+      "pageVersion": "sha256:9fc16b051d548dcb72d8b6980ebf0cc23ff68ec82350883b7333205fef8ca177",
       "completedBy": "codex",
-      "completedRunId": "740d05e5-5d6d-45c4-926a-2c80ad5ee535",
-      "gitHead": "35ddd2f1766afc00aff6bc333c3b147f0fe9845a",
-      "sourceFingerprint": "sha256:adbf4e51a86d07c20157686719d1f941bedd6798b2c58753ec6895a7ce0d0567"
+      "completedRunId": "a25ce482-31e6-44de-9e5d-bfe183b0a2da",
+      "gitHead": "3c50e9e68a936412031e934f49c3d1262df4828a",
+      "sourceFingerprint": "sha256:b960bca1f2d205723fe379ecca7a22438ba4779840f86a5a0fce21151a953b0b"
     },
     "/openwiki/gh-settings.md": {
       "gitHead": "a47794fbedf36c676a8eb6e50198275fe8068426",

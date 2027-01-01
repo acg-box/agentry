@@ -45,7 +45,9 @@ The plugins are experimental. See [VERSION](VERSION) for the current release.
 
 ## Development
 
-See [repository guidance](AGENTS.md) and [OpenWiki operations](openwiki/operations.md)
+See the [OpenWiki quickstart](openwiki/quickstart.md) for project guidance.
+
+See [repository guidance](AGENTS.md) and [OpenWiki operations](openwiki/operations/validation.md)
 for maintenance and validation.
 
 Run `cargo make lint` to normalize the JSON manifests. Run `cargo make fmt` to format TOML.

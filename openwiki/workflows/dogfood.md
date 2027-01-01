@@ -5,16 +5,16 @@ description: How Dogfooding tests a user goal independently and verifies a fix w
 tags: [dogfood, usability, subagents]
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-31T08:56:12.397Z
+    at: 2027-01-01T06:26:46.423Z
 sources:
   - id: openwiki-source-3b475001cd509dba0b4b55b1
     resource: repo://plugins/dogfood/skills/test/SKILL.md
-generated: { by: "codex", at: "2026-12-31T08:56:12.397Z" }
+generated: { by: "codex", at: "2027-01-01T06:26:46.423Z" }
 ---
 
 # Dogfooding
 
-Use [`$dogfood:test`](../plugins/dogfood/skills/test/SKILL.md) to find where
+Use [`$dogfood:test`](../../plugins/dogfood/skills/test/SKILL.md) to find where
 a new user gets stuck. For example, give the tester a sample account and
 ask it to export an invoice. The tester must complete the workflow and
 check the exported invoice. Naming the menu or button would hide problems
@@ -32,4 +32,4 @@ agent verifies the problems. A fresh tester repeats the original task on
 the corrected build under normal conditions. Report fixes, retest results,
 and remaining gaps.
 
-See [installation](operations.md) and the [repository map](quickstart.md).
+See [installation](../operations/validation.md) and the [repository map](../quickstart.md).

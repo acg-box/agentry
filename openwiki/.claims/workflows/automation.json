@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:8572c44c66c6ef6ed7abaf2067f97292e2821e2d975f96420f59be7c33bb89bd",
+  "claims": [
+    {
+      "id": "claim_3c0e68684e5d439faf3e6e0a4f807d0b",
+      "statement": "Automation provides read-only audit and authorized management skills, while its local analyzer reads supplied snapshots and emits findings without scheduler mutation.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/automation/scripts/audit_portfolio.py#L887-L923",
+          "version": "repo-lines-v1:sha256:71748aa9e618f5f58f97d12e1c40c2ef8d95ff3270ab2dec4b051e8aeb447875:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1Yjg4YjUzNmQzMGU5OWZmODVmMTEyMmI2YzEyYmQ1ZWEwNWEwOWJjYzNjNzc0YjhiODA5YWRlZWI3MTBkNTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiNjRlOTIwMDBhMTljYTM4NTkzYTRlNmEwYmFjNzcwOTZkMWU5ODY5NDlhM2I2MjgyNmI3Y2VhNGY3M2Q5ZTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1MTBmY2IwMWM0ZDhmM2MzNDE3NWY3ZjdkNGQwM2Q5YzMwYTM1Y2Y5ZGUxMTA2MTk5MTRkYWJhNmRmNjdmMjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://plugins/automation/skills/audit/SKILL.md#L6-L17",
+          "version": "repo-lines-v1:sha256:3353600f8451035e88ae492cb01c3276defe5c746ecc42a6e49f4a39038f5e3f:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1ODk1MjJjNWFkZWUzNTAxOWRjNDRlZDk0MzQ5MjZlY2VjMzc3ZGJiNWY4OTM5YzQ2Zjc0ZjE1YzI3NDJkNjQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE0NTYzODEzZjA3OTljZmExNzcxMjJhYmE5ODEzZWVjMzk5Mjk3ZDU4YzYyOGM4MWIxNzU1M2IyYTFkYWRmN2QiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjBiZmQyMGIwNTU3NzYwMTQwNjFkOWM0NWVlNzllZTY3ZWQ1ZmExNjFjZTQwMTViOTM3ODlhN2Y5ODAxZGU5N2YiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjgwNGY1ZjFiOGQ0N2JiZDY1MzQxYmE5ZmVjYTRiNGVjNjFmZWY5ZDgwYmVjODg3MjAzZDQxZmJiMGYwMDYxZWMifQ"
+        },
+        {
+          "resource": "repo://plugins/automation/skills/manage/SKILL.md#L6-L23",
+          "version": "repo-lines-v1:sha256:832a3b8632ee047e575a384af8b1e2fd625953b048493f8e8489565e0aaf3e61:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyNDI3MTU0MDY1Njc3YzljNmQ0N2JiMTE4MWNkZTM0YzY4ZGU1NTg4NDU5ZGUwZjUyMWEwNzU4ZmIyM2MyODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMWE2YjYzMDNjZGY5MjVkOThiYWUwNGRjZDJmMTczMjNkM2VkMWE3OWFiMDZmOTYzNjZkNzVkZDZlNzNlMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1NGJiZGVkYWRiNWIwZTUwMmY4MjVkMTcyODgyMDAwYjQwM2JiM2RjMDRlYTVkMGRmOTFhNDlkNDhhZDlkODAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkNTY2ZjI2NDk2OTI2NTQ5NzM3ZjgwYzUyNWU1Y2YyZGI0ODczMTUxY2E5OWZkN2ZjODA5MzU5ODdhZDI5MGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_5948df658bb943919f746aa8df1e0b19",
+      "statement": "Automation development assets are separate from installed runtime; historical evaluation records were not imported and legacy schema identifiers remain compatible.",
+      "evidence": [
+        {
+          "resource": "repo://dev/plugins/automation/README.md#L1-L11",
+          "version": "repo-lines-v1:sha256:2d399fcee3612dae91335b79365ab8acfe487a9fb13af5486c0a6aec25e20f1a:eyJzZWxlY3RlZExpbmVDb3VudCI6MTEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQzNmI1YjYzYzBmYzU2ODVhOWI4ZTIzYTBlODJkMmQ5MTNlNTZkZjRmZmI0OGM5ZjZmNTQxMzcwMDY3ZTQ0OTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImM3NzczMWFhODU2NzgwMmU0MDFlOGI3YWRlNjNiNzczOGMxNGQ3OTYyYTkyYjRiOTc3ZGI5ODM1NTk4NTIwMGYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://plugins/automation/.codex-plugin/plugin.json#L1-L14",
+          "version": "repo-lines-v1:sha256:b7f9b4ed03667a8b55dd76135d4355d1b1906356345dd3c1c7d78b855cdb5086:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImE2ZmIwOGZkYTFhY2I5NTdiNjExNmJkMzc4MTFhMWZlNDFhMDE2MTFjMDYzMWVkYmY3ODZkNjg4OWEyN2E1NWMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjFhNmFiNTc5NGUxNTdlNzVkMWQ4YmQwNWQwYThlMWE1YTcyZWE3NjM0ZTRjNzk1YTlmYjQ3ZWVhZDMwN2ZlZmYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImRkNTJiOTk4N2FiMTQwOGM3OGMzMGYwOTQ4OWQ4MGFhYzg3YmI1YjcyNDc0ZmI4OGVkZmExZjJmYzFkNjI4MTUifQ"
+        },
+        {
+          "resource": "repo://plugins/automation/scripts/audit_portfolio.py#L887-L923",
+          "version": "repo-lines-v1:sha256:71748aa9e618f5f58f97d12e1c40c2ef8d95ff3270ab2dec4b051e8aeb447875:eyJzZWxlY3RlZExpbmVDb3VudCI6MzcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ1Yjg4YjUzNmQzMGU5OWZmODVmMTEyMmI2YzEyYmQ1ZWEwNWEwOWJjYzNjNzc0YjhiODA5YWRlZWI3MTBkNTQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImZiNjRlOTIwMDBhMTljYTM4NTkzYTRlNmEwYmFjNzcwOTZkMWU5ODY5NDlhM2I2MjgyNmI3Y2VhNGY3M2Q5ZTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImU1MTBmY2IwMWM0ZDhmM2MzNDE3NWY3ZjdkNGQwM2Q5YzMwYTM1Y2Y5ZGUxMTA2MTk5MTRkYWJhNmRmNjdmMjgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_189457160c084bd1a3197b525f94087f",
+      "statement": "The management skill preserves settings outside the requested change and uses the active tool's full or partial update format.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/automation/skills/manage/SKILL.md#L6-L23",
+          "version": "repo-lines-v1:sha256:832a3b8632ee047e575a384af8b1e2fd625953b048493f8e8489565e0aaf3e61:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyNDI3MTU0MDY1Njc3YzljNmQ0N2JiMTE4MWNkZTM0YzY4ZGU1NTg4NDU5ZGUwZjUyMWEwNzU4ZmIyM2MyODciLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBiMWE2YjYzMDNjZGY5MjVkOThiYWUwNGRjZDJmMTczMjNkM2VkMWE3OWFiMDZmOTYzNjZkNzVkZDZlNzNlMDIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc1NGJiZGVkYWRiNWIwZTUwMmY4MjVkMTcyODgyMDAwYjQwM2JiM2RjMDRlYTVkMGRmOTFhNDlkNDhhZDlkODAiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjhkNTY2ZjI2NDk2OTI2NTQ5NzM3ZjgwYzUyNWU1Y2YyZGI0ODczMTUxY2E5OWZkN2ZjODA5MzU5ODdhZDI5MGIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_650683f606d34ad4a76f0227b0123161",
+      "statement": "Check timing before activating consequential tasks. Stage dependent changes and verify their effects even after an atomic definition update.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/automation/references/authority-and-lifecycle.md#L18-L40",
+          "version": "repo-lines-v1:sha256:eb73571c2c745eae44cfe6904cf3b82b93c31f129692bb4a8343a06f97fd19b8:eyJzZWxlY3RlZExpbmVDb3VudCI6MjMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjliMjFjZjc4NDk4NGViYjVhOGM3OGFjNTY2OTA1YmM4OGYyMDBkM2JlY2JkNmQxMTk3YjJjYzU4ZjJlMzdmMTUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjBhOWNlNDI2ODU3YTY2NDE2M2FiNDU1NDE3N2MxZDNiYWVmYjc0OTIyM2NmODc3NjM4MTAzYjZjZTVmOTA2MmEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjNlZDgxZjNiYTZlMzQ3MmEyNjlmNWI1NzVmMjJhZDZmMTg1NWRjN2ExMDJjY2FjZjNlYzIyNjliMDY3OWJmNjIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjllYjZlMzMzZTcxNjdhMWNhZDk1Yzk5ODlhNjkxZmVhM2FmMzczYzk0YjkzZmUyZDZjN2ZiODY5ZTVlYzNlZmYifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-01T06:26:46.423Z"
+  }
+}

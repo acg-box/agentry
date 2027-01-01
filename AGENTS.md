@@ -12,9 +12,19 @@ Leave routine methods to the agent. Specify an order only when it protects
 safety or correctness. Link to the owning rule instead of copying it.
 
 Use the Plugin Creator and Skill Creator workflows for plugin changes.
-Validate with `cargo make check` and both creators' validators. For lasting
-workflow or layout changes, refresh the generated wiki through OpenWiki
-and review the wiki and `AGENTS.md` diff.
+Validate with `cargo make check` and both creators' validators.
+
+## Project knowledge
+
+- Use the [quickstart](openwiki/quickstart.md) to find the page for your task.
+- For installation or validation, follow [operations](openwiki/operations/validation.md).
+- Keep recurring rules here. Record settled decisions and their reasons in the
+  relevant OpenWiki page when they change. Distinguish plans from verified behavior.
+- After the code and tests settle, use `$openwiki` in this session to update
+  affected pages before delivery. Verify the cited source and tests. Skip
+  unchanged content. Report incomplete updates.
+- Sunday maintenance uses Codex to check for omissions. Keep wiki work out
+  of GitHub Actions and PR checks.
 
 <!-- OPENWIKI:START -->
 

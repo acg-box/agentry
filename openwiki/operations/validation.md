@@ -11,6 +11,9 @@ openwiki:
   test_paths: [Makefile.toml]
   invariants: [The Check workflow runs the same cargo make check command as local validation.]
   validation_commands: [cargo make check]
+verified:
+  - by: openwiki/0.11.0
+    at: 2027-01-01T06:26:46.423Z
 sources:
   - id: openwiki-source-8e7150eb410f39fb723ea62d
     resource: repo://.agents/plugins/marketplace.json
@@ -32,10 +35,7 @@ sources:
     resource: repo://README.md
   - id: openwiki-source-94e7bca26bc3525581ff6cdf
     resource: repo://VERSION
-generated: { by: "codex", at: "2026-12-31T16:42:00.843Z" }
-verified:
-  - by: openwiki/0.11.0
-    at: 2026-12-31T16:42:00.843Z
+generated: { by: "codex", at: "2027-01-01T06:26:46.423Z" }
 ---
 
 # Install And Validation
@@ -51,7 +51,7 @@ codex plugin add automation@acg-box
 codex plugin add dogfood@acg-box
 ```
 
-The [marketplace](../.agents/plugins/marketplace.json) maps each plugin to
+The [marketplace](../../.agents/plugins/marketplace.json) maps each plugin to
 its local directory. Installation is separate from validation. Use a fresh
 task to verify that Codex loaded a newly installed version.
 
@@ -85,10 +85,10 @@ installed plugin in a fresh task. A label change such as Dogfooding leaves
 `$dogfood:test` available to existing callers.
 
 The runtime directory is the installable unit. Keep tests, benchmarks, and
-synthetic inputs under `dev/`. The [package tests](../dev/plugins/automation/tests/test_package_boundary.py)
+synthetic inputs under `dev/`. The [package tests](../../dev/plugins/automation/tests/test_package_boundary.py)
 compare the marketplace with the plugin directories. They also check paths,
 versions, runtime files, and links. The
-[benchmark tests](../dev/plugins/automation/tests/test_automation_benchmark.py)
+[benchmark tests](../../dev/plugins/automation/tests/test_automation_benchmark.py)
 also check that the isolated environment receives both Automation skills.
 
 ## CI And Release
@@ -99,7 +99,7 @@ Run `cargo make check` locally. There is no GitHub Actions check on a push or PR
 together only for an explicit release. This repository has no publication workflow. Full verification or plugin
 installation does not authorize publishing, deploying, or changing CI policy.
 
-The plugins' privacy boundary is documented in [`PRIVACY.md`](../PRIVACY.md).
+The plugins' privacy boundary is documented in [`PRIVACY.md`](../../PRIVACY.md).
 Automation includes a local read-only analyzer. The other plugins contain
 instructions only. All manifests point consumers to that policy.
 

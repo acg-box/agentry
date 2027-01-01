@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:9fc16b051d548dcb72d8b6980ebf0cc23ff68ec82350883b7333205fef8ca177",
+  "pageVersion": "sha256:9a877efa448c3ee22430363a78c897344e536da99cd3abbac6b0c0bdbee6f491",
   "claims": [
     {
-      "id": "claim_bfcfbb0fbd3c4195b27658ed13d2c081",
+      "id": "claim_dbf40ff0e62447c58715c95088c36104",
       "statement": "A fresh subagent uses a goal and public surfaces without hints or prior findings. Broad reviews cover first use with an unused test account when needed.",
       "evidence": [
         {
-          "resource": "repo://plugins/dogfood/skills/test/SKILL.md",
-          "version": "repo-file-v1:sha256:29da184809f1efb58e541c74771ed75cd0e55ee83355926df71c46446cef42f0"
+          "resource": "repo://plugins/dogfood/skills/test/SKILL.md#L7-L27",
+          "version": "repo-lines-v1:sha256:35cf8e0d84eb23c5a90cf1aa1a65e11024cacb9f6e1a4b4d93e9f548e224c9aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzOWEyN2VmYzQ1OWRiNWJkM2EzNGUyOTA2NDQ3YjNiMDNmY2RmNjU4YmNlY2UxZmNiMzMxMDU2NGExYTI2ZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5NzE0OGE4YjFkMjQ2NTg1ZTU0NDAzNzhlZDg4MTcyYTQyMDQxMzYwYTVhYWMzOTJiMTUzODhkYWU1YzkyMmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
     {
-      "id": "claim_d2c86065d8e74750aed68375537af29f",
+      "id": "claim_24bffd50002344db921b4b165fae6490",
       "statement": "Review-only requests end without edits. Authorized fixes require a new tester to repeat the original goal on the corrected build.",
       "evidence": [
         {
-          "resource": "repo://plugins/dogfood/skills/test/SKILL.md",
-          "version": "repo-file-v1:sha256:29da184809f1efb58e541c74771ed75cd0e55ee83355926df71c46446cef42f0"
+          "resource": "repo://plugins/dogfood/skills/test/SKILL.md#L7-L27",
+          "version": "repo-lines-v1:sha256:35cf8e0d84eb23c5a90cf1aa1a65e11024cacb9f6e1a4b4d93e9f548e224c9aa:eyJzZWxlY3RlZExpbmVDb3VudCI6MjEsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImYzOWEyN2VmYzQ1OWRiNWJkM2EzNGUyOTA2NDQ3YjNiMDNmY2RmNjU4YmNlY2UxZmNiMzMxMDU2NGExYTI2ZTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImQ5NzE0OGE4YjFkMjQ2NTg1ZTU0NDAzNzhlZDg4MTcyYTQyMDQxMzYwYTVhYWMzOTJiMTUzODhkYWU1YzkyMmYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
         }
       ]
     },
     {
-      "id": "claim_795da8ddaa8b4e01871427c892fb46bf",
+      "id": "claim_cf59574b39774d0889192f53cf783235",
       "statement": "The tester checks the end-to-end result with representative data and the intended role's normal permissions. Only unaided completion counts as an independent pass. Reports separate extra help, special setup, and fallback reviews.",
       "evidence": [
         {
@@ -39,6 +39,6 @@
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2026-12-31T08:56:12.397Z"
+    "at": "2027-01-01T06:26:46.423Z"
   }
 }

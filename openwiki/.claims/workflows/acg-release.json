@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:c40c8e96242185d9ded09dc687776601b101f346c9e8713395ba85762b71cc9c",
+  "claims": [
+    {
+      "id": "claim_b56e4b838ca8445dbb8ed947ad432ada",
+      "statement": "The macOS skill requires a verified acg-box owner and supported Sparkle ZIP or installer PKG format before access to signing material.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/acg-release/skills/macos/SKILL.md#L7-L18",
+          "version": "repo-lines-v1:sha256:bbfff0ed5b7d77f291e5fdde6f35e7927e1cdc9b603118528fceac2a30e916d3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRmZWE2ZjZjOTQyNDEwNmVjYWJkN2VmYTkyOWUxYzdmNDJiOTgyMmUwMWZkNzk4NjVkMDczYzMwMTAwMjdkZWMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImMzNWNjNmVmZTllMWIwOGIwNzAwNDkzMWZmMGNhY2I3ZGUzMTZmMDQ3YmM3NmM3YjM5NDQzZDY2OTE1NjQwZDciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_35049cef6f7444dfa9685a4ea6ff32c6",
+      "statement": "The Sparkle publisher uses the protected release environment. Both formats share recovery for agreement errors and interrupted notarization.",
+      "evidence": [
+        {
+          "resource": "repo://plugins/acg-release/skills/macos/references/standard.md#L33-L57",
+          "version": "repo-lines-v1:sha256:3c5e34b80ad9624e125d075e73f6df0a5e450e692bba571bd6877fb09e4095ee:eyJzZWxlY3RlZExpbmVDb3VudCI6MjUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg1ODM5ZjllODEwNWU3YWMwNTk3NDZkYzgzOTZiZjdhNTYzNzJhODRmNTgyNjA2NzVhYmQ3NTRiMDA2ZGUyNmQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjIyOWJhODU3ZWQxNDFhYTY2ODRlZjE2MDZjZWQ4YjEzN2Q2ZGIxZjliYjliOWJiMTc5NDc3NGM2OGQ5NmZjNGIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2MmIzZTEyY2VhOGE0ZWFjYjczYmIyNWEyN2YzZjMxNDI5YzBlZjYyOWZiMTdjNWY2MDI2OGU3MGI2ODI4MDUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjBkM2RkYzExNjY5NmJhNTM0ZWFhY2EwMDAxMTcyNDU1Yzg0MWIzMGM2NDMxMDUzZDM1Nzg5NGI1OTY1ZTU5YWUifQ"
+        },
+        {
+          "resource": "repo://plugins/acg-release/skills/macos/references/standard.md#L99-L106",
+          "version": "repo-lines-v1:sha256:e915eeb25f6fd42dbb7750f1a3380b5108737f773684db00ab4272f3d68b9c1f:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjZkY2ZmNDAxMjIwN2JiMjcwMmU3NTQ1ZGNiNGViOGMxODQ5NTUxZmM0ZTg0OGFhYTFkYjliMGJiNjZkNGE4NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDU4NzI2YWY0MzczN2UzNzQxMWYwMDkzMjBiOWYxZmMyNzZmMGU1ZjViZWRiMmVjODdiNTRjNGQ2MTUzMzZjZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWIwN2JjMTZjOGZmMjIyNWIyMjk3YWYzMjBhMzlhMGIyYmVlMmI1NmZmNzc3YjAxM2UzYTI5ZTIwOGRmM2VhOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiN2M5ZTJmNzkwNmIzMGNiZmJiMGQxOGM0NWI1YTZmMzFlODFmNmI2YmVmZjJmZDg5M2JhN2E2M2Y0ODZjMmE4NyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-01T06:26:46.423Z"
+  }
+}

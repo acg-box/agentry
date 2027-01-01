@@ -22,10 +22,10 @@ sources:
     resource: repo://plugins/automation/references/portfolio-analysis.md
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
-generated: { by: "codex", at: "2026-12-31T14:05:59.511Z" }
+generated: { by: "codex", at: "2027-01-01T06:26:46.423Z" }
 verified:
   - by: openwiki/0.11.0
-    at: 2026-12-31T16:42:00.843Z
+    at: 2027-01-01T06:26:46.423Z
 ---
 
 # Repository Quickstart
@@ -38,14 +38,22 @@ references for decisions that affect an actual task.
 
 | Workflow | Invocation | Scope |
 | --- | --- | --- |
-| [Dogfooding](dogfood.md) | `$dogfood:test` | Independent first use, confirmed fixes, and fresh retests |
-| [Schedule Audit](automation.md) | `$automation:audit` | Read-only task review and snapshot analysis |
-| [Scheduling](automation.md) | `$automation:manage` | Task design and authorized changes |
-| [macOS Releases](acg-release.md) | `$acg-release:macos` | Sparkle ZIPs, installer PKGs, and notarization recovery |
+| [Dogfooding](workflows/dogfood.md) | `$dogfood:test` | Independent first use, confirmed fixes, and fresh retests |
+| [Schedule Audit](workflows/automation.md) | `$automation:audit` | Read-only task review and snapshot analysis |
+| [Scheduling](workflows/automation.md) | `$automation:manage` | Task design and authorized changes |
+| [macOS Releases](workflows/acg-release.md) | `$acg-release:macos` | Sparkle ZIPs, installer PKGs, and notarization recovery |
 
 ## Development
 
 Installable files live under `plugins/`. Automation includes a read-only
 Python analyzer. Its tests and synthetic benchmarks live under
-`dev/plugins/automation/`. See [installation and validation](operations.md)
+`dev/plugins/automation/`. See [installation and validation](operations/validation.md)
 for local checks, package verification, and release limits.
+
+## Keep the guide current
+
+When a decision changes, record its rationale on the page that owns it.
+After implementation, check the behavior against the source and tests.
+Use [the repository instructions](../AGENTS.md#project-knowledge) to update
+affected pages through OpenWiki before delivery. Codex checks for missed
+updates on Sundays.
